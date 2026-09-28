@@ -1,7 +1,7 @@
 import { pickRandomBot, simulateBotTurn } from "./bots";
 import type { DuelParticipant, Match } from "../types";
 
-const STORAGE_KEY = "magistrivia:matches:v2";
+export const MATCHES_STORAGE_KEY = "magistrivia:matches:v2";
 
 /** Faixa de "tempo de resposta" simulado do adversário antes do turno dele poder ser resolvido. */
 const BOT_COOLDOWN_MIN_MS = 45_000;
@@ -18,7 +18,7 @@ function makeParticipant(
 
 export function loadMatches(): Match[] {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(MATCHES_STORAGE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw) as Match[];
     if (!Array.isArray(parsed)) return [];
@@ -30,7 +30,7 @@ export function loadMatches(): Match[] {
 
 export function saveMatches(matches: Match[]): void {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(matches));
+    localStorage.setItem(MATCHES_STORAGE_KEY, JSON.stringify(matches));
   } catch {
     /* localStorage indisponível — partidas não persistem nesta sessão */
   }

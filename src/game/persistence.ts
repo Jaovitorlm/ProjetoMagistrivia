@@ -1,7 +1,7 @@
 import { CATEGORY_ORDER } from "../data/categories";
 import type { CategoryId, PlayerStats } from "../types";
 
-const STORAGE_KEY = "magistrivia:stats:v1";
+export const STATS_STORAGE_KEY = "magistrivia:stats:v1";
 
 function emptyStats(): PlayerStats {
   const perCategory = CATEGORY_ORDER.reduce(
@@ -24,7 +24,7 @@ function emptyStats(): PlayerStats {
 
 export function loadStats(): PlayerStats {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(STATS_STORAGE_KEY);
     if (!raw) return emptyStats();
     const parsed = JSON.parse(raw) as PlayerStats;
     const base = emptyStats();
@@ -40,7 +40,7 @@ export function loadStats(): PlayerStats {
 
 export function saveStats(stats: PlayerStats): void {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
+    localStorage.setItem(STATS_STORAGE_KEY, JSON.stringify(stats));
   } catch {
     /* localStorage indisponível (modo privado etc.) — progresso não persiste nesta sessão */
   }

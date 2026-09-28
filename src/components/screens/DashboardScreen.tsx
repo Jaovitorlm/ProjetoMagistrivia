@@ -4,6 +4,7 @@ import { rankFor, nextRank } from "../../game/persistence";
 import { CATEGORIES, CATEGORY_ORDER } from "../../data/categories";
 import CharacterAvatar from "../CharacterAvatar";
 import MatchCard from "../MatchCard";
+import BackupPanel from "../BackupPanel";
 import { sortMatches } from "../../game/matches";
 import "./DashboardScreen.css";
 
@@ -101,6 +102,8 @@ export default function DashboardScreen({ stats, matches, onNewMatch, onOpenMatc
           <div className="character-detail-stats"><strong>{categoryAccuracy !== null ? `${categoryAccuracy}%` : "Vamos começar?"}</strong><span>{categoryStats.total ? `${categoryStats.correct} acertos em ${categoryStats.total} questões` : "Jogue para descobrir seu desempenho"}</span></div>
         </div>
       </section>
+
+      <BackupPanel />
 
       <footer className="dashboard-footer"><span>Magistrivia <span aria-hidden="true">✦</span> Estude. Jogue. Evolua.</span><span>Seu progresso fica salvo neste navegador.</span></footer>
     </main>

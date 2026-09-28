@@ -95,6 +95,14 @@ button {
   font-family: inherit;
 }
 
+.app-loading {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  color: var(--text-lo);
+  font-size: 0.9rem;
+}
+
 button:focus-visible, a:focus-visible {
   outline: 3px solid var(--gold-soft);
   outline-offset: 3px;
