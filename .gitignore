@@ -26,3 +26,6 @@ dist-ssr
 
 # Arquivos temporários da revisão (PDFs oficiais e scripts de conferência)
 tmp/
+
+.vercel
+.env*.local
