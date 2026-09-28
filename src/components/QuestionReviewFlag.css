@@ -1,0 +1,13 @@
+.question-review-flag { border-top: 1px solid var(--surface-border); padding-top: 8px; }
+.review-flag-toggle { color: #d9ccff; background: none; border: none; min-height: 44px; padding: 10px 0; cursor: pointer; font-size: .83rem; text-align: left; }
+.question-review-flag form { display: flex; flex-direction: column; gap: 10px; }
+.question-review-flag form[hidden] { display: none; }
+.question-review-flag p { color: #b7c3df; font-size: .78rem; line-height: 1.6; margin: 0; }
+.question-review-flag label { font-size: .8rem; font-weight: 600; }
+.question-review-flag label span { color: #aebad5; font-weight: 400; }
+.question-review-flag select, .question-review-flag textarea { width: 100%; min-width: 0; font: inherit; font-size: .83rem; color: #f1f4fc; background: #15213b; border: 1px solid #8595bd66; padding: 12px; border-radius: 10px; }
+.question-review-flag textarea { resize: vertical; }
+.question-review-flag :is(select, textarea):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.question-review-flag .review-local-note { font-size: .7rem; }
+.review-save { color: #211732; background: #cfbafa; border: none; border-radius: 10px; min-height: 44px; font-weight: 700; cursor: pointer; }
+.review-save-status:empty { display: none; }

@@ -1,0 +1,1756 @@
+[
+  {
+    "id": "penal-001",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Assinale a opção que, segundo o Supremo Tribunal Federal, apresenta os requisitos objetivos ou vetores para a aplicação do princípio da insignificância.",
+    "options": [
+      "Ausência de ofensividade da conduta do agente; pouca periculosidade social da ação, nenhuma reprovabilidade do agente e reduzida lesão jurídica causada.",
+      "Primariedade do agente, reduzida expressividade da lesão jurídica provocada, ausência de reprovabilidade da conduta e inexistência de periculosidade social do comportamento.",
+      "Ausência de ofensividade da conduta do agente, reduzida periculosidade social da ação, disponibilidade do bem jurídico atacado e pouca expressividade da lesão jurídica provocada.",
+      "Mínima ofensividade da conduta do indivíduo, primariedade do agente, reduzido grau de reprovabilidade do comportamento e baixa expressividade da lesão jurídica provocada.",
+      "Mínima ofensividade da conduta do agente, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica provocada."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 69,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-002",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Em matéria de descriminantes reais e putativas, de acordo com o entendimento doutrinário majoritário, analise as afirmativas a seguir. I. É possível a atuação em legítima defesa real contra um comportamento acobertado pela legítima defesa real. II. É possível a atuação em legítima defesa real contra um comportamento acobertado pelo estado de necessidade. III. É possível a ocorrência de legítima defesa real contra o excesso de uma situação inicial de legítima defesa real. IV. É possível a atuação em legítima defesa putativa contra um comportamento acobertado pela legítima defesa real. V. É possível a atuação em legítima defesa real contra quem atua sob coação moral irresistível. Está correto o que se afirma em",
+    "options": [
+      "I, III e V, apenas.",
+      "III, IV e V, apenas.",
+      "II, III e V, apenas.",
+      "I, II e IV, apenas.",
+      "II, III e IV, apenas."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 70,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-003",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Efigênia, portuguesa, solicitou sua inscrição em um curso de pós-graduação oferecido por uma universidade francesa, e, para tanto, anexou à solicitação um diploma falso de graduação, supostamente expedido pela Universidade Federal do Rio de Janeiro (UFRJ), fundação de direito público. A falsidade foi descoberta pela instituição de ensino, que indeferiu a inscrição e comunicou o fato às autoridades policiais da França e do Brasil. Sobre a conduta de Efigênia, assinale a afirmativa correta.",
+    "options": [
+      "Ela não poderá ser responsabilizada penalmente no Brasil pelo fato, pois ele ocorreu em território estrangeiro, à luz do princípio da territorialidade.",
+      "Ela deverá ser responsabilizada penalmente no Brasil pelo fato, tratando-se de hipótese de extraterritorialidade incondicionada da Lei Penal brasileira, à luz do princípio da defesa.",
+      "Ela poderá ser responsabilizada penalmente no Brasil pelo fato, tratando-se de hipótese de extraterritorialidade condicionada da Lei Penal brasileira, à luz do princípio da defesa.",
+      "Ela deverá ser responsabilizada penalmente no Brasil pelo fato, tratando-se de hipótese de extraterritorialidade incondicionada da Lei Penal brasileira, à luz do princípio na nacionalidade.",
+      "Ela poderá ser responsabilizada penalmente no Brasil pelo fato, tratando-se de hipótese de extraterritorialidade condicionada da Lei Penal brasileira, à luz do princípio da nacionalidade."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 71,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-004",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Amadeus aborda o veículo de João no semáforo de uma grande cidade brasileira, empunhando uma arma de fogo e gritando para a vítima descer do carro, com o intuito de subtrair o veículo. Assustado, João acelera em tentativa de fuga, momento em que Amadeus efetua disparos e o atinge, causando-lhe a morte horas depois. Amadeus foge em seguida, sem o veículo, diante da chegada das testemunhas e da polícia. De acordo com o caso descrito, é correto afirmar que Amadeus responderá por",
+    "options": [
+      "tentativa de roubo, apenas.",
+      "latrocínio tentado, apenas.",
+      "latrocínio consumado, apenas.",
+      "homicídio consumado, apenas.",
+      "homicídio consumado e tentativa de roubo, em concurso."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 72,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-005",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Em relação ao tema Teoria Geral do Crime, assinale a afirmativa correta.",
+    "options": [
+      "Nos crimes formais, a consumação se dá com a produção do resultado naturalístico, sendo este indispensável para a configuração do delito.",
+      "Nos crimes omissivos próprios, a relevância penal da omissão é condicionada à demonstração do dolo específico do agente em não realizar a conduta devida.",
+      "O erro sobre elementos do tipo, quando inevitável, sempre exclui o dolo, mas pode permitir a punição por crime culposo, se previsto em lei.",
+      "A teoria da imputação objetiva exige, para a configuração do nexo causal, a demonstração de que a conduta do agente criou um risco proibido relevante e que o resultado dela decorrente está dentro do alcance da norma penal.",
+      "O crime impossível, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, configura tentativa punível, desde que demonstrada a intenção do agente."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 73,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-006",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Assinale a opção que apresenta a principal diferença entre o erro de tipo e o erro de proibição.",
+    "options": [
+      "O erro de tipo se refere à falsa noção sobre a realidade fática e os elementos constitutivos do tipo penal, enquanto o erro de proibição se refere à falsa noção quanto à ilicitude da conduta.",
+      "O erro de tipo exclui a culpabilidade e, quando invencível, é causa de isenção de pena, enquanto o erro de proibição exclui a tipicidade.",
+      "O erro de tipo é sempre invencível, enquanto o erro de proibição pode ser vencível ou invencível.",
+      "O erro de tipo se refere à falsa noção sobre a lei penal, enquanto o erro de proibição se à falsa noção sobre os fatos.",
+      "O erro de tipo é irrelevante para o Direito Penal, enquanto o erro de proibição pode atenuar a pena."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 74,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-007",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Claus, médico ginecologista, durante consulta médica da paciente Letícia, de 15 anos, a pretexto de realização de exames ginecológicos de rotina, praticou atos libidinosos. De acordo com o Código Penal em vigor, a conduta narrada",
+    "options": [
+      "não é crime, mas, sim, ilícito civil que deve gerar indenização.",
+      "é tipificada como corrupção de menores (Art. 218 do CP).",
+      "é tipificada como mediação para servir à lascívia de outrem (Art. 227 do CP).",
+      "é tipificada como crime de sedução (Art. 217 do CP).",
+      "é tipificada como violação sexual mediante fraude (Art. 215 do CP)."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 75,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-008",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "De acordo com o Código Penal Militar, assinale a opção que indica os delitos considerados crimes militares em tempos de paz.",
+    "options": [
+      "Os crimes praticados por militar da reserva contra civil.",
+      "Os crimes praticados por civil contra civil em lugar sujeito à administração militar.",
+      "Os crimes praticados por militar da ativa, em lugar sujeito à administração militar, contra civil.",
+      "Os crimes praticados por militar, em situação de atividade ou assemelhada, contra o patrimônio de instituição não militar.",
+      "Os crimes praticados por civil contra militar da reserva."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 76,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-009",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "No dia 15 de janeiro de 2024, João envolveu-se em uma briga de bar, sacou uma faca e desferiu dois golpes na região torácica da vítima Pedro, que sobreviveu. Denunciado e pronunciado, João foi submetido a julgamento pelo Tribunal do Júri e, durante o interrogatório, confessou ter atacado Pedro, mas disse que o fez com a intenção de se defender. Os jurados não aceitaram a tese da legítima defesa e condenaram João pelo crime de homicídio tentado. O Juiz, ao aplicar a pena, verificou que a folha de antecedentes criminais revelava que João possuía uma condenação definitiva pelo crime de receptação, com a pena extinta em 8 de abril de 2017, uma condenação definitiva pelo crime de furto, com a pena extinta em 22 de novembro de 2020, e uma condenação definitiva pela contravenção penal das vias de fato, com a pena extinta em 13 de julho de 2021. A respeito da aplicação da pena, observada a jurisprudência do Superior Tribunal de Justiça, assinale a afirmativa correta.",
+    "options": [
+      "Entre as três condenações definitivas anteriores, apenas duas servem para caracterizar a reincidência.",
+      "A atenuante da confissão espontânea é inaplicável, porque João invocou uma causa de exclusão da ilicitude que não foi reconhecida pelos jurados.",
+      "João é multirreincidente, de modo que a agravante da reincidência deverá preponderar sobre a atenuante da confissão espontânea.",
+      "Apenas uma das condenações definitivas anteriores serve para caracterizar a reincidência, admitindo-se a compensação parcial entre a agravante da reincidência e a atenuante da confissão espontânea, porque a confissão foi qualificada.",
+      "A condenação definitiva anterior pelo crime de receptação não serve para caracterizar a reincidência, tampouco maus antecedentes, porque seus efeitos não podem ser sentidos ad aeternum."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 77,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-010",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Durante o expediente vespertino, em uma pequena joalheria localizada em um centro comercial, um indivíduo trajando roupas comuns e portando o que aparentava ser uma pistola de cor preta, anuncia o assalto. Sem proferir palavras de baixo calão ou ameaças explícitas, o assaltante gesticula com a arma em direção aos atendentes e clientes, exigindo a entrega de todas as joias disponíveis nos mostradores e as que estivessem sendo portadas pelos clientes. Apavorados, os funcionários e clientes obedecem às ordens, e o criminoso subtrai uma certa quantidade de objetos de ouro, fugindo em seguida. A polícia, acionada, perseguiu e abordou um veículo suspeito em uma via próxima. Ao revistar o automóvel, os policiais encontraram uma mochila com algumas joias e um simulacro de pistola idêntico a uma arma de fogo real. O condutor, identificado como Túlio, confessou que usou o simulacro no roubo da joalheria e, ao mostrar que estava armado, exigiu a entrega das joias, o que foi confirmado pelas imagens captadas pelas câmeras de segurança da loja. A perícia oficial avaliou os objetos roubados em cerca de oito salários mínimos e concluiu que a arma, apesar de muito semelhante à verdadeira, era um simulacro. Túlio foi processado e condenado pelo crime de roubo, aplicada pena mínima (quatro anos de reclusão em regime aberto e dez dias-multa no valor unitário mínimo). Considerando o entendimento do Superior Tribunal de Justiça sobre o emprego de simulacro de arma de fogo no crime de roubo e a possibilidade de substituição da pena privativa de liberdade por restritiva de direitos, assinale a afirmativa correta.",
+    "options": [
+      "A utilização de simulacro de arma de fogo no crime de roubo caracteriza violência, o que impede a substituição da pena privativa de liberdade por restritiva de direitos, nos termos do Art. 44, inciso I, do Código Penal.",
+      "A utilização de simulacro de arma de fogo no crime de roubo não caracteriza violência ou grave ameaça, permitindo a substituição da pena privativa de liberdade por restritiva de direitos, caso a pena aplicada seja inferior a quatro anos e o réu preencha os demais requisitos legais.",
+      "A utilização de simulacro de arma de fogo no crime de roubo configura grave ameaça, o que impede a substituição da pena privativa de liberdade por restritiva de direitos, nos termos do Art. 44, inciso I, do Código Penal, mesmo que a pena aplicada seja inferior a quatro anos.",
+      "A possibilidade de substituição da pena privativa de liberdade por restritiva de direitos, no caso de roubo com simulacro de arma de fogo, depende da análise subjetiva do Juiz, que deverá avaliar o grau de intimidação causado à vítima e a periculosidade do agente.",
+      "A substituição da pena privativa de liberdade por restritiva de direitos é vedada em qualquer caso de roubo, independentemente do emprego de violência ou grave ameaça, em razão da natureza do crime e do bem jurídico tutelado (patrimônio)."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 78,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-011",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Assinale a opção que reflete corretamente a legislação e a jurisprudência do Superior Tribunal de Justiça acerca da multa penal.",
+    "options": [
+      "A pena de multa fixada abaixo do valor mínimo de execução fiscal dos débitos da fazenda nacional é inexequível, e a sua inadimplência não impede a imediata extinção da punibilidade do agente.",
+      "A pena de multa aplicada conjuntamente com a pena privativa de liberdade prescreve no prazo de dois anos, porém não corre a prescrição enquanto o condenado estiver recolhido à prisão.",
+      "A multa substitutiva pode ser aplicada às condenações à pena privativa de liberdade inferior a seis meses, ainda que haja pena de multa cumulativamente cominada ao delito.",
+      "Ainda que reconhecido o concurso formal perfeito entre os delitos, as penas de multa de cada um deles devem ser somadas.",
+      "A pena de multa converte-se em pena privativa de liberdade quando ausente justificativa idônea ao descumprimento."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 79,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-012",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Em 1º de janeiro de 2024, João iniciou a execução de um crime de estelionato, enviando e-mails fraudulentos para diversas vítimas. A consumação do crime, com a obtenção da vantagem ilícita, ocorreu em 15 de janeiro de 2024. No dia 10 de janeiro de 2024, entrou em vigor uma nova lei que agravou a pena para o crime de estelionato. Diante da situação hipotética e da jurisprudência dominante dos Tribunais Superiores, assinale a afirmativa correta.",
+    "options": [
+      "Aplica-se a lei vigente em 1º de janeiro de 2024, pois o crime se considera praticado no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+      "Aplica-se a lei vigente em 15 de janeiro de 2024, pois o crime se considera praticado no momento da consumação, quando se reúnem todos os elementos de sua definição legal.",
+      "Aplica-se a lei vigente em 10 de janeiro de 2024, por ser a lei mais grave e ter entrado em vigor durante a execução do crime, prevalecendo o princípio da retroatividade da lei penal mais gravosa.",
+      "Aplica-se a lei mais benéfica ao réu, independentemente da data de sua entrada em vigor, em observância ao princípio da retroatividade da lei penal mais benéfica.",
+      "A questão não pode ser resolvida sem a informação sobre a data do recebimento da denúncia, pois é a partir dela que se define a lei aplicável ao crime de estelionato."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 80,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-013",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Em uma rua erma e durante a madrugada, Fábio foi abordado por Ricardo, que, portando um pequeno pedaço de pau, determinou ao primeiro, sob ameaça de injúria física, que repassasse todo o dinheiro em espécie que possuía. Diante da grave ameaça, Fábio retirou de seu bolso frontal os R$ 400,00 (quatrocentos reais) que dispunha e estendeu uma de suas mãos para entregar a quantia reclamada por Ricardo. Este, quando estava prestes a tomar para si o dinheiro, ouviu o barulho de uma sirene nas proximidades. Julgando ser oriundo de uma viatura policial, Ricardo ficou temeroso, determinou que a vítima guardasse, novamente, o dinheiro, abandonou no chão o pedaço de madeira que portava e deixou o local. Durante a fuga, já na esquina da rua, Ricardo constatou que aquele som escutado por ele era proveniente de uma ambulância que transitava pela localidade. Acerca dos fatos acima relatados, assinale a afirmativa correta.",
+    "options": [
+      "Ricardo deve ser responsabilizado por crime de tentativa de roubo próprio.",
+      "Ricardo deve ser responsabilizado por crime de roubo impróprio consumado.",
+      "Ricardo deve ser responsabilizado por crime de extorsão, na modalidade tentada.",
+      "Há arrependimento eficaz, demandando-se a aplicação do Art. 15 do CP, com consequente afastamento da tentativa do crime de roubo.",
+      "Há desistência voluntária, demandando-se a aplicação do Art. 15 do CP, com consequente afastamento da tentativa do crime de roubo."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 69,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-014",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Sobre a eficácia da Lei Penal no tempo, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para a falsa. ( ) A Lei Penal temporária ou excepcional, mesmo após a sua autorrevogação, goza de ultra-atividade, sendo aplicada ao fato praticado durante a sua vigência. ( ) A lei posterior, que deixa de considerar determinado fato como criminoso, retroage para alcançar fatos anteriores, ainda que definitivamente julgados no âmbito criminal, cessando, em virtude dela, a execução e os efeitos penais e extrapenais da sentença condenatória. ( ) No crime permanente, se este é iniciado sob a eficácia de uma lei e sua situação consumativa danosa persiste já sob a vigência de uma lei nova, aplica-se esta, ainda que mais severa que a primeira, por ela revogada. As afirmativas são, respectivamente,",
+    "options": [
+      "F – F – V.",
+      "V – V – V.",
+      "V – V – F.",
+      "F – V – F.",
+      "V – F – V."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 70,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-015",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Eduardo, reincidente, com 20 anos à época dos fatos, responde pelo crime de furto qualificado após ter quebrado o vidro de um veículo e subtraído, de seu banco traseiro, uma mochila com um computador. O delito referido tem uma pena de reclusão prevista de 2 a 8 anos e multa (Art. 155, § 4º, do CP). Na sentença condenatória, com trânsito em julgado para a acusação, foi afastada a qualificadora, e Eduardo foi condenado por furto simples a uma pena de um ano de reclusão. Transcreve-se, para consulta, o Art. 109 do Código Penal. Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no Art. 110, § 1º, deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se: (Redação dada pela Lei nº 12.234 de 2010). I. em vinte anos, se o máximo da pena é superior a doze; II. em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze; III. em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito; IV. em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro; V. em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois; VI. em três anos, se o máximo da pena é inferior a um ano. (Redação dada pela Lei nº 12.234 de 2010). No que diz respeito à pena privativa de liberdade, assinale a opção que indica o prazo para a prescrição intercorrente da pretensão punitiva e o prazo para a prescrição da pretensão executória, respectivamente.",
+    "options": [
+      "4 anos e 4 anos.",
+      "12 anos e 4 anos.",
+      "2 anos e 2 anos.",
+      "2 anos e 2 anos e 8 meses.",
+      "2 anos e 8 meses e 2 anos e 8 meses."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 71,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-016",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "José, sozinho em casa, à noite, temeroso por conta das ameaças à sua vida que recebera nas semanas anteriores, percebeu um vulto se aproximando de sua residência. Ele acreditou ter visto o vulto fazer um movimento com o braço em direção ao bolso do casaco e, depois, apontando em sua direção. Por isso, José entendeu que o vulto portava uma arma de fogo e, estando também armado, disparou primeiro, causando grave ferimento no desconhecido. Instantes depois, percebeu que era apenas o vizinho tentando entregar-lhe uma correspondência. José foi acusado de tentativa de homicídio e alegou, em sua defesa, que acreditou que seria vítima de um disparo. Sobre a natureza do argumento deduzido pela defesa de José e a consequência jurídico-penal decorrente de sua eventual aceitação, assinale a afirmativa correta.",
+    "options": [
+      "Trata-se de descriminante putativa, tendo por consequência a exclusão do dolo.",
+      "Trata-se de legítima defesa, tendo por consequência a exclusão da ilicitude da conduta.",
+      "Trata-se de legítima defesa putativa, tendo por consequência a exclusão da culpabilidade.",
+      "Trata-se de erro de tipo permissivo, tendo por consequência a exclusão da ilicitude da conduta.",
+      "Trata-se de inexigibilidade de conduta diversa, tendo por consequência a exclusão da culpabilidade."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 72,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-017",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Assinale a opção que identifica, corretamente, quem deverá ser considerado reincidente, caso condenado pelo novo fato imputado.",
+    "options": [
+      "Valéria foi acusada de contrabando ocorrido em 2015, e condenada em 2016, e a sentença transitou em julgado em 2017, mesmo ano em que a pena foi extinta pelo cumprimento. Em 2024, foi acusada de outro delito de contrabando ocorrido em 2023.",
+      "Adriana, no exercício do cargo político de Prefeita, praticou o delito de peculato, fato ocorrido em 2021, tendo sido condenada, definitivamente, em 2023. Ela ainda não foi localizada para o cumprimento de pena, mas foi acusada da prática do delito de estelionato ocorrido em 2022.",
+      "Ana Paula foi definitivamente condenada, em 2022, pela contravenção penal de vias de fato, ocorrida em 2019, tendo iniciado o cumprimento da pena em 2023, mesmo ano em que recebeu indulto pleno. Em 2024, foi acusada da prática de delito de lesão corporal leve.",
+      "Caroline foi condenada por crime militar próprio de deserção, ocorrido em 2019, cuja sentença transitou em julgado em 2021, tendo terminado o cumprimento da pena em 2022, e, em 2024, foi acusada da prática de delito contra o sistema financeiro, cujo fato teria ocorrido em 2023.",
+      "Giovana, condenada com trânsito em julgado da condenação ocorrido em 2014 por um delito de lesão corporal culposa ocorrido em 2011, terminou o cumprimento da pena em 2016. Em 2023, foi denunciada novamente pelo delito de roubo, praticado em 2020."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 73,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-018",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "A Convenção das Nações Unidas contra a Corrupção, conhecida como Convenção de Mérida, estabeleceu medidas de cooperação jurídica internacional para a repressão de delitos de corrupção, lavagem de capitais, peculato, entre outros, dispondo o seguinte:",
+    "options": [
+      "em questões de cooperação internacional, quando a dupla incriminação for um requisito, esse será considerado cumprido se a conduta constitutiva do delito relativo ao qual se solicita assistência for um delito assim qualificado, nos termos da Convenção, independentemente de constituir um delito de acordo com as leis dos Estados Partes.",
+      "os Estados Partes, em conformidade com a sua legislação interna, procurarão agilizar os procedimentos de extradição e simplificar os requisitos probatórios correspondentes quando o pedido de extradição for relacionado à corrupção.",
+      "o Estado Parte em cujo território se encontre um presumido criminoso, se não o extradita quando de um delito contra a Administração Pública pelo fato de ser um de seus cidadãos, estará obrigado, quando solicitado pelo Estado Parte que pede a extradição, a executar a sentença penal estrangeira.",
+      "cada Estado Parte, a fim de atender à solicitação de confisco de bens adquiridos com o proveito das infrações penais qualificadas na Convenção, deverá, em conformidade com a legislação interna, atender às medidas de confisco determinadas por Tribunal de outro Estado Parte, desde que por sentença penal condenatória firme, no prazo de 30 (trinta) dias.",
+      "os Estados Partes devem evitar a transferência de processos e preferir o processamento simultâneo de ações penais em diversos Estados Partes, a fim de que se atinja, em ao menos algum deles, a efetiva condenação dos responsáveis."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 74,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-019",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Gertrudes compra determinado bem de Homero, produto de crime de estelionato praticado por ele, com plena ciência da origem ilícita da coisa. Concluído o inquérito policial, o Ministério Público requer ao Juiz a declaração da extinção da punibilidade do estelionato, por decadência do direito de representação, ao tempo em que oferece denúncia contra Gertrudes pelo crime de receptação dolosa. O Juiz acolhe o requerimento ministerial, declarando extinta a punibilidade do delito de estelionato, e, recebendo a denúncia pelo crime de receptação, determina a citação de Gertrudes para oferecer resposta à acusação. Na resposta, a defesa requer a extensão a Gertrudes da declaração da extinção da punibilidade do fato, argumentando que o crime que lhe é imputado está relacionado ao estelionato. Diante do caso descrito, deverá o Juiz",
+    "options": [
+      "declarar extinta a punibilidade da receptação, pois a extinção da punibilidade de crime que é conexo a outro se comunica a este.",
+      "declarar extinta a punibilidade da receptação, pois a extinção da punibilidade de crime que é elemento de outro se comunica a este.",
+      "declarar extinta a punibilidade da receptação, pois a extinção da punibilidade de crime que é pressuposto de outro se comunica a este.",
+      "não declarar extinta a punibilidade da receptação, pois a extinção da punibilidade de crime que é elemento de outro não se comunica a este.",
+      "não declarar extinta a punibilidade da receptação, pois a extinção da punibilidade de crime que é pressuposto de outro não se comunica a este."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 75,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-020",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "O jurista alemão Claus Roxin, um dos mais relevantes penalistas contemporâneos, faleceu em 18/02/2025. Entre seu vasto legado de contribuição à Dogmática Penal, encontra-se a Teoria da Imputação Objetiva. Assinale a opção que mostra o raciocínio consentâneo com a Teoria da Imputação Objetiva, segundo Roxin.",
+    "options": [
+      "A finalidade do Direito Penal é preservar a vigência do ordenamento jurídico.",
+      "Um resultado apenas pode ser imputado ao tipo objetivo se o agente criou um perigo para o bem jurídico não coberto por um risco permitido.",
+      "O juízo de tipicidade exige a comprovação da tipicidade conglobante, consistente na averiguação da proibição por meio da indagação do alcance proibitivo da norma, não considerada isoladamente.",
+      "O domínio do fato manifesta-se pela possibilidade de o agente continuar ou interromper o desenvolvimento da execução do crime.",
+      "Ação, do ponto de vista jurídico-penal, é conduta socialmente relevante, dominada ou dominável pela vontade humana."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 76,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-021",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Dionísio é presidente da Comissão de Licitações do município de Carunchos e, mensalmente, dirige seu carro até um shopping center onde recebe uma mochila contendo dinheiro pago por um empresário interessado em obter privilégios em certames públicos locais. Dionísio usa tais recursos para adquirir imóveis e os transfere, mediante doação, para sua esposa e filhos menores. Dionísio foi filmado, preso e condenado por decisão transitada em julgado pela prática do crime de corrupção. Sobre a situação hipotética narrada, assinale a afirmativa correta.",
+    "options": [
+      "A partir do trânsito em julgado da condenação, Dionísio perde automaticamente a capacidade para o exercício do poder familiar em relação aos filhos menores para os quais transferiu imóveis adquiridos com os recursos ilicitamente recebidos.",
+      "O veículo utilizado por Dionísio para recolher mensalmente os pagamentos enquadra-se no conceito legal de instrumento do crime e, por essa razão, está sujeito à perda ou ao confisco.",
+      "A eventual progressão do regime de cumprimento da pena aplicada a Dionísio está condicionada à reparação do dano causado ou à devolução do produto do ilícito praticado.",
+      "Os bens correspondentes à diferença entre o valor total do patrimônio de Dionísio e aquele que é compatível com sua renda lícita não podem ser considerados produtos do crime para fins de decretação da perda.",
+      "A perda do cargo público ocupado por Dionísio deverá ser decretada como efeito da condenação criminal somente se a pena privativa de liberdade aplicada for superior a quatro anos."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 77,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-022",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "A Lei nº 13.964/2019 trouxe novidades à sistemática do arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza. Acerca da nova redação do Art. 28 do Código de Processo Penal e da interpretação que o Supremo Tribunal Federal lhe conferiu, assinale a afirmativa correta.",
+    "options": [
+      "A vítima, ou seu representante legal, e a autoridade policial poderão, no prazo de 30 (trinta) dias do recebimento da comunicação do arquivamento, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispõe a respectiva lei orgânica.",
+      "Nas ações penais públicas, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do Poder Executivo da União, dos Estados e dos Municípios.",
+      "Além da vítima ou de seu representante legal, a autoridade judicial competente também poderá submeter a matéria à revisão da instância competente do órgão ministerial, caso verifique patente ilegalidade ou teratologia no ato do arquivamento.",
+      "A Suprema Corte entendeu que a revisão do ato do arquivamento do Ministério Público viola o princípio da inafastabilidade do controle jurisdicional e repristinou a antiga sistemática, na qual cabe ao Poder Judiciário homologar o arquivamento.",
+      "A inovação legislativa depurou o sistema acusatório, na medida em que fixou caber ao Juiz apenas as formalidades necessárias à baixa definitiva dos autos da investigação."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 78,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-023",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Juliano e Pedro decidem subtrair um veículo. Pedro porta arma de fogo, circunstância conhecida pelo comparsa Juliano. Quando a dupla avista um veículo parado no semáforo, Juliano se aproxima e manda a vítima descer e entregar o veículo, ao passo que Pedro aponta a arma de fogo. Assustada com a abordagem, a vítima acelera, Pedro dispara a arma de fogo e atinge a vítima mortalmente. Juliano e Pedro fogem sem levar o veículo, mas são presos por policiais militares que estavam em patrulhamento nos arredores do local do fato. A respeito da responsabilidade penal de Juliano e Pedro, assinale a afirmativa correta.",
+    "options": [
+      "Juliano e Pedro responderão pelo crime de latrocínio tentado.",
+      "Juliano e Pedro responderão pelo crime de latrocínio consumado.",
+      "Pedro responderá pelos crimes de roubo circunstanciado tentado e de homicídio consumado, e Juliano responderá pelo crime de roubo circunstanciado tentado.",
+      "Pedro responderá pelo crime de latrocínio tentado, e Juliano responderá pelo crime de roubo circunstanciado tentado, haja vista que o último não praticou a violência que resultou na morte da vítima.",
+      "Pedro responderá pelo crime de latrocínio consumado, e Juliano responderá pelo crime de roubo circunstanciado tentado, haja vista que o último não praticou a violência que resultou na morte da vítima."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 79,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-024",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Antônio, professor respeitado na escola, ofereceu carona à sua aluna Lívia, adolescente de 13 anos, que aceitou a oferta. Ainda no estacionamento da escola, Antônio acariciou os seios da aluna, beijou-a na boca e, enquanto se despia, foi surpreendido pela diretora da escola, que bateu na janela do carro interrompendo a ação, e em seguida, chamou a Polícia. A respeito da adequação típica da conduta e da incidência da agravante prevista no Art. 61, inciso II, alínea f, do Código Penal (Art. 61. São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: II - ter o agente cometido o crime: f) com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica) e da causa de aumento, prevista no Art. 226, inciso II do Código Penal (Art. 226. A pena é aumentada: II - de metade, se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela), à luz do entendimento do Superior Tribunal de Justiça, assinale a afirmativa correta.",
+    "options": [
+      "Antônio praticou o crime de importunação sexual e não é admissível a incidência concomitante da agravante e da causa de aumento mencionadas.",
+      "Antônio praticou o crime de estupro de vulnerável tentado e não é admissível a incidência concomitante da agravante e da causa de aumento mencionadas.",
+      "Antônio praticou o crime de estupro de vulnerável consumado e é admissível a incidência concomitante da agravante e da causa de aumento mencionadas.",
+      "Antônio praticou o crime de estupro de vulnerável consumado e não é admissível a incidência concomitante da agravante e da causa de aumento mencionadas.",
+      "Antônio praticou o crime de importunação sexual e é admissível a incidência concomitante da agravante e da causa de aumento mencionadas."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 80,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-025",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Sobre as causas de justificação no direito penal brasileiro, é correto afirmar que:",
+    "options": [
+      "adota-se a teoria unitária sobre o estado de necessidade, não se admitindo sua forma exculpante;",
+      "admite-se a alegação de legítima defesa por parte de quem se defende de agressão justificada como também de agressão injusta;",
+      "admite-se a utilização, pela defesa, da tese da legítima defesa da honra em processos referentes a crimes dolosos contra a vida;",
+      "estado de necessidade defensivo é aquele no qual é sacrificado bem jurídico de terceiro alheio à criação do perigo;",
+      "agente de segurança pública que mata alguém ao repelir agressão ou risco de agressão a si mesmo e a terceiro, em contexto de tiroteio, age em estrito cumprimento do dever legal."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 41,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-026",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Sobre as penas restritivas de direito na legislação e na jurisprudência dos tribunais superiores, é correto afirmar que:",
+    "options": [
+      "a prática de crime contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos;",
+      "é vedada a substituição de pena privativa de liberdade por pena restritiva de direitos nos casos de condenação por tráfico de drogas;",
+      "é vedada a substituição por pena restritiva de direitos se o condenado for reincidente em crime doloso;",
+      "admite-se a fixação de pena substitutiva como condição especial ao regime aberto, a critério do juízo sentenciante ou do juízo de execução penal;",
+      "admite-se a execução provisória da pena restritiva de direitos, devendo ser formada guia de recolhimento provisória."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 42,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-027",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Considere a elaboração de uma sentença condenatória pelo crime de incêndio (Art. 250, CP), na seção destinada à dosimetria e fixação da pena privativa de liberdade. Na hipótese, a pena provisória foi fixada em três anos de reclusão e, na terceira etapa, verifica-se a necessidade de aplicação de uma causa de aumento de pena (majorante) em um terço, em razão de o delito ter ocorrido em casa habitada, e também de uma causa de diminuição de pena (minorante) em um terço, porque o crime ocorreu na forma tentada. A pena definitiva será fixada em:",
+    "options": [
+      "três anos, considerando que a majorante e a minorante se compensam;",
+      "quatro anos, considerando que a majorante deverá preponderar;",
+      "dois anos e oito meses, considerando a realização de cálculo em cascata;",
+      "dois anos, considerando que a minorante deverá preponderar;",
+      "um ano, considerando a realização de cálculo em cascata com preponderância da minorante."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 43,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-028",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Sobre as medidas de segurança no direito penal brasileiro, é correto afirmar que:",
+    "options": [
+      "a perícia médica poderá ser realizada a qualquer tempo, se o determinar o juízo da execução;",
+      "não há prazo prescricional previsto para a execução de medida de segurança imposta em sentença absolutória imprópria;",
+      "adota-se, no Brasil, desde o ano de 1984, o sistema dualista cumulativo ou doppio binario quanto às penas e medidas de segurança;",
+      "a internação, ou tratamento ambulatorial, será por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação de periculosidade;",
+      "no caso de ausência de vagas em estabelecimentos hospitalares adequados à realização do tratamento, admite-se a custódia do paciente internado em estabelecimento prisional comum."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 44,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-029",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Jorge encontra-se preso devido a várias condenações pelo mesmo tipo penal, todas com trânsito em julgado. Em petição apresentada pela sua defesa junto à Vara de Execução Penal, ele alega que entrou em vigor nova lei penal mais benigna, revogando causa de aumento de pena que fora aplicada nas condenações e demonstrando, ainda, que os delitos foram praticados em continuidade delitiva, tendo em vista serem da mesma espécie e terem sido cometidos sob as mesmas condições de tempo, lugar e modo de execução. Explica que as penas foram aplicadas em processos criminais distintos e foram, por isso, somadas no processo de execução penal, prejudicando-o. Quanto à petição da defesa, é correto afirmar que:",
+    "options": [
+      "ambas as teses apresentadas pela defesa de Jorge são de competência do juízo de execução penal e podem ser por ele apreciadas e decididas;",
+      "somente a aplicação da lei penal mais benigna compete ao juízo de execução penal, devendo a tese de continuidade delitiva ser objeto de revisão criminal;",
+      "somente a análise e o reconhecimento da continuidade delitiva competem ao juízo de execução penal, devendo a aplicação de lei penal mais benigna ser objeto de revisão criminal;",
+      "a aplicação da lei penal mais benigna compete ao juízo da condenação e a apreciação do pedido de reconhecimento da continuidade delitiva entre as condenações cabe ao juízo de execução penal;",
+      "ambas as teses apresentadas pela defesa de Jorge devem ser objeto de uma ou mais ações de revisão criminal junto ao Tribunal de Justiça de Santa Catarina, não sendo competência do juízo de execução penal apreciar o pedido."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 45,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-030",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Caio, ao tomar conhecimento de que seu amigo Dario pretende furtar o automóvel do vizinho, diz-lhe que, se ele realmente o fizer, poderá levar o veículo para seu sítio, em estado vizinho, mantendo-o escondido no local. Dario efetivamente comete o furto, ocultando o automóvel subtraído no sítio de Caio. Diante do caso narrado, Caio deverá responder por:",
+    "options": [
+      "furto simples;",
+      "furto qualificado;",
+      "receptação própria;",
+      "receptação imprópria;",
+      "favorecimento real."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 46,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-031",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Felipe é flagrado por policiais na posse de pequena quantidade de cocaína, que ele pretendia usar numa festinha. Para não ser conduzido à Delegacia de Polícia, ele lhes oferece a importância de R$ 200,00 em espécie, porém a proposta é recusada pelos policiais, que o levam à Delegacia de Polícia. Diante do caso narrado, a alternativa correspondente à adequação típica da conduta de Felipe, referente ao oferecimento de dinheiro aos policiais, é:",
+    "options": [
+      "fato atípico;",
+      "corrupção ativa consumada;",
+      "tentativa de corrupção ativa;",
+      "corrupção passiva consumada;",
+      "tentativa de corrupção passiva."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 47,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-032",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Durante patrulhamento motorizado de rotina, por volta das 22 horas e 30 minutos, a guarnição comandada pelo sargento Athos e composta pelos soldados Porthos, Aramis e D’Artagnan logrou identificar residência que, segundo Porthos se recordava, havia sido mencionada por um informante como suposto ponto de armazenamento de material entorpecente destinado ao tráfico de drogas. Diante dessa informação, Aramis sugeriu, com a entusiasmada aprovação de Porthos e D’Artagnan, que ingressassem na residência pulando o muro e procedessem a uma revista na área externa da casa. O sargento Athos, no entanto, declarou expressamente seu desacordo, afirmando que sequer sairia da viatura e que não contassem com ele para nada. Mesmo assim, após desembarcarem do veículo, Porthos e Aramis pularam o muro da residência, enquanto D’Artagnan permaneceu no portão, vigiando para o caso de alguém chegar. Após nada ser encontrado na referida revista, os três soldados retornaram à viatura onde o sargento Athos, ainda bastante aborrecido, afirmou que, se não fossem amigos e não trabalhassem juntos há tanto tempo, os prenderia todos em flagrante. Diante do acima exposto, é correto afirmar, em relação às condutas dos policiais militares referidos, que:",
+    "options": [
+      "os soldados Porthos, Aramis e D’Artagnan irão responder em coautoria pelo crime militar de violação de domicílio qualificada e com a causa de aumento de pena por estarem de serviço, enquanto o sargento Athos responderá pelo mesmo crime, mas, com fundamento na omissão penalmente relevante, uma vez que tinha o dever legal de agir para evitar o resultado e podia fazê-lo;",
+      "os soldados Porthos, Aramis e D’Artagnan irão responder pelo crime militar de violação de domicílio qualificada e com a causa de aumento de pena por estarem de serviço, sendo Porthos e Aramis coautores do delito e D’Artagnan partícipe, enquanto o sargento Athos responderá pelo crime militar de prevaricação, ao deixar de prender em flagrante os policiais militares acima referidos, visando a satisfazer o sentimento pessoal de amizade para com eles;",
+      "os soldados Porthos e Aramis irão responder em coautoria pelo crime militar de violação de domicílio qualificada e com a causa de aumento de pena por estarem de serviço, enquanto o sargento Athos e o soldado D’Artagnan responderão pelo crime militar de prevaricação, ao deixarem de prender em flagrante os policiais militares acima referidos, visando a satisfazer o sentimento pessoal de amizade para com eles;",
+      "os soldados Porthos e Aramis irão responder em coautoria pelo crime militar de violação de domicílio qualificada e com a causa de aumento de pena por estarem de serviço, enquanto o sargento Athos e o soldado D’Artagnan responderão pelo mesmo crime, mas com fundamento na omissão penalmente relevante, uma vez que tinham o dever legal de agir para evitar o resultado e podiam fazê-lo;",
+      "os soldados Porthos, Aramis e D’Artagnan irão responder pelo crime militar de violação de domicílio qualificada e com a causa de aumento de pena por estarem de serviço, sendo Porthos e Aramis coautores do delito e D’Artagnan partícipe, enquanto o sargento Athos responderá pelo mesmo crime, mas com fundamento na omissão penalmente relevante, uma vez que tinha o dever legal de agir para evitar o resultado e podia fazê-lo."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 48,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-033",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Riobaldo, sargento da Polícia Militar de um estado da região Sudeste, inconformado com o que entendia ser um volume excessivo de trabalho imposto pelo comandante do Batalhão no qual estava lotado, concertou-se com outros 25 militares da mesma unidade para paralisarem por um dia seu serviço de patrulhamento, exigindo do comandante-geral da corporação a exoneração do comandante do batalhão. Para tanto, decidiram, quando da assunção do serviço, postarem-se sentados no chão, em frente ao portão principal da unidade, impedindo a entrada ou a saída das viaturas utilizadas no patrulhamento ostensivo. Visando a afirmar o caráter pacífico do movimento, Riobaldo e seus companheiros concordaram em estar desarmados e em trajes civis no momento do planejado protesto. No dia marcado, ao se deparar com a ação de seus subordinados, o comandante do Batalhão, coronel Ramiro, em três oportunidades, dirigiu ordem direta aos policiais militares para que cessassem com o protesto e retomassem imediatamente seus afazeres, liberando a entrada principal da unidade. Tal determinação, no entanto, foi expressamente rechaçada pelos subordinados, afirmando que não liberariam a circulação das viaturas nem assumiriam suas funções normais naquele dia. Diante disso, o coronel Ramiro advertiu que iria mobilizar o restante de sua tropa, cerca de 90 homens, para retirar à força Riobaldo e seus colegas de farda. Ato contínuo, surpreendendo Riobaldo e os demais companheiros, o cabo Hermógenes, liderando mais 4 militares, exibiu para o comandante armas de fogo que, até então, traziam escondidas sob suas vestes, dando a entender que iriam resistir a qualquer medida de força por ventura determinada. Diante do acima exposto, é correto afirmar, em relação à conduta dos militares que protestavam, que:",
+    "options": [
+      "Riobaldo e seus companheiros praticaram o crime de conspiração, previsto no Art. 152 do Código Penal Militar, uma vez que se concertaram para a prática do crime de motim (Art. 149 do Código Penal Militar);",
+      "Riobaldo e todos os demais praticaram o crime de motim, na modalidade prevista no inciso I do Art. 149 do Código Penal Militar, uma vez que se negaram a cumprir uma ordem direta de seu superior hierárquico e não houve o efetivo emprego do armamento por parte daqueles que se encontravam armados;",
+      "Riobaldo e todos os policiais militares que se encontravam desarmados praticaram o crime de motim, na modalidade prevista no inciso I do Art. 149 do Código Penal Militar, uma vez que se negaram a cumprir uma ordem direta de seu superior hierárquico, enquanto Hermógenes e os outros quatro militares que se encontravam armados (circunstância não abrangida pelo dolo dos demais) irão responder pelo crime de revolta, previsto no parágrafo único do mesmo Art. 149;",
+      "Riobaldo e todos os policiais militares praticaram o crime de revolta, previsto no parágrafo único do Art. 149 do Código Penal Militar, uma vez que negaram a cumprir uma ordem direta de seu superior hierárquico, comunicando-se a todos a circunstância de Hermógenes e dos outros quatro militares que se encontravam armados;",
+      "Riobaldo e todos os demais policiais militares incidiram em infração disciplinar de natureza grave, uma vez que, conforme a doutrina e a jurisprudência, o lapso temporal do referido protesto não foi suficiente para caracterizar o crime de motim ou de revolta."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 49,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-034",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Por problemas relacionados à saúde mental, Elisa passa a fazer uso de determinado medicamento, por prescrição médica, tendo ciência de que não pode combiná-lo com bebidas alcoólicas, sob pena de alteração na capacidade de entendimento ou de autodeterminação. Em um clube, durante uma festa de casamento, Elisa, após aguardar muito tempo para ser servida, já sedenta, dirige-se a um garçom que havia chegado à sua mesa e pergunta em que consiste a bebida que ele estava levando. O garçom afirma que é um coquetel de frutas, e Elisa então pergunta se contém álcool. O garçom responde de forma pouco clara, no momento em que o volume da música é aumentado, de modo que Elisa entende que se trata de um drink não alcoólico, quando, em verdade, contém vodka, bebida de elevado teor alcoólico. Após se servir da bebida, a combinação do álcool com o medicamento psiquiátrico produz em Elisa poderoso efeito, suprimindo-lhe totalmente a capacidade de entendimento e de autodeterminação, o que a leva a ir para a pista de dança, onde, embalada pela música, começa a se despir, chegando a ficar seminua, com os seios à mostra, até ser contida por terceiros. Diante do caso narrado, é correto afirmar que Elisa:",
+    "options": [
+      "cometeu o crime de ato obsceno, pelo qual responderá normalmente;",
+      "não cometeu o crime de ato obsceno, por ausência de dolo;",
+      "cometeu o crime de ato obsceno, porém ficará isenta de pena;",
+      "não cometeu o crime de ato obsceno, por não lhe ser exigível conduta diversa;",
+      "cometeu o crime de ato obsceno, porém deverá ter a pena substituída por medida de segurança."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 50,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-035",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Instaurado inquérito policial para apurar o crime de tráfico de pessoas previsto no Art. 149-A do Código Penal, o Ministério Público requereu autorização judicial para que as empresas prestadoras de serviços de telecomunicação disponibilizassem imediatamente os meios técnicos adequados que permitissem a localização da vítima. Nesse contexto, é correto afirmar que:",
+    "options": [
+      "não havendo manifestação judicial no prazo de 12 horas, o Ministério Público requisitará às empresas prestadoras de serviço de telecomunicações que disponibilizem imediatamente os meios técnicos adequados, com imediata comunicação ao juiz;",
+      "poderá o representante legal da vítima, uma vez habilitado como assistente, não havendo manifestação judicial em 24 horas, requisitar às empresas prestadoras de serviço de telecomunicações que disponibilizem imediatamente os meios técnicos adequados;",
+      "não havendo manifestação judicial em 24 horas, o Ministério Público requisitará às empresas prestadoras de serviço de telecomunicações que disponibilizem imediatamente os meios técnicos adequados, sendo desnecessária a comunicação ao juiz;",
+      "não concordando o juiz com o requerimento ministerial, o magistrado abrirá vistas ao delegado de polícia, a fim de que este avalie a necessidade e a viabilidade da requisição diretamente às empresas prestadoras de serviço de telecomunicações para a disponibilização dos meios técnicos adequados;",
+      "não concordando o juiz com o requerimento ministerial, por entendê-lo não fundamentado, poderá o magistrado requisitar diretamente às empresas prestadoras de serviço de telecomunicações que disponibilizem imediatamente os meios técnicos adequados."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 51,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-036",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "O delegado de polícia relatou inquérito policial sugerindo o arquivamento da investigação, em razão da inexistência de justa causa para o crime de estelionato cometido por Roberto, por se tratar a hipótese de mero ilícito civil. Nesse caso, poderá o Ministério Público:",
+    "options": [
+      "requerer ao juiz o arquivamento do inquérito policial, devendo o juiz remetê-lo ao procurador-geral em caso de discordância;",
+      "requerer ao juiz a notificação da vítima para que esta se manifeste pela existência, ou não, do crime de estelionato, antes de decidir pelo arquivamento;",
+      "promover fundamentadamente o arquivamento do inquérito policial, submetendo sua manifestação ao juiz competente e comunicando à vítima, ao investigado e à autoridade policial;",
+      "requerer ao juiz fundamentadamente a declaração de extinção da punibilidade do crime de estelionato em razão da inexistência de ilícito criminal;",
+      "promover o arquivamento do inquérito policial, com imediata remessa dos autos ao juízo para homologação."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 52,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-037",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "José, Luiz e Roberto, funcionários públicos e detentores de patrimônios incompatíveis com suas rendas lícitas, foram indiciados pela autoridade policial e, em seguida, denunciados pelo Ministério Público pelos crimes de corrupção e organização criminosa, sendo constatado que se utilizavam de seus cargos para o cometimento dos referidos crimes. Nesse particular, relativamente às medidas que podem ser decretadas na persecução ou instrução criminal, o juiz poderá:",
+    "options": [
+      "decretar, de ofício, o sequestro dos bens correspondentes à diferença entre o valor do patrimônio dos denunciados e aquele que seja compatível com os seus rendimentos lícitos;",
+      "decretar, a requerimento do Ministério Público, o afastamento cautelar dos cargos dos denunciados, sem prejuízo da remuneração, se a medida se fizer necessária à instrução;",
+      "decretar, de ofício, na sentença, a perda dos bens correspondentes à diferença entre o valor do patrimônio dos denunciados e aquele que seja compatível com os seus rendimentos lícitos;",
+      "decretar, a requerimento do Ministério Público, na sentença, a interdição para o exercício de cargo público pelos denunciados, pelo prazo de dez anos subsequentes ao cumprimento da pena;",
+      "determinar, de ofício, o afastamento cautelar dos cargos dos denunciados, com prejuízo da remuneração, em razão da desproporção de seus patrimônios."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 60,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-038",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Alberto, cujo prazo de validade da Carteira Nacional de Habilitação expirara há 25 dias, na condução de um caminhão, à noite, ao fazer arriscada ultrapassagem em trecho de via sinalizado com dupla faixa contínua, acaba colidindo frontalmente com um ônibus, cujo farol esquerdo estava inoperante e com lotação acima da permitida. Da colisão, restam feridos Alberto, que fica preso nas ferragens do veículo, e 18 passageiros do ônibus, além de cinco mortos (o motorista e outros quatro passageiros do ônibus). Diante do caso narrado, é correto afirmar que Alberto:",
+    "options": [
+      "não cometeu crime, pois sua culpa se compensa com a culpa do motorista do ônibus;",
+      "responde somente pelo crime de direção sem habilitação, pois, em relação à colisão, ocorreu por culpa do motorista do ônibus;",
+      "responde por cinco crimes de homicídio culposo na direção de veículo automotor e 18 crimes de lesão corporal culposa na direção de veículo automotor;",
+      "responde por cinco crimes de homicídio culposo na direção de veículo automotor e 18 crimes de lesão corporal culposa na direção de veículo automotor, ambos com a incidência de causa de aumento de pena;",
+      "responde pelos crimes de direção sem habilitação, cinco crimes de homicídio culposo na direção de veículo automotor e 18 crimes de lesão corporal culposa na direção de veículo automotor, os dois últimos com a incidência de causa de aumento de pena."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 41,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-039",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Bernardo, depois de perder a hora para ir para o trabalho, receoso de ser sancionado por seu empregador, o qual já vem reclamando de seus constantes atrasos, decide fabricar uma justificativa para sua falta. Para tanto, vai com seu cachorro a uma clínica veterinária municipal, gerida por uma Organização Social (OS) contratada pela Prefeitura. No local, alega falsamente que seu cachorro está com diarreia, perante o médico veterinário, dr. Caio, contratado da OS, que ali trabalha há três semanas. Após examinar o animal, dr. Caio informa que o cão está bem e que não há necessidade de medicá-lo, orientando Bernardo a alimentá-lo apenas com ração e mantê-lo hidratado. Ato contínuo, Bernardo lhe solicita um atestado, para justificar sua falta ao trabalho, porém dr. Caio se recusa, pois o animal está saudável. Bernardo, então, lhe oferece a importância de vinte reais para que lhe entregue o atestado, e dr. Caio aceita a oferta, entregando-lhe o documento, no qual atesta falsamente que o cachorro está desidratado e enfraquecido, e que permaneceu na clínica, tomando soro na veia, ao longo de todo aquele dia, acompanhado por seu tutor, Bernardo. No dia seguinte, Bernardo entrega o atestado no RH da empresa onde trabalha, para justificar sua falta. Passadas duas semanas, policiais, depois de receberem notícia de que um falso médico veterinário estaria trabalhando na citada clínica, comparecem ao local, onde, após breve averiguação, descobrem que dr. Caio é, na verdade, estudante de veterinária, cursando o segundo ano da faculdade, sendo o fato amplamente noticiado na imprensa. O diretor de RH da empresa onde Bernardo trabalha, ao tomar conhecimento da notícia, resolve examinar melhor o atestado que ele apresentara e, depois de verificar que seu emissor é o mesmo falso médico veterinário citado no noticiário, formaliza notícia de crime à polícia, instruída com o mencionado documento. Diante do caso narrado, é correto afirmar que Bernardo cometeu os crimes de:",
+    "options": [
+      "falsidade ideológica, em sua forma majorada, e de uso de documento falso, ao passo que Caio praticou os delitos de falsidade ideológica e de exercício ilegal da medicina, arte dentária ou farmacêutica;",
+      "corrupção ativa, em sua forma simples, e de uso de documento falso, ao passo que Caio praticou os delitos de falsidade de atestado médico e de exercício ilegal da medicina, arte dentária ou farmacêutica, em sua forma qualificada;",
+      "corrupção ativa, em sua forma simples, e falsidade ideológica, em sua forma majorada, ao passo que Caio praticou o delito de falsidade de atestado médico e a contravenção penal de exercício ilegal de profissão ou atividade;",
+      "corrupção ativa, em sua forma majorada, e de uso de documento falso, ao passo que Caio praticou os delitos de corrupção passiva e de falsificação de documento público, além da contravenção penal de exercício ilegal de profissão ou atividade;",
+      "corrupção ativa e de falsidade ideológica, ambos em suas respectivas formas majoradas, ao passo que Caio praticou os delitos de corrupção passiva, com incidência de causa de aumento de pena, e de falsidade ideológica, em sua forma majorada, além da contravenção penal de exercício ilegal de profissão ou atividade."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 42,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-040",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Juiz de direito, ao proferir sentença condenatória em desfavor de acusado, técnico judiciário do Tribunal de Justiça do Estado de Sergipe, pelo delito de corrupção passiva, crime praticado no exercício do mencionado cargo público, considerando que as circunstâncias judiciais lhe são favoráveis, fixa as penas-base nos mínimos legais (2 anos de reclusão e 10 dias-multa), tornando-as definitivas, à falta de circunstâncias legais e de causas de aumento ou diminuição de pena. Na sequência, estabelece o valor unitário do dia-multa em 1/6 do salário mínimo vigente ao tempo do fato criminoso, em atenção à condição econômica do réu. Diante do exposto, caberá ao magistrado, ainda na sentença:",
+    "options": [
+      "suspender condicionalmente a execução da pena privativa de liberdade e determinar a perda do cargo público;",
+      "substituir a pena privativa de liberdade por uma pena restritiva de direitos ou multa e determinar a perda do cargo público;",
+      "substituir a pena privativa de liberdade por uma pena restritiva de direitos ou multa, não sendo possível determinar a perda do cargo público;",
+      "substituir a pena privativa de liberdade por duas penas restritivas de direitos ou por uma pena restritiva de direitos e multa e determinar a perda do cargo público;",
+      "substituir a pena privativa de liberdade por duas penas restritivas de direitos ou por uma pena restritiva de direitos e multa, não sendo possível determinar a perda do cargo público."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 43,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-041",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Gertrudes e Hilário, irmãos, apaixonados um pelo outro, e mantendo relação amorosa, por não poderem assumir publicamente seu amor incestuoso, celebram, por iniciativa de Gertrudes, um pacto de morte. Para tanto, se trancam na cozinha, onde Hilário, previamente ajustado com Gertrudes, abre os registros de gás do fogão, no intuito de pôr fim às vidas de ambos. Decorrido algum tempo, o porteiro, alertado pelo forte cheiro de gás, arromba as portas do imóvel, inclusive a da cozinha, onde encontra Gertrudes e Hilário desfalecidos. Ato contínuo, fecha os registros de gás e inicia as manobras de socorro a ambos, voltando Hilário à consciência, porém Gertrudes já está morta. Levado a um hospital pelo SAMU, Hilário tem alta no mesmo dia, com plena recuperação de sua saúde. Diante do caso narrado, Hilário deverá responder por:",
+    "options": [
+      "homicídio qualificado;",
+      "homicídio qualificado privilegiado;",
+      "feminicídio, sem a incidência de causa de aumento de pena;",
+      "feminicídio, com a incidência de causa de aumento de pena;",
+      "induzimento, instigação ou auxílio a suicídio ou a automutilação, em sua forma qualificada."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 44,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-042",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "João é pai de Marcelo, uma criança de 11 anos de idade, que com ele coabita. Em certo dia, decidido a praticar sexo anal com o menor, João entrou no quarto de Marcelo e, enquanto se despia, acariciou, sobre o short, a região genital da vítima. A mãe da criança entrou no quarto e, assustada, começou a gritar, provocando a fuga de João. A vizinhança, alertada pelos gritos, deteve João até a chegada da Polícia Militar, que o prendeu em flagrante. O Ministério Público ofereceu denúncia em que imputou a João o crime de estupro de vulnerável. Transcorrida a instrução probatória, os fatos restaram devidamente demonstrados. Acusação e defesa, em alegações finais, debateram, além das provas e da adequação típica da conduta, a incidência da agravante prevista no Art. 61, II, “f”, do Código Penal (Art. 61 - São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime: II - ter o agente cometido o crime: f) com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica) e da causa de aumento prevista no Art. 226, II, do Código Penal (Art. 226. A pena é aumentada: II - de metade, se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela). De acordo com a jurisprudência do Superior Tribunal de Justiça, o magistrado que proferirá sentença deverá:",
+    "options": [
+      "condenar João pela prática do crime de estupro de vulnerável tentado, com a incidência da agravante e da causa de aumento de pena;",
+      "condenar João pela prática do crime de estupro de vulnerável tentado, com a incidência da causa de aumento de pena, e afastar a agravante, para evitar o bis in idem;",
+      "condenar João pela prática do crime de estupro de vulnerável consumado, com a incidência da agravante e da causa de aumento de pena;",
+      "condenar João pela prática do crime de estupro de vulnerável consumado, com a incidência da causa de aumento de pena, e afastar a agravante, para evitar o bis in idem;",
+      "desclassificar a conduta para o crime de importunação sexual, com a incidência da causa de aumento de pena, e afastar a agravante, para evitar o bis in idem."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 46,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-043",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "A Lei nº 14.994/2024 alterou a legislação penal para tornar o feminicídio crime autônomo, agravar a sua pena e a de outros crimes praticados contra a mulher por razões da condição do sexo feminino, bem como para estabelecer outras medidas destinadas a prevenir e coibir a violência praticada contra a mulher. Parte da doutrina afirma que tal lei trouxe um “microssistema antifeminicídio”. Nesse contexto, entre as alterações promovidas no ordenamento jurídico, é correto afirmar que:",
+    "options": [
+      "a progressão da pena para o réu primário condenado pelo crime de feminicídio exige o cumprimento de, ao menos, 50% da pena;",
+      "inexiste o direito à visita íntima ou conjugal para o preso condenado por crime praticado contra a mulher por razões do sexo feminino;",
+      "os crimes de ameaça e perseguição (Arts. 147 e 147-A do Código Penal, respectivamente) praticados contra a mulher por razões do sexo feminino passaram a ser de ação penal pública incondicionada;",
+      "o efeito condenatório da incapacidade para o exercício do poder familiar, da tutela ou da curatela é automático, ao passo que o efeito condenatório da perda de cargo, função pública ou mandato eletivo depende de motivação judicial, na hipótese de crime praticado contra a mulher por razões do sexo feminino;",
+      "a causa de diminuição de pena relativa às hipóteses de crime impelido por motivo de relevante valor social ou moral, ou cometido sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, é aplicável ao feminicídio, excetuado o argumento da legítima defesa da honra, por força da decisão do Supremo Tribunal Federal, na ADPF nº 779."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 47,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-044",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "A respeito dos efeitos patrimoniais da condenação criminal, é correto afirmar que:",
+    "options": [
+      "o juiz pode, de ofício, decretar o confisco alargado;",
+      "não localizado o produto ou o proveito do crime, é inviável a decretação da perda de bens ou valores lícitos equivalentes;",
+      "o instituto do confisco alargado versa uma presunção absoluta de ilicitude dos bens correspondentes à diferença entre o valor do patrimônio do condenado e aquele que seja compatível com o seu rendimento lícito;",
+      "a decretação da perda, como produto ou proveito do crime, dos bens correspondentes à diferença entre o valor do patrimônio do condenado e aquele que seja compatível com o seu rendimento lícito é admissível para as hipóteses de condenação por crime a que a lei comine pena máxima superior a quatro anos;",
+      "para fins de cálculo da diferença entre o valor do patrimônio do condenado e aquele que seja compatível com o seu rendimento lícito, considerar-se-ão integrantes do patrimônio do condenado, além dos bens transferidos a título gratuito, aqueles transferidos mediante contraprestação irrisória, a partir do início da atividade criminal."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 48,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-045",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "João e José foram condenados a 12 anos de reclusão cada um, em razão da prática do crime de roubo agravado pelo concurso de agentes e pelo emprego de arma de fogo. João interpôs recurso de apelação requerendo que fosse diminuída a sua pena em razão do reconhecimento da circunstância atenuante da sua menoridade relativa, por possuir 20 anos à data do crime, bem como do não reconhecimento de sua reincidência, por ser primário e portador de bons antecedentes. José, por sua vez, recorreu visando à anulação da sentença em razão de se basear em provas ilícitas. Diante desse cenário, é correto afirmar que o recurso de apelação interposto por:",
+    "options": [
+      "João poderá aproveitar a José, se for reconhecida a circunstância da menoridade relativa;",
+      "José poderá aproveitar a João, apesar de este não ter impugnado em seu recurso a ilicitude probatória;",
+      "José não poderá aproveitar a João, e o recurso interposto por este não poderá aproveitar a José;",
+      "João poderá aproveitar a José se for reconhecida pelo Tribunal a inexistência da reincidência;",
+      "José não poderá aproveitar a João, mas o recurso interposto por este poderá aproveitar a José."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 55,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-046",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Frederico foi condenado a uma pena de oito anos de reclusão em regime semiaberto em razão da prática do crime de roubo. O Ministério Público recorreu apenas para modificar o regime de pena para fechado. Já a vítima do crime, Emiliano, mesmo não habilitada como assistente, interpôs recurso de apelação dez dias após escoado o prazo do Ministério Público, visando ao aumento da pena do condenado. Por sua vez, Frederico não interpôs recurso em face da sentença que o condenou. Diante desse cenário, o Tribunal:",
+    "options": [
+      "não poderá conhecer do recurso da vítima, pois intempestivo;",
+      "poderá, conhecendo apenas do recurso do Ministério Público, aumentar a pena do condenado;",
+      "poderá, conhecendo apenas do recurso da vítima, reduzir a pena de Frederico, apesar de este não ter recorrido;",
+      "poderá, não conhecendo dos recursos interpostos, estabelecer o regime fechado;",
+      "não poderá conhecer do recurso do Ministério Público, pois a este falta interesse recursal."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 56,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-047",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Em uma relação processual, o juiz de direito competente, ao receber os autos conclusos para sentença, constatou que a causa de pedir versava sobre a interpretação do Art. X da Constituição da República. Ao delinear o conteúdo normativo desse preceito, o magistrado observou que as peculiaridades do caso concreto conferiam maior importância a determinados valores e não a outros, embora todos estivessem albergados pela Constituição brasileira, de natureza compromissória. Ao prestigiar os valores de maior importância, por ocasião da resolução das conflitualidades intrínsecas identificadas no curso do processo de interpretação, o magistrado atribuiu ao significante interpretado um significado distinto daquele defendido pelas partes. Na situação descrita na narrativa, é correto afirmar que:",
+    "options": [
+      "ao atribuir preeminência a alguns valores em detrimento de outros, o magistrado aderiu ao realismo jurídico, distanciando-se da tópica;",
+      "o proceder do magistrado aproximou os momentos de criação e de aplicação do direito, distanciando-se do originalismo e se mostrando sensível ao pensamento problemático;",
+      "ao levar em consideração referenciais axiológicos para o delineamento de um padrão deontológico, o magistrado se distanciou da denominada interpretação constitucional;",
+      "é traço fundamental de uma constituição compromissória que haja equidistância entre as ideologias e os referenciais axiológicos que alberga, de modo que o magistrado não poderia prestigiar alguns em detrimento de outros;",
+      "apesar de o significado normativo apresentar uma relação de sobreposição com o significante interpretado, a dissociação entre ambos é admitida apenas em relação à oscilação dos valores, não em razão de aspectos do problema concreto."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 59,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-048",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Ingrid prestou declaração falsa às autoridades tributárias, ensejando uma redução efetiva do ICMS devido à Fazenda Estadual na competência de janeiro de 2008. Realizada a fiscalização tributária, a diferença de tributo devido foi lançada definitivamente em fevereiro de 2011, quando foi apresentada a representação fiscal para fins penais. Ingrid foi denunciada, e a denúncia foi recebida em março de 2016. A sentença, prolatada em setembro de 2019, foi mantida por acórdão datado de janeiro de 2022, condenando Ingrid a uma pena de dois anos de reclusão, rejeitando-se os recursos interpostos por acusação e defesa. Apenas Ingrid interpôs tempestivo recurso especial, rejeitado em 2024. Sabendo-se que Ingrid é reincidente e que a pena cominada ao delito imputado é de dois a cinco anos, é correto afirmar, a respeito da prescrição, que:",
+    "options": [
+      "tendo em vista a data do fato e a ultratividade da lei penal benéfica, ocorreu a prescrição da pretensão punitiva pela pena concretamente aplicada, entre a data do fato e o recebimento da denúncia;",
+      "de acordo com o entendimento do Supremo Tribunal Federal, conta-se a prescrição da pretensão executória desde o trânsito em julgado para a acusação, o que ainda não ocorreu;",
+      "ocorreu a prescrição da pretensão punitiva pela pena abstratamente cominada ao delito entre a data do fato e o recebimento da denúncia;",
+      "o desprovimento do recurso especial faz retroagir a data do trânsito em julgado ao escoamento do prazo recursal após o julgamento da apelação;",
+      "a publicação do acórdão que meramente confirma a sentença condenatória é causa interruptiva da prescrição, cujo prazo não se altera pela reincidência da condenada."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 41,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-049",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Em uma festa voltada para maiores de 18 anos, Tarso conheceu Flávio. Após algumas conversas, decidiram praticar um delito de roubo, sendo certo que Flávio trazia consigo uma pistola de uso restrito. Assim, Tarso realizou a abordagem e deu ordens às vítimas, enquanto Flávio empunhava a arma de fogo. Dessa forma, ambos subtraíram o veículo que pertencia ao casal Carol e Antônio, casados em comunhão de bens. No mesmo contexto, subtraíram a bolsa e demais pertences pessoais de Carol. Logo após a subtração, ambos foram abordados por uma equipe policial, tendo sido constatado que Flávio era menor de idade (fato que não era do conhecimento de Tarso) e portava a referida arma, que foi apreendida e periciada, tendo sido constatada a sua potencialidade lesiva. Diante dos fatos, em relação à ação de Tarso, é correto afirmar que houve:",
+    "options": [
+      "dois roubos em continuidade delitiva, sem a incidência da causa de aumento de pena relativa à pluralidade de agentes, diante da menoridade de Flávio;",
+      "dois roubos em concurso formal, com a incidência das causas de aumento de pena relativas à pluralidade de agentes e ao emprego de arma de fogo, sem a incidência do delito de corrupção de menores, ante o erro de tipo;",
+      "dois roubos em concurso formal, sem a incidência da causa de aumento de pena relativa ao emprego de arma de fogo, pois esta foi empregada exclusivamente por Flávio, na modalidade tentada, diante da abordagem policial;",
+      "um único roubo em concurso formal com o delito de corrupção de menores, o que afasta a causa de aumento de pena relativa ao concurso de agentes, por se tratar de bis in idem, incidindo, apenas, a causa de aumento de pena relativa ao emprego de arma de fogo;",
+      "um único roubo circunstanciado pelo concurso de agentes e pelo emprego de arma de fogo, em concurso material com o delito de posse de arma de fogo de uso proibido."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 42,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-050",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "A fixação da pena privativa de liberdade deve ser realizada pelo método trifásico, cabendo, na segunda fase, a aplicação de atenuantes e agravantes. Sobre o tema, é correto afirmar que:",
+    "options": [
+      "a jurisprudência pacífica dos Tribunais Superiores determina a aplicação da atenuante da confissão espontânea à confissão qualificada;",
+      "seguindo o critério de preponderância estabelecido pelo Código Penal, a reincidência específica prepondera sobre a confissão espontânea, ao passo que a reincidência genérica admite a integral compensação;",
+      "a confissão deve atenuar a pena, ainda que retratada, se houver servido à apuração dos fatos;",
+      "a incidência da atenuante da confissão espontânea pode conduzir a pena a patamar abaixo do mínimo legal;",
+      "a confissão atenua a pena desde que utilizada, pelo julgador, para fundamentar a condenação."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 43,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-051",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "André se ofereceu para prestar os cuidados à filha de Mariana, Yasmin, de 9 anos de idade, para que a mãe pudesse trabalhar. Ato contínuo, André passou a praticar e filmar atos sexuais com a menor, produzindo conteúdo pedopornográfico que era vendido na rede mundial de computadores. A investigação policial logrou encontrar, no computador de André, vasto material pedopornográfico armazenado. A prova pericial comprovou a efetiva prática de atos sexuais com a menor Yasmin, o que determinou a propositura de ação penal. Sobre a conduta de André, é correto afirmar que:",
+    "options": [
+      "pelo princípio da especialidade, André deve responder pelo delito de exploração sexual de criança, crime previsto no Código Penal, em concurso material com o delito de venda de material pedopornográfico, que absorve o delito de armazenamento;",
+      "André deve responder pelo delito de venda de material pedopornográfico, previsto no ECA, absorvendo o delito de armazenamento, em concurso material com o estupro de vulnerável;",
+      "há concurso formal perfeito entre os delitos de estupro de vulnerável, venda de material pedopornográfico e armazenamento de material pedopornográfico;",
+      "há concurso material entre os delitos de estupro de vulnerável, venda de material pedopornográfico e armazenamento de material pedopornográfico;",
+      "a prescrição da pretensão punitiva relacionada aos fatos somente terá início a partir da data em que Yasmin atingir a maioridade."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 44,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-052",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "Sobre a criminalização de condutas e a correlação com a teoria do bem jurídico, bem como com os demais princípios aplicáveis, é correto afirmar que:",
+    "options": [
+      "o princípio da proteção penal do bem jurídico está materialmente implícito na Constituição da República, a partir da garantia da inafastabilidade da jurisdição;",
+      "o crime de redução à condição análoga à de escravo pressupõe uma restrição da liberdade ou alguma forma coativa de ação, pois, se houver consentimento do trabalhador com as condições degradantes, pelo princípio volenti non fit iniuria, afasta-se a ilicitude do fato;",
+      "o paternalismo é rechaçado pelo direito penal brasileiro, firme na concepção de um direito penal fragmentário e consentâneo com liberdades individuais, impedindo-se o Estado de intervir na vontade de pessoas maiores e capazes;",
+      "apenas é legítima a punição da instigação e do auxílio quando houver uma conduta típica praticada pelo executor da ação; sem isso, não se consideram ofendidos bens jurídicos relevantes;",
+      "o Supremo Tribunal Federal, ao declarar a inconstitucionalidade da contravenção penal de vadiagem, se fundamentou na violação do princípio constitucional da culpabilidade, pois esse delito se baseia em uma ideia de direito penal do autor."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 45,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-053",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Cinco anos após o divórcio, José, sem aceitar que sua ex-esposa, Rita, tivesse iniciado um novo relacionamento, passou a, reiteradamente, persegui-la em seu local de trabalho e em sua residência, ameaçando provocar a ela mal injusto e grave. Inconformada, Rita buscou a Delegacia de Polícia e formulou requerimento de medidas protetivas de urgência, tendo sido deferida a proibição de contato e aproximação. Após ser devidamente intimado, José retornou à casa de Rita e, inconformado, desferiu-lhe vários socos e pontapés, sob os gritos de “vou te matar!”. As agressões cessaram após Rita ser socorrida por terceiros. Rita sofreu risco de vida, mas, em 15 dias, retornou às suas atividades habituais, estando plenamente recuperada. Sobre os fatos, é correto afirmar que José praticou os delitos de:",
+    "options": [
+      "perseguição, ameaça, tentativa de feminicídio e violação de medida protetiva de urgência, em concurso material; o delito de ameaça somente se processa mediante representação da ofendida;",
+      "ameaça e lesão corporal de natureza grave, que absorve o delito de violação de medida protetiva de urgência; todos os delitos são de ação penal pública incondicionada;",
+      "perseguição, violação de medida protetiva de urgência e tentativa de feminicídio, que absorve o delito de ameaça, em concurso material; todos os delitos são de ação penal pública incondicionada;",
+      "perseguição, lesão corporal leve, ameaça e violação de medida protetiva de urgência, em concurso material; todos os delitos são de ação penal pública incondicionada;",
+      "perseguição e tentativa de feminicídio, em concurso material, que absorvem os delitos de ameaça e violação de medida protetiva de urgência; todos os delitos são de ação penal pública incondicionada."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 46,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    },
+    "status": "annulled",
+    "reviewNote": "Questão 46 do concurso de Juiz Substituto TJ-MS 2025, tipo 1, anulada no gabarito definitivo (Edital nº 01/2026, DJE de 21/01/2026). Excluída dos sorteios; o índice anterior foi preservado apenas para histórico."
+  },
+  {
+    "id": "penal-054",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Caio flagrou a sua namorada, Tícia, aos beijos com Mévio. Furibundo, Caio passou a efetuar disparos de arma de fogo contra ambos, encurralando as vítimas contra uma movimentada avenida, com a intenção de matá-los. Ao ser alvo dos disparos, Mévio pôs-se a correr e, para fugir da agressão de Caio, atravessou a avenida sem cautela, vindo a ser atropelado, o que causou sua morte. Após efetuar cerca de quatro disparos na direção das vítimas, sem atingi-las, Caio olhou atentamente para Tícia, declarando seu amor, e cessou voluntariamente os disparos. Tícia, entretanto, sofreu uma parada cardiorrespiratória e faleceu, imediatamente. A respeito dos fatos, é correto afirmar que Caio:",
+    "options": [
+      "responde pela morte de Tícia, de forma consumada, de acordo com a teoria da causalidade adequada;",
+      "responde pela morte de Mévio, de forma consumada, de acordo com a teoria da imputação objetiva;",
+      "responde pela morte de Tícia, de forma tentada, ante a ocorrência de desistência voluntária;",
+      "responde pela morte de Mévio, de forma tentada, de acordo com a teoria da imputação objetiva;",
+      "não responde por nenhuma morte, nem de forma consumada nem de forma tentada, de acordo com a teoria da causalidade adequada."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 47,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-055",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "No ano de 2022, Peter Sand, cidadão estrangeiro, cometeu, no exterior, o crime de uso de documento falsificado (certificado de vacinação contra a covid-19), que constava como emitido pela República Federativa do Brasil. As autoridades brasileiras requereram sua extradição em 2023, mas o país estrangeiro negou o pleito e não o submeteu a julgamento, embora sua legislação também tipifique criminalmente tal conduta. Ainda assim, Peter resolveu ingressar voluntariamente no território brasileiro no ano de 2025. Considerando tal situação hipotética, é correto afirmar que:",
+    "options": [
+      "Peter poderá ser punido segundo a lei penal brasileira, com base no princípio da extraterritorialidade incondicionada;",
+      "a lei penal brasileira não pode ser aplicada, pois o crime não ofendeu bens jurídicos titulados exclusivamente por cidadão brasileiro;",
+      "Peter não poderá ser punido no Brasil, pois a aplicabilidade da lei penal brasileira limita-se a condutas cometidas no território nacional;",
+      "a lei penal brasileira será aplicável se o crime também for punível no país estrangeiro, independentemente de outros fatores;",
+      "Peter só poderá ser punido com a lei penal brasileira se houver concordância do país estrangeiro, já que ele é cidadão estrangeiro e o crime foi cometido fora do Brasil."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 48,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-056",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Durante uma luta oficial de artes marciais, devidamente regulamentada por federação esportiva e autorizada pelas autoridades competentes, o atleta Pedro aplicou um golpe permitido pelas regras do torneio, que resultou em fratura exposta no braço do atleta Felipe. O golpe foi executado de maneira técnica, mas a gravidade do ferimento causado demandou a internação hospitalar de Felipe por dois meses. Envergonhado com a derrota, Felipe decidiu registrar ocorrência policial por lesão corporal grave. Diante de tal situação hipotética, é correto afirmar que Pedro:",
+    "options": [
+      "não poderá ser punido, pois agiu em legítima defesa ao se proteger durante a luta;",
+      "agiu em estado de necessidade, pois a única alternativa para evitar ser nocauteado era aplicar o golpe que causou a lesão;",
+      "responderá penalmente, pois o resultado lesivo extrapolou o limite do que seria razoável em uma competição esportiva;",
+      "responderá por lesão corporal grave, pois o consentimento do ofendido não tem validade em práticas esportivas que envolvem riscos à integridade física;",
+      "não praticou crime, pois sua conduta está amparada pela causa excludente da ilicitude baseada no consentimento do ofendido e no risco permitido."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 49,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-057",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Ricardilson, primário e sem registro de maus antecedentes, foi condenado, por sentença penal transitada em julgado, a seis anos de reclusão pela prática de crime de peculato (Art. 312 do Código Penal), praticado no exercício de suas funções como auxiliar administrativo do Ministério da Justiça. A sentença não mencionou expressamente a perda do cargo público. Ricardilson iniciou o cumprimento da pena em regime semiaberto e pretende, após o cumprimento de parte da pena, retornar ao cargo que ocupava antes da condenação. Diante de tal situação hipotética, é correto afirmar, segundo a legislação penal vigente, que:",
+    "options": [
+      "Ricardilson poderá retomar seu posto após o cumprimento da pena, já que a sentença não impôs expressamente a perda do cargo público;",
+      "Ricardilson perdeu automaticamente o cargo público, pois o crime foi cometido com abuso de função pública, e tal efeito incide independentemente de menção na sentença;",
+      "a perda do cargo público ocupado por Ricardilson só pode ser decretada após regular processo administrativo-disciplinar conduzido pelo Poder Executivo;",
+      "a perda do cargo público ocupado por Ricardilson depende da ocorrência de reincidência específica, sendo inaplicável no caso de réu primário;",
+      "Ricardilson poderá manter o cargo público, pois não praticou crime hediondo e, por isso, não incide o efeito secundário da condenação."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 50,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-058",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "A autoridade policial instaurou inquérito para apurar crime de furto mediante fraude praticado em face da vítima Marluce. A autoridade policial relatou o inquérito indiciando Ricardo e remeteu os autos ao Ministério Público, o qual, porém, promoveu o arquivamento fundamentadamente por entender que não havia indícios mínimos razoáveis da autoria do crime, notificando no prazo legal a autoridade policial, o juízo, o indiciado e a vítima. Diante desse cenário, é correto afirmar que poderá:",
+    "options": [
+      "a autoridade policial, em caso de discordância, submeter a matéria à instância revisora do Ministério Público;",
+      "a vítima, em caso de discordância, submeter a matéria à instância revisora do Ministério Público;",
+      "o indiciado, em caso de discordância, submeter a matéria à instância revisora do Ministério Público;",
+      "o juiz, em caso de discordância, mandar desarquivar os autos de inquérito policial;",
+      "a vítima ajuizar ação privada subsidiária da pública em face do indiciado."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 51,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-059",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Parmênides, vítima do crime de estelionato, diante da inércia do Ministério Público em se manifestar no prazo legal após encerrada a investigação, ajuizou ação penal subsidiária em face de Diógenes, imputando a este o referido crime patrimonial. Parmênides, no entanto, durante o curso da ação penal, não compareceu à audiência designada para instrução e, apesar de intimado, deixou de dar andamento ao feito por dois meses seguidos. Diante desse contexto, é correto afirmar que deverá:",
+    "options": [
+      "o juiz nomear a Defensoria Pública para prosseguir no feito;",
+      "o juiz extinguir o feito em razão da ocorrência da perempção;",
+      "o Ministério Público retomar a ação como parte principal;",
+      "o juiz extinguir o feito em razão da ocorrência da renúncia ao direito de representação;",
+      "o juiz extinguir o feito em razão da ocorrência do perdão tácito do querelante."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 52,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-060",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Gustavo foi indiciado pelo crime de lavagem de dinheiro, sendo apurada no mesmo feito a prática dos crimes antecedentes de corrupção e de extorsão. Contudo, relativamente ao patrimônio de Gustavo, bens que constituíssem produto ou proveito dos referidos crimes não foram encontrados no país, apenas no exterior. Além disso, não se teve como apurar, até o fim do processo, a diferença entre o valor do patrimônio de Gustavo e aquele que seria compatível com o seu rendimento lícito. Nesse contexto, no tocante às medidas cautelares, na fase pré-processual, e ao perdimento do produto ou proveito dos referidos crimes, a ser decretado em possível sentença condenatória, é correto afirmar que poderá:",
+    "options": [
+      "o Ministério Público requerer o sequestro dos bens de Gustavo pelo equivalente ao produto ou proveito dos referidos crimes;",
+      "o juiz, quando da sentença condenatória, decretar de ofício a perda alargada dos bens de Gustavo;",
+      "o Ministério Público requerer, em alegações finais, a decretação da perda alargada dos bens de Gustavo;",
+      "o Ministério Público requerer, com o oferecimento da denúncia, o arresto alargado dos bens de Gustavo;",
+      "o juiz, quando da sentença condenatória, decretar o arresto alargado dos bens de Gustavo, relativamente ao produto ou proveito dos referidos crimes."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 54,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-061",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Lucas e Serafim, primários, foram acusados, em conjunto, de praticarem um furto mediante fraude ocorrido em setembro de 2015. Recebida a denúncia em 2016, a sentença foi prolatada em 2018, absolvendo Lucas e condenando Serafim. Interposto recurso por Serafim e pelo Ministério Público, o tribunal deu provimento à apelação do Ministério Público para condenar Lucas, igualmente, conforme acórdão publicado em 2021, tendo havido certidão de trânsito em julgado no mesmo ano. Ambos restaram condenados a uma pena de 2 anos de reclusão, substituída por restritiva de direitos de prestação de serviços à comunidade e prestação pecuniária, além de multa cumulativa. Lucas iniciou o cumprimento da pena restritiva e, após cumprido pouco mais da metade das penas, interrompeu o cumprimento em 2022, sendo apurado saldo para conversão em 11 meses de reclusão. Serafim participou da audiência em 2023, tendo sido encaminhado à instituição para o cumprimento das penas; porém, não se apresentou ao local onde deveria prestar os serviços à comunidade e não pagou a prestação pecuniária ou a multa. Sobre os fatos, é correto afirmar que:",
+    "options": [
+      "a pena de multa cumulativamente aplicada aos condenados encontra-se prescrita;",
+      "a pena de Lucas foi atingida pela prescrição da pretensão executória em 2025;",
+      "a pena de Serafim foi atingida pela prescrição da pretensão executória em 2025;",
+      "ambos se beneficiam da prescrição da pretensão punitiva pela pena concretamente aplicada;",
+      "nenhum dos dois condenados se beneficia de qualquer prescrição."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 41,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-062",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "À luz da jurisprudência consolidada do Superior Tribunal de Justiça, é correto afirmar que:",
+    "options": [
+      "não é cabível a aplicação da continuidade delitiva em crimes dolosos contra a vida;",
+      "as penas de multa, no concurso formal próprio ou impróprio, deverão ser somadas;",
+      "em nenhuma hipótese, é possível exasperar a pena-base pela existência de maus antecedentes e, na segunda fase, agravar a pena pela presença de reincidência penal;",
+      "a presença de inquéritos policiais ou ações penais em curso não se presta a avaliar negativamente os maus antecedentes, mas autoriza a valoração negativa da personalidade do agente;",
+      "a detração do período de prisão preventiva por fato diverso só é possível se o período de prisão for anterior à prática do novo crime."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 42,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-063",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Manoela, médica, passava de carro quando viu um transeunte atropelado em estado gravíssimo. Entretanto, ela se dirigia à cerimônia de seu casamento, já estava vestida de noiva, e o atendimento certamente importaria grande transtorno para as núpcias. Assim, Manoela limitou-se a ligar para o Corpo de Bombeiros e solicitar socorro imediato. O atendimento chegou cerca de 15 minutos depois, mas a vítima veio a óbito, em razão da gravidade dos ferimentos. É correto afirmar que Manoela:",
+    "options": [
+      "não se omitiu porque, ao acionar o socorro, atendeu a um dos mandamentos que excluem o tipo penal;",
+      "responde por crime omissivo próprio, diante de seu dever legal de enfrentar o perigo;",
+      "ocupa a posição de garantidora e não podia se omitir do seu dever de atendimento, razão pela qual responde por crime omissivo impróprio;",
+      "responde pelo crime omissivo impróprio, porque seu comportamento anterior criou o risco de ocorrência do resultado;",
+      "tem por lei a obrigação de cuidado, razão pela qual responde pelo crime omissivo próprio, em virtude de conduta omissiva."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 43,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-064",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Alberto, após ingressar em instalação subterrânea de companhia telefônica, dali retira 120 metros de cabos de telefonia, no valor de R$ 2.000,00. Posteriormente, ele queima os cabos, deles extraindo cobre, que vende a Bernardo, proprietário de um ferro-velho, ao preço de R$ 500,00. Na ocasião da transação, Alberto não informa a Bernardo a origem do metal, tampouco lhe fornece qualquer documentação de sua procedência. Alberto possui condenação anterior definitiva por crime de roubo, na forma tentada, tendo sido suspensa condicionalmente a execução da pena de reclusão aplicada, iniciando-se o período de prova 6 anos antes da prática do fato ora descrito, com extinção da pena, pelo decurso do período de prova sem revogação, 2 anos depois da audiência admonitória. Diante do caso narrado, Alberto e Bernardo cometeram, respectivamente, crimes de:",
+    "options": [
+      "furto qualificado e receptação dolosa;",
+      "furto privilegiado e receptação culposa;",
+      "furto qualificado e receptação qualificada;",
+      "furto qualificado privilegiado e receptação culposa;",
+      "furto qualificado privilegiado e receptação qualificada."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 44,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-065",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Caio, depois de se desentender com Dario, seu colega de classe, sobre a elaboração de um trabalho universitário, desfere socos contra ele. Dario, para se defender, e com o uso moderado dos meios necessários, revida, também golpeando o colega a socos. A briga cessa logo depois, graças à intervenção de terceiros. Do ocorrido, resultam lesões corporais leves (hematomas) em ambos, causadas pelos socos que um deu no outro, bem como a inutilização permanente do dedo mínimo da mão direita de Caio, produzida por um dos socos que ele desferiu contra Dario. Diante do caso narrado, é correto afirmar que:",
+    "options": [
+      "Caio cometeu crime de lesão corporal leve, ao passo que Dario cometeu crime de lesão corporal qualificada por inutilização de membro;",
+      "Caio cometeu crime de lesão corporal leve, enquanto Dario cometeu crime de lesão corporal qualificada por debilidade permanente de membro;",
+      "Caio e Dario cometeram crime de lesão corporal leve, podendo o juiz substituir a pena de detenção por multa, já que as lesões foram recíprocas;",
+      "Caio cometeu crime de lesão corporal leve, podendo o juiz substituir a pena de detenção por multa, pois as lesões foram recíprocas, ao passo que Dario não cometeu crime;",
+      "Caio cometeu crime de lesão corporal leve, podendo o juiz substituir a pena de detenção por multa, já que as lesões foram recíprocas, ao passo que Dario cometeu crime de lesão corporal qualificada por debilidade permanente de membro."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 45,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-066",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Em uma rodovia estadual de Goiás, Elmo foi flagrado por policiais enquanto transportava, escondida sob o painel de seu automóvel, uma arma de fogo de uso restrito, sem autorização e em desacordo com determinação legal ou regulamentar, restando apurado que a arma era de fabricação norte-americana. Diante do caso narrado, Elmo praticou crime(s) de:",
+    "options": [
+      "tráfico internacional de arma de fogo;",
+      "posse ou porte ilegal de arma de fogo de uso restrito;",
+      "tráfico internacional de arma de fogo, com a incidência de causa de aumento de pena;",
+      "posse ou porte ilegal de arma de fogo de uso restrito, com a incidência de causa de aumento de pena;",
+      "posse ou porte ilegal de arma de fogo de uso restrito e tráfico internacional de arma de fogo, com a incidência de causa de aumento de pena."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 46,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-067",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Fabrício, ao avistar Gertrudes falando ao celular em via pública, e percebendo que ela não estava muito atenta, arrebata o aparelho de sua mão e, logo após, para que ela não reaja, lhe aponta um simulacro de arma de fogo. Gertrudes, contudo, não se intimida e grita por socorro, alertando policiais em patrulhamento. Estes, após breve perseguição, detêm Fabrício, na posse de quem recuperam o celular da vítima. No caso narrado, Fabrício cometeu crime(s) de:",
+    "options": [
+      "roubo próprio;",
+      "roubo impróprio;",
+      "roubo, na forma tentada;",
+      "furto, na forma tentada, e ameaça;",
+      "roubo circunstanciado pelo emprego de arma."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 47,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-068",
+    "category": "penal",
+    "difficulty": 1,
+    "question": "No Art. 107, o Código Penal arrola diversas causas extintivas da punibilidade, dentre elas a anistia, a graça e o indulto. Acerca dessas causas, é correto afirmar que:",
+    "options": [
+      "a anistia é de competência privativa da União, sendo concedida mediante decreto do presidente da República;",
+      "o indulto e a graça extinguem todos os efeitos penais da condenação, mas não atingem os efeitos extrapenais;",
+      "a concessão de indulto é cabível ao condenado por tráfico ilícito de drogas, na forma privilegiada, mas não a concessão de graça;",
+      "a anistia retira somente os efeitos penais principais da condenação, mantendo os efeitos penais secundários e os extrapenais;",
+      "o indulto e a graça são de competência privativa do presidente da República, que pode delegá-la a outras autoridades, previstas na Constituição da República."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 48,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-069",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Jorge, em um amigo oculto de final de ano organizado em sua turma de faculdade, sabedor de que Kátia, sua colega, é usuária de drogas, a presenteia com 20 gramas de Cannabis sativa L. (maconha). Assim que recebe o presente, ela o convida para fumarem juntos a substância, oferecendo-a; ele, porém, agradece e recusa, dizendo-se “careta”. Diante do caso narrado, é correto afirmar que:",
+    "options": [
+      "Jorge e Kátia não cometeram crime, mas apenas infração administrativa;",
+      "Jorge e Kátia cometeram crime de tráfico ilícito de drogas, na forma privilegiada;",
+      "Jorge e Kátia cometeram crime de tráfico ilícito de drogas, sendo Kátia na forma tentada;",
+      "Jorge e Kátia cometeram crime de tráfico ilícito de drogas, sendo Kátia na forma privilegiada;",
+      "Jorge cometeu crime de tráfico ilícito de drogas, na forma privilegiada, ao passo que Kátia não cometeu crime, mas apenas infração administrativa."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 49,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-070",
+    "category": "penal",
+    "difficulty": 3,
+    "question": "Leopoldo, não reincidente, é credor do comerciante Mateus, que lhe deve a importância de R$ 10.000,00, dívida vencida há mais de 6 meses. Inconformado com a situação, Leopoldo ingressa na loja de Mateus, de onde subtrai, dissimuladamente, uma mercadoria, no valor de R$ 1.000,00, colocando-a sob seu casaco, com o comprovado intuito de tomá-la como parte do pagamento de seu crédito. Porém, ao sair da loja, a etiqueta eletrônica da mercadoria dispara um sinal sonoro, o que leva Mateus e seguranças do local a deterem Leopoldo, ainda na posse da mercadoria. No caso narrado, Leopoldo:",
+    "options": [
+      "não cometeu crime;",
+      "cometeu crime de furto simples;",
+      "cometeu crime de furto privilegiado;",
+      "cometeu crime de exercício arbitrário das próprias razões;",
+      "cometeu crime de exercício arbitrário das próprias razões, na forma tentada."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 50,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-071",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "João foi vítima de crime de furto cometido por Pedro. Após a conclusão das investigações policiais, Pedro foi indiciado com robusta prova e os autos foram remetidos ao Ministério Público, que não tomou qualquer providência no prazo legal. Com cópias do inquérito, João ajuizou, por intermédio de seu advogado, ação privada subsidiária em face de Pedro. Após ser notificado do ajuizamento da ação penal, o promotor de justiça promoveu de imediato o arquivamento não fundamentado do inquérito e notificou apenas o juízo. Diante desse cenário, o juiz deve:",
+    "options": [
+      "receber a ação penal subsidiária, pois há justa causa e legitimidade;",
+      "rejeitar a ação subsidiária, pois o Ministério Público promoveu o arquivamento;",
+      "remeter a ação subsidiária à instância revisora do Ministério Público;",
+      "homologar o arquivamento do titular da ação penal e rejeitar a ação penal subsidiária;",
+      "instar o Ministério Público a retomar a ação como parte principal."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 58,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-072",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "Paulo, Pedro, Plínio e Patrick são investigados por integrarem e constituírem organização criminosa voltada para a prática de crime de roubo e extorsão. O Ministério Público entabulou com Plínio, líder da organização criminosa, acordo de colaboração premiada prevendo o perdão judicial, com a renúncia ao direito, por parte do investigado, de impugnar a decisão homologatória do acordo. Como se tratava do benefício do perdão judicial, ato do juiz, este participou das negociações entre as partes com vistas à homologação. Diante desse contexto, é correto afirmar que o juiz:",
+    "options": [
+      "poderia ter participado das negociações, e poderá homologar a cláusula da renúncia à impugnação;",
+      "poderia ter participado das negociações, mas não poderá homologar a cláusula da renúncia à impugnação;",
+      "não poderia ter participado das negociações, e não poderá homologar a cláusula da renúncia à impugnação;",
+      "não poderia participar das negociações, mas poderá homologar a cláusula da renúncia à impugnação;",
+      "não poderá homologar a cláusula da renúncia à impugnação, por se tratar do líder da organização criminosa."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 59,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "penal-073",
+    "category": "penal",
+    "difficulty": 2,
+    "question": "João foi denunciado pela prática de determinado crime cuja pena, à época dos fatos, previa sanção mais gravosa. Durante o curso do processo penal, antes do trânsito em julgado da sentença condenatória, entrou em vigor nova lei que manteve a tipificação da conduta, mas reduziu a pena abstratamente cominada e estabeleceu critérios mais favoráveis para a execução da pena. Diante dessa sucessão de leis penais no tempo, o juízo responsável pelo caso deve adotar a solução que:",
+    "options": [
+      "aplica a lei posterior mais favorável ao agente, ainda que o fato tenha sido praticado sob a vigência da lei anterior, em razão do princípio da retroatividade benéfica no Direito Penal;",
+      "mantém integralmente a aplicação da lei vigente à época do fato, pois a segurança jurídica impede a incidência de norma penal posterior sobre fatos pretéritos;",
+      "afasta a incidência da lei posterior, salvo se esta descriminalizar integralmente a conduta praticada, hipótese em que cessam todos os efeitos penais;",
+      "aplica a lei nova apenas quanto à execução da pena, preservando a pena fixada segundo a lei anterior, em respeito ao princípio da legalidade estrita;",
+      "submete o caso à escolha discricionária do julgador entre a lei anterior e a posterior, conforme critérios de conveniência e oportunidade."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 96,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  }
+]

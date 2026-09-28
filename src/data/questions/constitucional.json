@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "const-001",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "A Arguição de Descumprimento de Preceito Fundamental (ADPF) é um importante instrumento de controle de constitucionalidade, estando prevista na Constituição Federal e na Lei nº 9.882/1999. A esse respeito, assinale a afirmativa correta.",
+    "options": [
+      "Na ADPF, a decisão que julgar procedente ou improcedente o pedido é irrecorrível, mas pode ser objeto de ação rescisória.",
+      "Conforme jurisprudência pacificada do Supremo Tribunal Federal, não é possível que a ADPF tenha por objeto um conjunto de reiteradas decisões judiciais sobre determinada matéria.",
+      "Na ADPF, assim como ocorre em outras ações de controle concentrado, não é possível o exame da compatibilidade do direito pré-constitucional (leis ou atos normativos anteriores à Constituição Federal de 1988) com normas da Constituição Federal de 1988.",
+      "Podem propor ADPF os mesmos legitimados para a Ação Direta de inconstitucionalidade (ADI).",
+      "Segundo o Supremo Tribunal Federal, a ADPF não é um instrumento eficaz de controle da inconstitucionalidade por omissão, não podendo ter por objeto as omissões do poder público."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 1,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-002",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Determinado legitimado à deflagração da tutela coletiva de direitos sociais ingressou com ação civil pública em face de certo ente federativo, sob o argumento de que as prestações afetas ao direito à saúde estavam sendo oferecidas em quantidade e em qualidade inferiores aos devidos, conclusão a que se chegava a partir dos indicadores básicos de saúde pública, elaborados pelas próprias estruturas estatais de poder, considerando os fatores demográficos e o índice de incidência de certas patologias conforme a região do país. Por essa razão, requereu que o ente federativo fosse instado a adotar as providências necessárias, mudando as estruturas existentes, adquirindo equipamentos e alocando pessoal, conforme descrição contida na petição inicial. O Magistrado competente, ao proferir sua sentença, observou corretamente que",
+    "options": [
+      "em razão do primado da Justiça, o Poder Judiciário, na situação descrita, deve indicar o plano de atuação a ser observado pela Administração Pública, para que sejam efetivados os objetivos previstos em lei.",
+      "o Poder Judiciário, na situação descrita, deve indicar as finalidades a serem alcançadas pela Administração Pública, cabendo a esta última detalhar os meios para que o resultado seja alcançado da melhor maneira possível.",
+      "caso as providências descritas pelo autor estejam amparadas em estudos técnicos, o Poder judiciário pode acolhê-las em razão do seu caráter objetivo e pontual, de modo a conferir plena liquidez e certeza à decisão, facilitando, com isso, o seu cumprimento.",
+      "na tutela coletiva dos direitos fundamentais de caráter social, o Poder Judiciário somente pode determinar a implementação de obrigações previstas em lei, sendo-lhe vedado avançar em juízos de valor afetos à Administração Pública no que diz respeito à eficiência do serviço.",
+      "em razão da separação dos Poderes e da eficácia limitada das normas constitucionais afetas à generalidade dos direitos sociais de caráter prestacional, o Poder Judiciário não pode substituir-se ao legislador, estabelecendo critérios ou diretrizes para a implementação desses direitos, o que impede a resolução da situação descrita pelo autor."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 2,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-003",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Dois sindicatos, o representativo da categoria dos trabalhadores na indústria automobilística e o representativo da categoria das montadoras de automóveis, ambos de atuação regional, sem representatividade nacional, firmaram convenção coletiva contendo cláusulas que acabavam por reduzir ou suprimir direitos fundamentais dos trabalhadores. A partir da hipótese, acerca da competência para julgamento da ação anulatória de cláusula de norma coletiva, assinale a afirmativa correta.",
+    "options": [
+      "A ação poderá ser ajuizada pelo Ministério Público do Trabalho e a competência originária será do Tribunal Superior do Trabalho.",
+      "A ação poderá ser ajuizada pelo Ministério Público do Trabalho e a competência será da Justiça Federal.",
+      "A ação poderá ser ajuizada por qualquer trabalhador individualmente e a competência será da Justiça Comum Estadual.",
+      "A ação poderá ser ajuizada pelo Ministério Público do Trabalho e a competência será da Justiça Comum Estadual.",
+      "A ação poderá ser ajuizada pelo Ministério Público do Trabalho e a competência originária será do Tribunal Regional do Trabalho."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 3,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-004",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A inobservância da legislação trabalhista por diversos entes da administração pública indireta do Estado Alfa, nas relações jurídicas mantidas com os respectivos empregados, levou os órgãos competentes de primeira e de segunda instâncias da Justiça do Trabalho, com competência na respectiva esfera territorial, a proferirem decisões, em sede de tutela individual e coletiva, determinando que fosse observada a referida legislação, especificamente em relação à rotina e ao ambiente de trabalho. Em razão da reiterada inobservância das decisões proferidas, cogitou-se, entre as varas do trabalho e as turmas do respectivo Tribunal Regional do Trabalho, a possibilidade de ser decretada a intervenção federal em Alfa. Em relação à decretação da intervenção, à luz da sistemática constitucional, é correto afirmar que",
+    "options": [
+      "pode ocorrer na modalidade espontânea, sem prejuízo da correlata requisição do órgão do Poder Judiciário coacto ou impedido.",
+      "deve ser requisitada pelo Supremo Tribunal Federal, cabendo ao Congresso Nacional a apreciação do decreto interventivo a posteriori.",
+      "pressupõe o provimento, pelo Supremo Tribunal Federal, de ação direta interventiva ajuizada pelo Procurador-Geral da República.",
+      "pode ser requerida pelas varas do trabalho e pelas turmas do Tribunal Regional do Trabalho, cabendo ao Presidente da República decidir pela decretação, ou não, da intervenção.",
+      "deve ser requisitada pelo Tribunal Superior do Trabalho, somente havendo liberdade de conformação do Presidente da República em relação à estruturação do decreto, não quanto à decretação em si."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 4,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-005",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A atividade de persecução penal realizada pelo Estado deve observar, a todo momento, os limites postos pelos direitos fundamentais dos investigados e acusados. Nessa toada, o Supremo Tribunal Federal, como guardião da Constituição, mais de uma vez já foi chamado a se pronunciar sobre o direito à prova no processo penal e nas suas restrições, os limites de determinados meios de obtenção de prova, as técnicas investigativas, e outros temas correlatos. Considerando a jurisprudência do Supremo Tribunal Federal sobre essa matéria, analise as afirmativas a seguir. I. É inconstitucional a norma que permite o acesso, por autoridades policiais e pelo Ministério Público, a dados cadastrais de pessoas investigadas independentemente de autorização judicial. II. Em se tratando de aparelho celular apreendido na forma do Art. 6º do Código de Processo Penal ou por ocasião da prisão em flagrante, o acesso aos respectivos dados será condicionado ao consentimento expresso e livre do titular dos dados ou de prévia decisão judicial que justifique, com base em elementos concretos, a proporcionalidade da medida e delimite sua abrangência à luz dos direitos fundamentais à intimidade, privacidade, proteção dos dados pessoais e autodeterminação informacional, inclusive nos meios digitais. III. São lícitas as sucessivas renovações de interceptação telefônica, desde que, verificados os requisitos do Art. 2º da Lei nº 9.296/1996 e demonstrada a necessidade da medida diante de elementos concretos e a complexidade da investigação, a decisão judicial inicial e as prorrogações sejam devidamente motivadas, com justificativa legítima, ainda que sucinta, a embasar a continuidade das investigações. São ilegais as motivações padronizadas ou reproduções de modelos genéricos sem relação com o caso concreto. Está correto o que se afirma em",
+    "options": [
+      "II, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 5,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-006",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A respeito dos diferentes tipos e formas de controle de constitucionalidade, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) As normas constitucionais de reprodução obrigatória têm validade nacional e, por isso, integram a ordem jurídica dos Estados-membros. ( ) Se as normas de reprodução obrigatória estiverem omissas na Constituição do Estado-membro, estas não integram a sua ordem jurídica. ( ) As normas constitucionais de reprodução obrigatória gozam da existência de discricionariedade do Estado-membro para a sua incorporação no seu ordenamento. As afirmativas são, respectivamente,",
+    "options": [
+      "V – F – F.",
+      "V – F – V.",
+      "V – V – F.",
+      "F – V – V.",
+      "F – V – F."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 6,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-007",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Mariana é irmã de André. André atualmente está preso, em regime fechado, em razão do cometimento dos crimes de tráfico de drogas e de associação para o tráfico. André era um dos integrantes da facção criminosa que dominava o território do Bairro Lua Nova, na cidade XY. Mariana reside no referido bairro, e já foi processada criminalmente pelo crime de tráfico de drogas, mas foi absolvida por ausência de provas, tendo a sua sentença absolutória já transitado em julgado. Em um domingo ensolarado, Mariana decide visitar seu irmão no presídio, acompanhada de sua filha Joana, uma criança de 6 (seis) anos de idade. O diretor do presídio, entretanto, teme a visita de Mariana, pois julga que há risco de ela transportar drogas para dentro do presídio. Diante desses fatos, considerando a jurisprudência do Supremo Tribunal Federal sobre a revista íntima em presídios, assinale a afirmativa correta.",
+    "options": [
+      "O diretor do presídio poderá ordenar que seja realizada a revista íntima em Joana, desde que tal revista seja realizada por uma equipe técnica especializada da área de infância e juventude, em ambiente adequado.",
+      "A autoridade administrativa, de forma fundamentada e por escrito, tem o poder de não permitir a visita de Mariana, independentemente de estarem presentes indícios robustos de ela ser portadora de qualquer item corporal oculto ou sonegado.",
+      "Em visitas sociais nos presídios ou estabelecimentos de segregação é inadmissível a revista íntima vexatória com o desnudamento de visitantes ou os exames invasivos com finalidade de causar humilhação. A prova obtida por esse tipo de revista é ilícita, salvo decisões judiciais tomadas em cada caso concreto.",
+      "O diretor do presídio não poderá ordenar que seja realizada uma revista íntima em Mariana antes de seu ingresso no presídio, pois a revista íntima é terminantemente vedada pelo Supremo Tribunal Federal em qualquer hipótese, uma vez que constitui clara violação de direitos fundamentais.",
+      "A autoridade administrativa, de forma fundamentada e por escrito, tem o poder de não permitir a visita de Mariana diante da presença de indício robusto de ela ser portadora de qualquer item corporal oculto ou sonegado, especialmente de material proibido, como produtos ilegais, drogas ou objetos perigosos. No caso, a existência de processo criminal anterior em desfavor de Mariana, ainda que nele tenha sido proferida sentença absolutória transitada em julgado, e o fato dela residir em área dominada por facção criminosa, constituem indícios robustos."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 7,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-008",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Um grupo de parlamentares apresentou um projeto de lei no Senado Federal, casa iniciadora, que instituía determinada política pública de viés prestacional, direcionada à preservação da integridade física e mental das vítimas de eventos climáticos extremos, a ser implementada pelo Poder Executivo Federal. Foi prevista, ainda, a possibilidade de serem celebradas parcerias interfederativas com o objetivo de desconcentrar a atuação das estruturas estatais de poder e, por via reflexa, ampliar os níveis de eficiência. Ao analisar a proposição legislativa, a Comissão de Constituição, Justiça e de Cidadania observou corretamente que",
+    "options": [
+      "a parceria alvitrada importaria em delegação de competências da União, o que é vedado.",
+      "a proposição legislativa não apresenta incompatibilidades de cunho formal ou material com a ordem constitucional.",
+      "a tramitação da proposição legislativa deve ser iniciada na Câmara dos Deputados, isso em razão da natureza da matéria.",
+      "os parlamentares não têm legitimidade para apresentar a proposição legislativa, considerando a natureza da atividade disciplinada.",
+      "a disciplina de políticas públicas não é de iniciativa privativa do Chefe do Poder Executivo, mas a disciplina de competências vinculadas a essa estrutura de poder o é, logo a proposição legislativa afronta a ordem constitucional."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 8,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-009",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A entidade religiosa ABC mantém um cemitério privado religioso no Município X, para uso de seus fiéis, mediante cobrança de valores similares àqueles cobrados no Cemitério Público Municipal para o sepultamento. Os valores arrecadados no cemitério privado religioso são integralmente usados na manutenção do próprio cemitério, no pagamento dos salários dos trabalhadores do cemitério e na remuneração eclesiástica dos ministros religiosos que nele atuam prestando assistência religiosa funeral. O Município X vem lançando e cobrando o IPTU e a taxa de coleta domiciliar de lixo do imóvel onde se situa o cemitério religioso, mas a entidade religiosa ABC jamais realizou o pagamento de tais cobranças. O Município X então propôs a execução fiscal para a cobrança da dívida tributária que entendia estar relacionada ao IPTU e à taxa de coleta domiciliar de lixo referente aos últimos três anos, alegando que não havia lei municipal isentando tal entidade dessas cobranças. Acerca desse cenário, assinale a afirmativa correta.",
+    "options": [
+      "É incabível a cobrança de IPTU e da taxa de coleta domiciliar de lixo.",
+      "É cabível a cobrança de IPTU, mas não da taxa de coleta domiciliar de lixo.",
+      "Tanto o salário auferido pelos empregados do cemitério privado como as remunerações eclesiásticas auferidas pelos ministros religiosos que nele atuam são passíveis de tributação pelo Imposto sobre a Renda das Pessoas Físicas.",
+      "Como os valores praticados pelo cemitério privado são similares àqueles do Cemitério Público Municipal, deve haver a cobrança integral tanto do IPTU como da taxa de coleta domiciliar de lixo.",
+      "Como parte da renda auferida pelos serviços prestados pelo cemitério privado é usada para o pagamento dos salários dos empregados e para a remuneração eclesiástica dos ministros religiosos que nele atuam, deve haver a cobrança integral tanto do IPTU como da taxa de coleta domiciliar de lixo."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 9,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-010",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "O Presidente da República editou a Medida Provisória nº X (MPX), com o alegado objetivo de assegurar o primado da moralidade administrativa das agências reguladoras federais. Esse diploma normativo estabeleceu a vedação de que os servidores que ocupassem cargos de provimento efetivo nessas agências viessem a exercer outra atividade profissional ou desempenhar funções afetas à direção político-partidária. Durante o processo legislativo direcionado ao exame da MPX, um legitimado ajuizou ação direta de inconstitucionalidade (ADI) perante o Supremo Tribunal Federal (STF). À luz da sistemática constitucional vigente, assinale a afirmativa correta.",
+    "options": [
+      "A MPX, em razão de sua precariedade, não pode ser objeto de ADI perante o STF.",
+      "A MPX ajusta-se aos objetivos almejados, não apresentando vício de constitucionalidade.",
+      "A MPX não poderia versar sobre o referido objeto, sendo, portanto, inconstitucional.",
+      "A matéria é própria do regime jurídico dos servidores públicos civis, não sendo cabível a instituição de sistemática específica apenas para os servidores das agências reguladoras.",
+      "A MPX poderia estatuir vedações ao exercício de outra atividade profissional, mas não impor restrições à atividade político-partidária, o que exigiria a edição de lei complementar."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 10,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-011",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Considerando os dispositivos constitucionais sobre os tribunais de contas e o controle interno da Administração Pública, bem como a jurisprudência do Supremo Tribunal Federal sobre estas matérias, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao respectivo tribunal de contas, sob pena de responsabilidade solidária. ( ) Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante os tribunais de contas. ( ) Prefeitos que ordenam despesas têm o dever de prestar contas. Portanto, compete aos tribunais de contas o julgamento das contas de prefeitos que atuem na qualidade de ordenadores de despesas. Se os tribunais de contas, ao julgarem contas de prefeitos que atuem na qualidade de ordenadores de despesas, atestarem a irregularidade das contas de gestão, poderão aplicar a estes prefeitos as sanções de imputação de débito e de multa, gerando assim a inelegibilidade do prefeito sancionado, independentemente de ratificação pelas Câmaras Municipais. As afirmativas são, respectivamente,",
+    "options": [
+      "F – F – F.",
+      "F – F – V.",
+      "F – V – V.",
+      "V – V – F.",
+      "V – V – V."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 11,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-012",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "Assinale a opção que indica corretamente a competência para o julgamento do fato.",
+    "options": [
+      "Lucas, Juiz de Direito do Estado Alfa, é acusado de crime financeiro. Em razão do foro por prerrogativa de função, Lucas deve ser julgado perante o Tribunal Regional Federal que abrange o Estado Alfa.",
+      "Carlos é acusado de armazenar e compartilhar material pedo-pornográfico via grupos de aplicativo de troca de mensagens instantâneas; em razão da utilização da internet, a competência é da Justiça Federal.",
+      "Pedro é acusado da prática de estelionato praticado por redes sociais, vitimando pessoas no exterior, embora Pedro esteja em território nacional. Evidenciada a transnacionalidade do delito, a competência é da Justiça Federal.",
+      "Enzo adquiriu, em uma feira, equipamentos eletrônicos cuja importação é proibida, sendo denunciado pelo delito de contrabando. Tendo em vista que o fato ocorreu em território nacional, a competência é da Justiça Estadual.",
+      "Matheus foi investigado pela Polícia Federal por realizar o transporte de drogas entre os Estados do Paraná e de São Paulo, sendo acusado de tráfico interestadual de drogas; a competência para o julgamento, nesse caso, é da Justiça Estadual."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 12,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-013",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "Assinale a opção que corresponde a um fato que deve ser julgado perante a Justiça Federal.",
+    "options": [
+      "Igor, valendo-se da condição de militar da União, praticou o delito de tráfico internacional de drogas a bordo de navio militar.",
+      "Amanda, de 17 anos de idade, praticou ato infracional análogo à operação de instituição financeira fraudulenta, crime financeiro assim previsto na legislação.",
+      "Cauã, indígena integrado, é acusado de violência doméstica e familiar contra a sua esposa, Luara, fato ocorrido dentro da comunidade indígena tradicional em que vivem.",
+      "Cesar, sob influência de álcool, praticou homicídio culposo na direção do veículo automotor de Cícero, servidor público federal, que, no momento do fato, dirigia a viatura da União, no desempenho de suas funções.",
+      "Pedro, investigado na França por ter assassinado um cidadão francês em território brasileiro, com a cooperação já prestada pelas autoridades brasileiras por meio de auxílio direto, é também processado em território nacional pelos mesmos fatos."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 13,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-014",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Arjun, de nacionalidade indiana, e Marie, de nacionalidade francesa, sobrevoavam o território brasileiro durante as férias quando foram obrigados a realizar uma aterrisagem forçada em razão de pane na aeronave. Durante o período em que permaneceram no Brasil, Marie, que estava grávida, deu à luz a filha do casal, que recebeu o nome Dya. Logo após o nascimento, a família passou a residir no Senegal, tendo Dya requerido o reconhecimento da nacionalidade senagalesa. Ao ser acusada de tráfico ilícito de substâncias entorpecentes neste último país, Dya fugiu para o Brasil, o que levou Senegal a requerer a sua extradição. Em relação à situação descrita, é correto afirmar que",
+    "options": [
+      "em virtude da nacionalidade de Dya, a extradição não poderá ser deferida.",
+      "caso Dya opte pela nacionalidade brasileira, a extradição não poderá ser deferida.",
+      "caso Dya venha a ser naturalizada brasileira, a extradição não poderá ser deferida.",
+      "em razão da natureza do crime praticado por Dya, a extradição poderá ser deferida.",
+      "em razão da impossibilidade de naturalização da pessoa que responde por crime em outro país, a extradição poderá ser deferida."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 14,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-015",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Com o objetivo de estimular o desenvolvimento da economia no território do Estado Alfa, foi editada a Lei nº X, de iniciativa parlamentar, que criou um programa destinado ao fomento do crescimento industrial. Esse programa iria desenvolver uma função extrafiscal do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciassem no exterior (ICMS). Para tanto, as novas indústrias que fossem instaladas no território estadual, durante o período definido no programa, apesar da prática do fato gerador do ICMS, somente iriam pagar o imposto no decênio subsequente. Em razão da irresignação de diversos Municípios situados no território do Estado Alfa, o Poder Judiciário foi instado a se manifestar sobre a conformidade constitucional do referido diploma normativo. O órgão jurisdicional competente observou corretamente que",
+    "options": [
+      "há vício de iniciativa legislativa na Lei nº X.",
+      "não há vício de inconstitucionalidade na Lei nº X.",
+      "há vício de competência legislativa, pois a concessão de benefício fiscal no ICMS pressupõe a deliberação dos Estados e do Distrito Federal, na forma de lei complementar.",
+      "não há vício de inconstitucionalidade da Lei nº X, desde que a hipótese de postergação do recolhimento do ICMS esteja inserida no rol previsto em lei complementar nacional.",
+      "não há vício de inconstitucionalidade na Lei nº X, desde que seja assegurado aos Municípios situados no território de Alfa o repasse antecipado e imediato do percentual a que fazem jus, relativo ao produto do ICMS, cujo recolhimento foi postergado com base no programa estadual."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 15,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-016",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Em uma sociedade empresária, a jornada estipulada contratualmente para os empregados é de 2ª a 6ª feira, das 9 às 18 horas, com intervalo de 1 hora para refeição. O empregador ainda determinou que às 17h45 todos devem obrigatoriamente encerrar suas atividades profissionais e se deslocar para o refeitório da sociedade empresária, onde é realizado um culto ecumênico que dura 15 minutos. Considerando esses fatos, as normas e os princípios constitucionais, assinale a afirmativa correta.",
+    "options": [
+      "Está dentro do poder diretivo do empregador determinar a participação no culto, mesmo porque é realizado dentro da carga horária de trabalho.",
+      "Os empregados não podem ser obrigados a participar e não precisam justificar a ausência no culto, tratando-se de abuso do poder diretivo.",
+      "Todos devem participar porque ecumenismo significa a congregação de pessoas de diferentes credos ou ideologias, o que estimula o respeito e a tolerância.",
+      "Somente os empregados que se declararem ateus poderão deixar de participar do culto, sendo que a falsidade na informação poderá ensejar a dispensa por justa causa.",
+      "Tratando-se de atividade estranha à do empregado, mesmo que realizada durante o horário de serviço, a participação obrigatória no culto deverá ser paga como hora extra porque se equipara ao tempo que está à disposição do empregador."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 16,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-017",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Duas mulheres vivem em união estável e tiveram uma filha. A mãe gestante é médica e trabalha em um hospital privado, enquanto a mãe não gestante é psicóloga e trabalha em uma organização não governamental. A mãe gestante gozou de licença-maternidade e agora, após o retorno ao trabalho, desfruta da estabilidade de gestante. Em relação à mãe não gestante, assinale a afirmativa correta.",
+    "options": [
+      "Ela teria direito à licença-maternidade se a mãe gestante não tivesse gozado do benefício. Na hipótese, a mãe não gestante tem direito à licença pelo período equivalente ao da licença-paternidade.",
+      "Ela não faz jus a qualquer licença ou período de ausência justificada ao trabalho.",
+      "Ela tem o mesmo direito da mãe gestante, durante o mesmo período.",
+      "Ela apenas poderá gozar da licença-maternidade após o término da licença-maternidade da mãe gestante.",
+      "Ela teria direito à licença-maternidade se a mãe gestante não tivesse gozado do benefício. Na hipótese, a mãe não gestante tem direito à licença pelo período equivalente ao da adoção de criança menor de 18 anos."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 1,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-018",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Com o objetivo de cumprir uma promessa de campanha, o Deputado Federal João almejava apresentar um projeto de lei ordinária disciplinando uma política pública especificamente direcionada ao lazer da população carente, o que acarretaria despesas para a sua implementação. Por essa razão, solicitou que sua assessoria analisasse a possibilidade de ser apresentada uma proposição desse teor, mais especificamente na perspectiva de sua conformidade constitucional. Assinale a opção que apresenta, corretamente, o esclarecimento dado pela assessoria.",
+    "options": [
+      "Embora seja possível a apresentação da proposição, ela deve ter a forma de projeto de lei complementar.",
+      "Não é possível a apresentação da proposição, pois é vedado aos parlamentares a iniciativa de proposições que acarretem o aumento da despesa pública.",
+      "É possível a apresentação da proposição, pois ela não versa sobre a estrutura da Administração, a atribuição de seus órgãos ou o regime jurídico dos seus servidores.",
+      "Não é possível a apresentação da proposição, pois importaria em afronta à separação dos poderes, considerando que as políticas públicas são implementadas pelo Poder Executivo.",
+      "Apesar de a proposição acarretar o aumento da despesa pública, esse não é o referencial constitucional adequado para se avaliar o poder de iniciativa ou o poder de emenda parlamentar, não sendo possível, contudo, a sua apresentação, pois a iniciativa legislativa para tratar sobre o tema é do Chefe do Poder Executivo."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 2,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-019",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "Sobre a Arguição de Descumprimento de Preceito Fundamental, de acordo com a jurisprudência do Supremo Tribunal Federal, assinale a afirmativa incorreta.",
+    "options": [
+      "A Arguição de Descumprimento de Preceito Fundamental não é um meio processual apto a desconstituir decisões judiciais transitadas em julgado.",
+      "A Arguição de Descumprimento de Preceito Fundamental é a via adequada para se obter a interpretação, a revisão ou o cancelamento de Súmula Vinculante.",
+      "Para justificar o conhecimento da Arguição de Descumprimento de Preceito Fundamental, a violação ao preceito fundamental deve ser efetiva, e não meramente hipotética.",
+      "Cabe Arguição de Descumprimento de Preceito Fundamental para examinar a inconstitucionalidade da conduta, comissiva e omissiva, que impede a produção dos efeitos de norma legitimamente aprovada pelo Congresso Nacional.",
+      "É cabível a Arguição de Descumprimento de Preceito Fundamental quando houver uma violação generalizada dos direitos humanos, uma omissão estrutural dos três Poderes e uma necessidade de solução complexa que exija a participação de todos os Poderes."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 3,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-020",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Ao proferir sentença em determinada relação processual, que opunha particular e certo ente federativo, o Magistrado observou que a interpretação do texto constitucional exigia a identificação dos significados passíveis de serem atribuídos ao significante interpretado e, após a resolução das conflitualidades intrínsecas que se manifestam no curso da interpretação, a escolha do significado deve preponderar. Em se tratando de norma constitucional individualizadora de direito fundamental, ainda é preciso proceder à sua concordância prática com outras normas constitucionais que assegurem direitos da mesma natureza. A partir das premissas que direcionaram a argumentação do Magistrado, é correto afirmar que ele",
+    "options": [
+      "afasta a existência de um conteúdo essencial do direito fundamental.",
+      "entende que a posição definitiva do direito fundamental não carece da incidência da restrição para o seu surgimento.",
+      "reconhece a existência de limites imanentes para os direitos fundamentais.",
+      "é adepto da tópica pura na resolução dos problemas concretos submetidos ao julgamento.",
+      "entende que os direitos fundamentais apresentam conteúdos prima facie."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 4,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-021",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "A norma Y da União permitiu o acesso, por autoridades policiais e pelo Ministério Público, a dados cadastrais, referentes à qualificação pessoal, à filiação e ao endereço de pessoas investigadas, independentemente de autorização judicial. Sobre a referida norma, considerando a ordem constitucional brasileira e a jurisprudência do Supremo Tribunal Federal, assinale a afirmativa correta.",
+    "options": [
+      "É constitucional apenas no que tange ao Ministério Público, na qualidade de titular da ação penal pública, pois é competência privativa da União legislar sobre processo penal.",
+      "É inconstitucional, somente o Ministério Público poderia ter acesso aos dados, uma vez que é o titular da ação penal pública e tem o poder de requisição expresso na Constituição.",
+      "É inconstitucional, pois o acesso a esses dados pela Polícia e pelo Ministério Público, sem autorização judicial, viola os direitos à privacidade e à proteção de dados pessoais.",
+      "É constitucional, pois o acesso a esses dados pela Polícia e pelo Ministério Público não viola os direitos à privacidade e à proteção de dados pessoais.",
+      "É constitucional, pois a Constituição protege o sigilo da comunicação telefônica, exigindo autorização judicial para a sua quebra, e não o sigilo de dados pessoais, que podem ser compartilhados sem autorização, inclusive, entre empresas distintas."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 5,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-022",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Em uma sociedade empresária de grande porte ocorrem as seguintes situações: • Pedro, que tem 13 anos de idade, e Silvia, que tem 17 anos de idade, trabalham como aprendizes; • Regina, que tem 20 anos de idade, e Júlio, que tem 17 anos de idade, trabalham na escala 12 x 36h, no horário das 19 às 7 horas, com pausa alimentar de uma hora; • Isadora e Roberto, com 20 e 25 anos de idade, respectivamente, trabalham manipulando produtos químicos altamente inflamáveis, recebendo os equipamentos de proteção individual correspondentes. Considerando esse panorama, à luz da Constituição Federal, assinale a afirmativa correta.",
+    "options": [
+      "Os contratos de Pedro e Silvia são ilícitos.",
+      "Os contratos de Pedro e Júlio são proibidos.",
+      "O contrato de Pedro é ilícito e o de Isadora, proibido.",
+      "Os contratos de Isadora, Roberto e Silvia são proibidos.",
+      "Todos os contratos são válidos porque seguiram a modelagem de regência."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 6,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-023",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "O sindicato das empresas do ramo de siderurgia de determinado município de São Paulo e o sindicato dos trabalhadores na indústria de siderurgia do mesmo município entabularam uma convenção coletiva, que dispunha sobre vários direitos trabalhistas dos empregados, alegando a prevalência do negociado sobre o legislado. Em relação aos direitos assegurados aos empregados, sob o aspecto da validade das cláusulas da norma coletiva em comento, observados os termos da Constituição da República, assinale a afirmativa correta.",
+    "options": [
+      "Considerando a previsão da licença maternidade, fica suprimido o direito à licença-paternidade.",
+      "Considerando a estipulação de estabilidade normativa decenal, fica acordada a redução da estabilidade gestante para 120 dias, a fim de equivaler com a licença-maternidade.",
+      "Considerando o teor da Convenção 118 da OIT, em matéria de Previdência Social, deve ser dado tratamento igualitário entre nacionais e não nacionais.",
+      "Considerando a existência de programa permanente de transferência de renda para pessoas em situação de vulnerabilidade social, fica suprimido o direito ao seguro-desemprego em caso de desemprego involuntário.",
+      "Considerando que o Brasil não aderiu à Convenção 19 da OIT acerca da igualdade de tratamento entre trabalhadores nacionais e estrangeiros em matéria de indenização por acidente de trabalho, o tratamento poderá ser distinto."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 7,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-024",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Determinada sociedade empresária mantém, em seus quadros de prestadores de serviços, tanto empregados celetistas, quanto, para serviços eventuais, trabalhadores autônomos ou trabalhadores que prestam serviços por intermédio de pessoa jurídica. Certo dia, houve a visita de um Auditor Fiscal do Trabalho que lavrou auto de infração pelo fato de haver constatado que, entre todos os trabalhadores no período, três eram autônomos. Diante disso, a sociedade empresária, que já havia esgotado as esferas administrativas, deseja questionar judicialmente a penalidade administrativa. Assinale a opção que indica de quem será a competência para o julgamento da demanda.",
+    "options": [
+      "Justiça Federal.",
+      "Justiça do Trabalho.",
+      "Justiça Comum Estadual.",
+      "Concorrente, entre a da Justiça Federal e a da Justiça do Trabalho.",
+      "Concorrente, podendo ser da Justiça Federal e da Justiça Comum Estadual."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 8,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-025",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Após ampla mobilização da sociedade civil organizada, o Estado Alfa editou a Lei nº X, dispondo sobre os requisitos a serem observados para fins de licenciamento ambiental pelas sociedades empresárias que explorem a atividade econômica de telefonia, ao instalarem redes de transmissão do respectivo sistema no território estadual. A sistemática legal foi influenciada pelo impacto paisagístico ocasionado pelas referidas redes. A sociedade empresária Sigma descumpriu as regras estabelecidas e foi autuada, recebendo a penalidade de multa. Irresignada com a punição, impetrou mandado de segurança contra o ato da autoridade e requereu que fosse reconhecida, incidentalmente, a inconstitucionalidade do referido diploma normativo. A respeito da alegada inconstitucionalidade da Lei nº X, assinale a afirmativa correta.",
+    "options": [
+      "O diploma normativo deve ser considerado constitucional, desde que as exigências impostas às sociedades empresárias do setor, na perspectiva dos custos, sejam proporcionais à arrecadação.",
+      "A matéria é de competência legislativa privativa da União, insuscetível, portanto, de delegação, logo o diploma normativo é inconstitucional.",
+      "Em razão da natureza da atividade econômica alcançada pelo diploma normativo, foi invadida a competência legislativa privativa da União.",
+      "O impacto paisagístico gerado pelas redes consubstancia típico interesse local, o que atrai a competência dos municípios para legislar sobre a matéria, logo o diploma normativo é inconstitucional.",
+      "O Estado tem competência legislativa concorrente com a União para legislar sobre a proteção do meio ambiente, logo o diploma normativo é constitucional, caso tenham sido observadas as normas gerais vigentes."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 9,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-026",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A União, por seu órgão competente, decidiu realizar o lançamento tributário do imposto sobre a renda e proventos de qualquer natureza, incidente na fonte, em relação aos valores pagos pelo Município Alfa à sociedade empresária Sigma, contratada após regular processo licitatório para recuperar o mobiliário das secretarias desse ente federativo; e à pessoa física X, contratada com dispensa de licitação, para restaurar o douramento de alguns móveis do século XIX. Instados a se manifestar, Alfa, Sigma e X esclareceram que os valores correspondentes ao imposto sobre a renda retido na fonte foram efetivamente descontados, mas não foram repassados à União. À luz da sistemática constitucional, em relação aos valores descontados, assinale a afirmativa correta.",
+    "options": [
+      "Pertencem a Alfa, tendo sido correta a sua retenção, com a ausência de repasse à União.",
+      "Pertencem à União, titular da competência tributária, que pode repassá-los a Alfa por meio de transferência voluntária.",
+      "Devem ser direcionados ao Fundo de Participação dos Municípios, de modo que haja a distribuição equitativa dos valores dessa natureza.",
+      "Devem ser restituídos por Alfa a Sigma e a X, considerando que somente a União pode realizar o lançamento tributário de imposto de sua competência.",
+      "Somente pertencem a Alfa os valores incidentes sobre os pagamentos realizados a X, não aqueles decorrentes dos pagamentos direcionados a Sigma."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 10,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-027",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "À luz da atual jurisprudência dos Tribunais Superiores sobre o tema prisão, avalie as assertivas a seguir. I. Consoante a jurisprudência do Superior Tribunal de Justiça, em razão da Lei nº 13.964/2019, não é mais possível ao Juiz, de ofício, decretar ou converter a prisão em flagrante em prisão preventiva. II. De acordo com o entendimento do Supremo Tribunal Federal, é incompatível com a Constituição Federal – por ofensa ao princípio da isonomia (Art. 3º, inciso IV; e Art. 5º, caput, da CRFB/88) – a previsão contida no inciso VII do Art. 295 do CPP que concede o direito à prisão especial, até decisão penal definitiva, a pessoas com diploma de ensino superior. III. O Supremo Tribunal Federal atribuiu interpretação conforme a Constituição Federal, ao § 1º do Art. 3º-B do CPP, incluído pela Lei nº 13.964/2019, para estabelecer que o preso em flagrante ou por força de mandado de prisão provisória será sempre encaminhado à presença do Juiz das Garantias, no prazo de 72 horas. Está correto o que se afirma em",
+    "options": [
+      "I, apenas.",
+      "II, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 11,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-028",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "João, servidor público, vinha sendo investigado pelo Ministério Público por integrar uma organização criminosa dedicada à prática do crime de tráfico ilícito de substâncias entorpecentes. A partir da atuação de agentes infiltrados, como previsto pela legislação que dispõe sobre regras específicas para a investigação dessa espécie de ilícito, devidamente autorizada pelo Poder Judiciário em decisão motivada, constatou-se que João utilizava-se da estrutura de sua repartição para a prática dos ilícitos, o que configuraria infração disciplinar. Em relação à utilização da referida prova no processo administrativo disciplinar, assinale a afirmativa correta.",
+    "options": [
+      "A independência entre as instâncias obsta a utilização da prova.",
+      "Somente é possível a utilização da prova caso tenha sido regularmente produzida na investigação penal.",
+      "Como a atuação de agentes infiltrados não é autorizada para a apuração de infrações disciplinares, não é possível a utilização da prova.",
+      "Somente é possível a utilização da prova caso a decisão judicial que a autorizou tenha disposto, previamente, sobre a sua utilização em outras instâncias de responsabilização.",
+      "Apesar de o princípio do devido processo legal vedar a utilização, no processo administrativo, de prova produzida na investigação penal, é possível o seu aproveitamento com base em um critério de proporcionalidade."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 12,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-029",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O Município Delta e a Organização Internacional Sigma celebraram um ajuste, caracterizado pela convergência de interesses, no qual o primeiro deveria promover a destinação de mobiliário e equipamentos de informática, fornecidos pela segunda, a projetos sociais. Em razão de divergências na interpretação do ajuste, a questão foi judicializada, com o ajuizamento de uma ação de procedimento comum em face de Delta, por Sigma. O Juízo com competência originária para processar e julgar a causa julgou improcedente o pedido, exaurindo a respectiva instância, em decisão que Sigma considerou ser manifestamente contrária à Constituição da República. Sobre a decisão, à luz da sistemática vigente, assinale a afirmativa correta.",
+    "options": [
+      "É irrecorrível.",
+      "Pode ser objeto de recurso de fundamentação livre, a ser julgado pelo Supremo Tribunal Federal.",
+      "Pode ser objeto de recurso de fundamentação livre, a ser julgado pelo Superior Tribunal de Justiça.",
+      "Pode ser objeto de recurso de fundamentação livre, a ser julgado pelo Tribunal Regional Federal correlato.",
+      "Pode ser objeto de recurso de fundamentação vinculada, a ser julgado pelo Supremo Tribunal Federal."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 13,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-030",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Uma Constituição Estadual foi modificada, por iniciativa parlamentar, e passou a dispor que compete, privativamente, ao Tribunal de Justiça eleger seu órgão diretivo por voto de todos os magistrados em atividade, de primeiro e segundo graus, da respectiva jurisdição, para um mandato de dois anos, permitida uma recondução. Por sua vez, uma lei que trata da Magistratura, datada de 1979, expressa que os Tribunais elegerão aqueles que ocuparão os cargos de direção. O mandato seria de dois anos, proibida a reeleição. De acordo com a Constituição da República Federativa do Brasil de 1988 e o pensamento do Supremo Tribunal Federal, assinale a afirmativa correta.",
+    "options": [
+      "O tema pode ser veiculado por meio de emenda constitucional de iniciativa parlamentar, porque se trata de processo legislativo de aprovação mais rigorosa e com forte pedigree democrático.",
+      "A eleição dos órgãos diretivos é assunto que diz respeito ao Estatuto da Magistratura e, sendo a eleição nacional, a espécie normativa deve ser a lei ordinária editada pelo Congresso Nacional.",
+      "A amplitude do colégio eleitoral para fins de eleições dos órgãos diretivos está resguardada no princípio democrático e é tema de assento constitucional, devendo ser veiculada por norma constitucional estadual.",
+      "Compete privativamente aos Tribunais, assim entendidos como órgãos colegiados, a eleição de seus órgãos diretivos, o que exclui a possibilidade de inclusão, por norma constitucional estadual, de Juízes no colégio eleitoral.",
+      "Por ser oriunda do período ditatorial, a mencionada Lei da Magistratura não foi recepcionada pela Constituição de 1988, havendo um vácuo legislativo sobre a eleição dos órgãos diretivos a permitir o trato do tema na seara constitucional estadual."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 14,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-031",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A intervenção federal, o estado de defesa e o estado de sítio são institutos previstos na Constituição Federal. Pode-se dizer que esses três institutos têm em comum a característica da excepcionalidade, ou seja, são exercidos apenas em hipóteses excepcionais, taxativamente previstas no texto constitucional. Considerando essa temática, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) A União poderá intervir nos Estados ou no Distrito Federal para garantir o livre exercício de qualquer dos Poderes nas unidades da Federação. Nessa hipótese de intervenção, se a coação for exercida contra o Poder Judiciário, a decretação da intervenção dependerá de solicitação do Supremo Tribunal Federal. ( ) O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de: (a) comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa; (b) declaração de estado de guerra ou resposta a agressão armada estrangeira. O Presidente da República, ao solicitar autorização para decretar o estado de sítio ou sua prorrogação, relatará os motivos determinantes do pedido, devendo o Congresso Nacional decidir por maioria absoluta. ( ) Compete privativamente ao Presidente da República decretar o estado de defesa. Uma vez decretado o estado de defesa, o Presidente da República, dentro de determinado prazo estabelecido na Constituição, submeterá o ato com a respectiva justificação ao Congresso Nacional, que decidirá por maioria absoluta. Se o Congresso Nacional rejeitar o decreto presidencial, cessa imediatamente o estado de defesa. As afirmativas são, respectivamente,",
+    "options": [
+      "F – V – V.",
+      "V – V – F.",
+      "V – F – F.",
+      "F – F – F.",
+      "V – F – V."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 15,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-032",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O Estado Alfa instituiu, por meio de uma norma estadual, um programa de fomento industrial no qual o ICMS era inicialmente arrecadado em sua integralidade. Contudo, após o ingresso da receita do imposto, parcela da receita objeto do programa de fomento era retida em proveito de um fundo, para ser posteriormente devolvida às empresas a título de incentivo financeiro fiscal. Essa sistemática resultou na diminuição do valor repassado aos Municípios a título de cota-parte do ICMS. Diante da expressiva redução de repasses, a Associação de Municípios do Estado Alfa ajuizou ação direta de inconstitucionalidade, alegando que a retenção promovida pelo Estado viola o sistema constitucional de repartição de receitas. O Estado Alfa, por sua vez, sustenta a legalidade da medida como decorrência de sua competência tributária. Diante da controvérsia apresentada, assinale a afirmativa correta.",
+    "options": [
+      "O Estado possui competência plena para dispor sobre a arrecadação do ICMS, inclusive mediante concessão de benefícios fiscais, ainda que tal medida reduza as transferências constitucionais aos Municípios.",
+      "A retenção parcial da cota-parte do ICMS efetivamente arrecadado, a pretexto de incentivo fiscal estadual, é inconstitucional, pois fere o sistema de repartição de receitas estabelecido na Constituição.",
+      "Os incentivos fiscais concedidos com base em programa estadual podem justificar a retenção da cota-parte municipal do ICMS, desde que haja comunicação prévia aos órgãos de controle.",
+      "A Constituição exige a anuência dos Municípios como condição de validade para a concessão de qualquer benefício fiscal de ICMS que afete sua receita.",
+      "A Constituição autoriza os Estados a disciplinarem a destinação das receitas do ICMS, inclusive mediante a imposição de condicionantes aos Municípios, desde que previstas em norma estadual."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "ano": 2025,
+      "questionNumber": 16,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-033",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Um grupo de deputados estaduais, com observância dos balizamentos estabelecidos pela Constituição do Estado Alfa (CEA), apresentou proposta de emenda constitucional (PEC) para a alteração desse diploma normativo. O objetivo era o de suprir o que entendiam ser uma “omissão” da Constituição Estadual, que não disciplinava a sistemática de sucessão do chefe do Poder Executivo, quer estadual, quer municipal, em caso de vacância do cargo. Com isso, era conferida grande liberdade de conformação ao legislador infraconstitucional, que poderia disciplinar a matéria da forma que melhor lhe aprouvesse, sem que o Tribunal de Justiça do Estado Alfa (TJEA) pudesse realizar o controle concentrado de constitucionalidade. Ao analisar a PEC, a Comissão de Constituição e Justiça da Assembleia Legislativa do Estado Alfa observou corretamente que:",
+    "options": [
+      "a disciplina da matéria, em sede de emenda à CEA, deve permanecer adstrita à sucessão do chefe do Poder Executivo estadual;",
+      "a ausência de disciplina da matéria na CEA, embora seja de reprodução obrigatória, obsta a realização do controle concentrado de constitucionalidade pelo TJEA;",
+      "a ausência de disciplina da matéria na CEA não obsta a realização do controle concentrado de constitucionalidade pelo TJEA, por se tratar de matéria de reprodução obrigatória;",
+      "a disciplina da matéria, em sede de emenda à CEA, deve ocorrer de modo igualitário nos planos estadual e municipal, considerando o unicameralismo adotado nesses níveis da Federação;",
+      "a disciplina da matéria deve reproduzir o paradigma da Constituição da República, o que, por via reflexa, indica que o controle concentrado de constitucionalidade somente pode ser realizado pelo Supremo Tribunal Federal."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 62,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-034",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O prefeito do Município Alfa indeferiu requerimento administrativo formulado por João, que se embasara na Lei federal nº X, editada com base na competência legislativa concorrente da União. De acordo com o chefe do Poder Executivo municipal, deveria ser aplicada ao caso a Lei municipal nº Y, que disciplinara a temática no âmbito local e divergira do disposto na Lei federal nº X. João impetrou mandado de segurança, sendo a ordem denegada, pelo Tribunal de Justiça, em sede de recurso de apelação, tendo este órgão exaurido sua competência. Na situação descrita, é cabível:",
+    "options": [
+      "o ajuizamento de reclamação;",
+      "a interposição de recurso de fundamentação livre perante o Supremo Tribunal Federal;",
+      "a interposição de recurso de fundamentação livre perante o Superior Tribunal de Justiça;",
+      "a interposição de recurso de fundamentação vinculada perante o Supremo Tribunal Federal;",
+      "a interposição de recurso de fundamentação vinculada perante o Superior Tribunal de Justiça."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 64,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-035",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O Município Delta publicou lei local dispondo que: “É proibido o trânsito de veículos, sejam eles motorizados ou não, transportando cargas vivas nas áreas urbanas e de expansão urbana do Município, exceto quando se tratar dos seguintes animais: I. domésticos; II. de uso terapêutico em projetos educativos e medicinais; III. a serviço das forças policiais; IV. que passarão por tratamento médico em clínicas e hospitais veterinários; V. utilizados em atividades esportivas; VI. destinados à preservação ambiental”. Instado pelas partes em determinado processo judicial, cuja sentença deverá abordar a constitucionalidade da mencionada norma, em sede de controle difuso, o magistrado deve observar que o Supremo Tribunal Federal possui jurisprudência no sentido da:",
+    "options": [
+      "constitucionalidade da citada lei municipal, pois a proteção à fauna é matéria de competência legislativa ambiental concorrente, e a lei local é mais protetiva ao meio ambiente do que a federal;",
+      "inconstitucionalidade formal da citada lei municipal, pois compete privativamente à União legislar sobre florestas, caça, pesca e fauna, observando o que dispõe a Política Nacional de Meio Ambiente;",
+      "constitucionalidade formal da citada lei municipal, pois compete aos Municípios legislar sobre transporte urbano e proteção à fauna local, mas da inconstitucionalidade material, pois a legislação federal é mais protetiva ao meio ambiente do que a local;",
+      "constitucionalidade formal da citada lei municipal, pois compete à União, aos estados, ao Distrito Federal e aos municípios legislar concorrentemente sobre florestas, caça, pesca, fauna, defesa do solo e dos recursos naturais, proteção do meio ambiente e controle da poluição, e da constitucionalidade material, visto que que a lei local reproduz o exato texto da lei federal sobre o tema;",
+      "inconstitucionalidade da citada lei municipal, porque invadiu a competência da União e editou lei com restrição desproporcional, pois a legislação federal já prevê uma gama de instrumentos para garantir, de um lado, a qualidade dos produtos destinados ao consumo pela população e, de outro, a existência digna e a ausência de sofrimento dos animais tanto no transporte quanto no seu abate."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 85,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-036",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Balneário Camboriú, uma das mais belas cidades de veraneio do mundo, atrai milhares de turistas todos os anos ao estado de Santa Catarina e proporciona excelente qualidade de vida a seus moradores e visitantes. À luz da jurisprudência do STF, o Município de Balneário Camboriú, com vistas a organizar o trânsito local, pode:",
+    "options": [
+      "mediante autorização legislativa, instituir empresa pública, em regime não concorrencial, para exercer poder de polícia de trânsito, sendo vedada a aplicação de multas;",
+      "mediante autorização legislativa, instituir empresa pública, em regime não concorrencial, para exercer poder de polícia de trânsito, sendo permitida a aplicação de multas;",
+      "mediante autorização legislativa, instituir empresas públicas, para exercer o poder de polícia de trânsito, sendo permitidas a concorrência entre elas e a aplicação de multas com desconto;",
+      "mediante decreto, criar autarquia para exercer o poder de polícia de trânsito, sendo permitida a aplicação de multas, mas vedado o reboque de veículos;",
+      "mediante decreto, instituir fundação de direito público para o poder de polícia de trânsito, sendo permitidos o reboque de veículos e a aplicação de multas."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 89,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-037",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Roberto, servidor público do Município de Brusque, é multado pelo Tribunal de Contas de Santa Catarina por não haver enviado àquela Corte determinado documento necessário a julgamento de prestação de contas, embora tais contas tenham sido posteriormente julgadas regulares pela Corte de Contas, com o reconhecimento de que não houve dano ao erário. Sílvio, servidor público do Município de Joinville, é condenado pelo mesmo tribunal a recompor o erário municipal por conta de dano decorrente de ato praticado no exercício de suas funções. Por sua vez, a Cláudio, servidor público do Município de Caçador, a mesma Corte de Contas impõe o dever de ressarcir o erário municipal por prejuízo causado no exercício de suas funções e imputa multa equivalente a 10% do valor a ser ressarcido. À luz da jurisprudência do STF, a execução das decisões da Corte de Contas compete:",
+    "options": [
+      "no caso de Roberto, ao estado de Santa Catarina; no caso de Sílvio, ao Município de Joinville; e no caso de Cláudio, ao Município de Caçador;",
+      "no caso de Roberto, ao Município de Brusque; no caso de Sílvio, ao Município de Joinville; e no caso de Cláudio, ao Município de Caçador;",
+      "no caso de Roberto, ao Município de Brusque; no caso de Sílvio, ao estado de Santa Catarina; e no caso de Cláudio, ao Município de Caçador;",
+      "nos casos de Roberto e Cláudio, ao estado de Santa Catarina; no caso de Sílvio, ao Município de Joinville;",
+      "nos casos de Roberto e Sílvio, ao estado de Santa Catarina; no caso de Cláudio, ao Município de Caçador."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 92,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-038",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "A Constituição do estado Z dispõe que as funções exercidas pelos membros da magistratura, do Ministério Público e da Defensoria Pública estaduais devem ser consideradas atividades de risco, análogas à função exercida pelos servidores policiais, determinando a aplicação àqueles da aposentadoria com os critérios diferenciados de idade e contribuição a que estes fazem jus. À luz da jurisprudência do STF, as mencionadas disposições da Constituição do estado Z são:",
+    "options": [
+      "constitucionais, pois compete aos estados dispor sobre o regime previdenciário dos seus magistrados, membros do Ministério Público e Defensoria Pública, sem vinculação às regras da Constituição da República;",
+      "constitucionais, pois reproduzem regras da Constituição da República, que reconhecem aos magistrados, membros do Ministério Público e Defensoria Pública os mesmos direitos previdenciários previstos em favor dos servidores policiais;",
+      "inconstitucionais, pois a Constituição da República não conferiu aos magistrados, membros do Ministério Público e Defensoria Pública critérios diferenciados para a concessão de aposentadoria;",
+      "inconstitucionais, pois os estados-membros não detêm competência legislativa para dispor sobre as carreiras da magistratura, do Ministério Público e da Defensoria Pública, que são reguladas inteiramente por leis federais;",
+      "inconstitucionais em relação aos magistrados, pois os direitos previdenciários dos membros do Poder Judiciário estão previstos na Lei Orgânica da Magistratura Nacional (LOMAN), mas constitucionais em relação aos membros do Ministério Público e da Defensoria Pública."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 93,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-039",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "Sobre o controle de convencionalidade e os direitos humanos na Constituição de 1988 e na jurisprudência do Supremo Tribunal Federal, é correto afirmar que:",
+    "options": [
+      "o deslocamento de competência para a Justiça Federal em hipóteses de grave violação de direitos humanos viola o pacto federativo e a autonomia dos órgãos judiciários locais;",
+      "de acordo com o Supremo Tribunal Federal, a regra da Convenção Americana sobre Direitos Humanos que veda a prisão civil do depositário infiel tem status constitucional;",
+      "segundo a teoria do duplo estatuto, as leis e atos normativos são válidos somente se forem compatíveis, simultaneamente, com a Constituição brasileira e com os tratados internacionais de direitos humanos incorporados;",
+      "segundo a teoria do duplo controle, cabe ao Supremo Tribunal Federal analisar a conformidade dos atos internos em relação à Constituição brasileira e em relação à jurisprudência interamericana;",
+      "cabe ao Poder Judiciário realizar o controle de constitucionalidade das leis, mas não o controle de convencionalidade, o qual cabe somente aos órgãos de direitos humanos criados por tratados internacionais."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SC",
+      "ano": 2024,
+      "questionNumber": 100,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-040",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Uma entidade religiosa com sede e atuação em um município pernambucano foi notificada pela fazenda municipal sobre a lavratura de auto de infração. A fiscalização envolveu três imóveis. O primeiro foi um templo onde a entidade realiza suas atividades religiosas, localizado em um edifício alugado no Centro da cidade. O segundo referiu-se a uma chácara doada à entidade, que atualmente utiliza o local para tratamento de dependentes químicos, localizada em área urbana. O terceiro consistiu em um apartamento que faz parte do patrimônio da entidade e é destinado à residência de uma autoridade religiosa. Diante dessa situação e com base na Constituição Federal de 1988, no Código Tributário Nacional e na jurisprudência do Supremo Tribunal Federal, o auto de infração pode ser legitimamente justificado com os seguintes fundamentos fáticos-jurídicos:",
+    "options": [
+      "não pagamento de IPTU em relação ao templo, dado que a entidade não é proprietária do imóvel;",
+      "não pagamento de IPTU em relação ao apartamento, dado que o local não se destina à realização de atos religiosos;",
+      "não exibição de documentos e papéis relativos a colaborador da entidade, quando a fiscalização busca averiguar o cumprimento de obrigações tributárias por terceiros;",
+      "não pagamento de IPTU em relação à chácara, dado que o uso para tratamento de dependentes químicos não está vinculado às suas finalidades essenciais;",
+      "não exibição, por conta da ausência de conservação, de livros obrigatórios relativos a fatos, cujos créditos tributários decorrentes estariam prescritos ao tempo da fiscalização."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-PE",
+      "ano": 2024,
+      "questionNumber": 77,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-tjpeobj01jz-subst-pe-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_tjpe.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-041",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O Tribunal de Contas do Estado, em dado exercício, reputou regulares despesas realizadas por determinado órgão público com diárias para seus servidores frequentarem seminário de gestão pública em outro estado da Federação. No exercício seguinte, contudo, o Tribunal de Contas julgou irregulares as despesas com diárias para que outros servidores desse órgão frequentassem o mesmo seminário, imputando débito ao ordenador de despesas e aos servidores beneficiados, por reputar ausente a vantajosidade para o erário, ante a existência de cursos de gestão pública no mesmo estado. Nessa situação, é correto afirmar que o julgamento do Tribunal de Contas é:",
+    "options": [
+      "ilegal, pois declarou inválida situação plenamente constituída com base em mudança posterior de orientação geral;",
+      "legal, pois o ordenador de despesas incorreu em erro grosseiro pela omissão em pesquisar cursos no mesmo estado;",
+      "legal, pois a Administração Pública pode declarar nulos seus próprios atos no exercício da autotutela;",
+      "ilegal, pois a imputação de débito somente é cabível ao ordenador de despesas, não abrangendo servidores beneficiados de boa-fé;",
+      "ilegal, pois somente o Poder Legislativo é competente para julgar as contas de gestão do Executivo."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-PE",
+      "ano": 2024,
+      "questionNumber": 93,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-tjpeobj01jz-subst-pe-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_tjpe.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-042",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "A partir de projeto de lei de iniciativa do presidente do Tribunal de Contas do Estado Alfa, aprovado pela Assembleia Legislativa e sancionado pelo governador do estado, foi editada a Lei nº X, que suprimiu duas gratificações já pagas aos servidores do Tribunal e incorporou o respectivo valor, em relação àqueles que já as recebiam, a outra vantagem de caráter pessoal. Irresignado com o teor dessa alteração legislativa, um legitimado deflagrou o controle concentrado de constitucionalidade perante o Tribunal de Justiça do Estado Alfa, ocasião em que foi reconhecido que:",
+    "options": [
+      "o Tribunal de Contas, como órgão auxiliar do Poder Legislativo, não tem poder de iniciativa legislativa, sendo inconstitucional a Lei nº X;",
+      "ao alterar a sistemática remuneratória dos servidores em atividade, a Lei nº X afrontou direitos fundamentais, sendo inconstitucional;",
+      "apesar de o Tribunal de Contas, como órgão auxiliar do Poder Legislativo, não ter poder de iniciativa legislativa, a sanção pelo governador superou o vício, sendo constitucional a Lei nº X;",
+      "o processo legislativo que resultou na edição da Lei nº X não apresenta incompatibilidade com a ordem constitucional, o mesmo ocorrendo em relação à alteração da sistemática remuneratória;",
+      "apesar de o Tribunal de Contas, como órgão auxiliar do Poder Legislativo, não ter poder de iniciativa legislativa, o recebimento da proposição pela Assembleia Legislativa transfere a esta última a iniciativa legislativa, sendo constitucional a Lei nº X."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 60,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-043",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O Município Alfa figura em duas relações processuais distintas, nas quais houve julgamento pelo órgão jurisdicional com competência originária para apreciar a respectiva causa. Ambas as decisões foram consideradas manifestamente contrárias à ordem constitucional, sendo cogitada, por aquele que teve os seus interesses afetados, interposição do recurso cabível para a instância superior. Na primeira relação processual, o Município Alfa litigava com organismo internacional, perante juízo de primeira instância, a respeito do cumprimento de ajuste que celebraram. Na segunda, por sua vez, o Tribunal de Justiça denegou mandado de segurança impetrado contra ato do prefeito de Alfa. Em relação aos dois recursos a serem interpostos, é correto afirmar que, preenchidos os requisitos, serão julgados:",
+    "options": [
+      "ambos pelo Supremo Tribunal Federal;",
+      "ambos pelo Superior Tribunal de Justiça;",
+      "o primeiro pelo Tribunal de Justiça e o segundo pelo Supremo Tribunal Federal;",
+      "o primeiro pelo Tribunal de Justiça e o segundo pelo Superior Tribunal de Justiça;",
+      "o primeiro pelo Superior Tribunal de Justiça e o segundo pelo Supremo Tribunal Federal."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 61,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-044",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Em período no qual três regiões do país passavam por grave e iminente instabilidade institucional, que ameaçava a ordem pública, o presidente da República editou a Medida Provisória nº X (MPX). Esse diploma normativo dispôs sobre o funcionamento da Advocacia-Geral da União, de modo a permitir a adoção de medidas céleres para conter a referida anormalidade institucional. A Medida Provisória nº X foi apreciada no âmbito do Poder Legislativo, daí resultando a aprovação de projeto de lei de conversão, que alterou o texto inicial e foi sancionado e promulgado pelo presidente da República. Ao fim, foi publicada a Lei nº Y. À luz da sistemática constitucional, é correto afirmar que a narrativa:",
+    "options": [
+      "está em total harmonia com a ordem constitucional;",
+      "somente apresenta incompatibilidade com a ordem constitucional em relação ao objeto da MPX;",
+      "somente apresenta incompatibilidade com a ordem constitucional em relação à afronta a limite circunstancial para a edição da MPX;",
+      "somente apresenta incompatibilidade com a ordem constitucional em relação à autoridade que promulgou e sancionou a Lei nº Y;",
+      "apresenta incompatibilidade com a ordem constitucional em relação ao objeto da MPX, à afronta a limite circunstancial para a sua edição e à autoridade que promulgou e sancionou a Lei nº Y."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 62,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-045",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Em determinado processo administrativo conduzido por órgão competente, no qual se discutia a individualização de terras indígenas, surgiram distintos argumentos em relação aos fatores a serem considerados. Os argumentos suscitados eram os seguintes: I. a posse civil não se identifica com a posse tradicional indígena; II. a individualização das terras tradicionalmente ocupadas pelos índios deve ser considerada a partir do reconhecimento de sua proteção pela Constituição da República de 1988; III. a ocupação tradicional das terras indígenas não se mostra compatível com a tutela do meio ambiente no âmbito da respectiva área. Ao fim do processo administrativo, concluiu-se, corretamente, que:",
+    "options": [
+      "apenas o argumento I está certo;",
+      "apenas o argumento II está certo;",
+      "os argumentos I, II e III estão certos;",
+      "apenas os argumentos I e III estão certos;",
+      "apenas os argumentos II e III estão certos."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 64,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-046",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "O juiz de direito da vara única da comarca Alfa recebeu concluso para sentença processo no qual certa pessoa postula que seja determinada a sua internação em hospital privado, em razão da impossibilidade de atendimento pela rede pública, que não dispõe de vagas. Além disso, o custeio foi objeto de pedido alternativo, sendo requerido que recaísse sobre o Município Alfa ou sobre o próprio hospital privado. O juiz sentenciante decidiu, corretamente, que:",
+    "options": [
+      "o Município Alfa deve custear o atendimento no hospital privado, utilizando os valores cobrados por este último pelo uso dos seus leitos;",
+      "o hospital privado deve custear o tratamento às suas expensas, na medida em que explora um serviço público, regido pelo princípio da solidariedade;",
+      "o Município Alfa deve custear o atendimento no hospital privado, utilizando os valores que paga às entidades privadas conveniadas ao Sistema Único de Saúde;",
+      "o Município Alfa deve custear o atendimento no hospital privado, utilizando como critério o mesmo empregado para ressarcimento do Sistema Único de Saúde por serviços prestados a beneficiário de planos de saúde;",
+      "o Município Alfa não pode ser obrigado a custear atendimentos realizados fora de unidades públicas de saúde, considerando a ausência de previsão orçamentária, e o hospital privado não pode ser obrigado a arcar com as referidas despesas."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 65,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-047",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Após amplos debates entre diversos setores do ambiente sociopolítico, foi apresentado projeto de lei, no âmbito da Assembleia Legislativa do Estado Alfa, com o objetivo de vedar a utilização da denominada \"linguagem neutra\" nas escolas públicas estaduais. A língua portuguesa deveria ser ensinada em harmonia com a norma culta, conforme as orientações nacionais de educação estabelecidas pelo Vocabulário Ortográfico da Língua Portuguesa. O projeto, apesar de exultado por diversos segmentos sociais, foi criticado por outros. A Comissão de Constituição e Justiça da Assembleia Legislativa do Estado Alfa, ao analisar a conformidade constitucional da proposição legislativa, observou, corretamente, que ela:",
+    "options": [
+      "reflete o exercício da competência legislativa residual de Alfa;",
+      "reflete o exercício da competência legislativa suplementar de Alfa;",
+      "afronta a competência legislativa privativa da União, que é indelegável;",
+      "somente pode ser editada se houver lei complementar da União autorizando-a;",
+      "instrumentaliza o exercício de competência administrativa comum entre os entes federativos."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 67,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-048",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Em determinada relação processual, discutia-se incidentalmente a compatibilidade da Lei Municipal nº X com a Constituição da República. A questão central cingia-se à identificação da possibilidade de esse diploma normativo ser aplicado apesar de colidir com o superveniente Art. Y da Emenda Constitucional nº X, que tinha a natureza de norma de eficácia limitada e de princípio programático. Ao analisar o caso, o órgão jurisdicional competente decidiu, corretamente, que:",
+    "options": [
+      "como a eficácia do Art. Y é limitada, a sua existência não compromete a aplicação da Lei Municipal nº X;",
+      "apesar de carecer de regulamentação para a integração de sua eficácia, o Art. Y revogou a Lei Municipal nº X;",
+      "a revogação, ou não, da Lei Municipal nº X deve ser avaliada em consonância com a lei que integrar a eficácia do Art. Y;",
+      "a análise da referida compatibilidade somente pode ser realizada em sede de arguição de descumprimento de preceito fundamental;",
+      "o fato de ser um princípio programático indica que o Art. Y tem a função de direcionamento político, somente podendo ser cotejado com norma da mesma natureza."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-SE",
+      "ano": 2025,
+      "questionNumber": 68,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-049",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "O partido político Alfa ingressou com mandado de injunção coletivo visando a assegurar aos seus correligionários a fruição de um direito social de viés prestacional, de estatura constitucional, consagrado em norma de eficácia limitada e princípio programático, que carecia de integração pela legislação infraconstitucional. Após o trânsito em julgado do acórdão que estabeleceu as condições para o exercício do direito, Maria, correligionária do partido político Beta, entendeu que também poderia ser beneficiada pelo mesmo entendimento. Na situação descrita, é correto afirmar que:",
+    "options": [
+      "os efeitos do acórdão podem vir a ser estendidos a Maria, se for identificado que a sua situação é análoga àquela que embasou o julgamento favorável aos correligionários de Alfa;",
+      "a coisa julgada promove a imutabilidade do acórdão subjetivamente limitado; logo, Maria pode apenas invocá-lo como precedente, mas não ser alcançada pelos mesmos efeitos;",
+      "a extensão dos efeitos do acórdão a Maria pressupõe que tenha ocorrido litispendência em relação a mandado de injunção individual que tenha impetrado, acarretando a sua suspensão;",
+      "o caráter coletivo do mandado de injunção evidencia que os efeitos do acórdão são extensivos a todos os beneficiários em potencial do direito cujas condições para fruição foram estabelecidas;",
+      "o mandado de injunção coletivo tem seus efeitos adstritos aos integrantes do Partido Político Alfa ou à finalidade partidária; logo, Maria somente poderia ser beneficiada pelos efeitos do acórdão caso se filiasse a Alfa."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 60,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-050",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Determinado juízo recebeu concluso processo instaurado a partir de ação civil pública na qual se argumentava com a existência de grave deficiência no serviço de ensino noturno regular prestado por determinado ente federativo, sendo detectada a falta de vagas para absorver a demanda e uma elevada carência no quantitativo de docentes, o que vinha impedindo a observância de um padrão mínimo de eficiência. Por tal razão, argumentava-se com a necessidade de serem redimensionadas as estruturas orgânicas existentes e rediscutida a política pública afeta à respectiva temática, principiando pela formação da agenda, avançando pelas escolhas realizadas e culminando com a redefinição das pautas de avaliação. Ao analisar o processo, o magistrado concluiu corretamente que:",
+    "options": [
+      "a identificação da carência do serviço pode ser realizada pelo Poder Judiciário, mas os meios a serem adotados e as finalidades a serem alcançadas devem estar previstos em lei, não sendo sindicáveis;",
+      "os objetivos almejados são incompatíveis com a separação dos poderes, partindo de uma infalibilidade do Poder Judiciário, que se mostra incompatível com a sua falta de especialização nessa atividade;",
+      "a adoção de medidas pontuais pode ser determinada, de modo a contornar os problemas detectados, mas sem apontar fins e objetivos a serem alcançados pela Administração, de modo a não a substituir;",
+      "o direito social objeto do processo, consagrado em norma constitucional de eficácia limitada e princípio programático, é incompatível com a forma de sindicabilidade almejada, já que a política pública é balizada por parâmetros legais;",
+      "a atuação do Poder Judiciário na política pública indicada é possível em razão da deficiência grave do serviço, devendo, em regra, exigir que a própria Administração indique planos ou meios para se alcançar os resultados almejados."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 62,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-051",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Em razão de amplo processo de convencimento realizado por diversos setores do ambiente sociopolítico do Município Alfa, um grupo de vereadores apresentou proposição legislativa que estabelecia distância mínima para a instalação de postos de combustíveis no território desse ente federativo. A proposição foi aprovada pelo Poder Legislativo, sendo derrubado o veto aposto pelo prefeito municipal, daí resultando a publicação da Lei Municipal nº X. Na situação descrita, a Lei Municipal nº X:",
+    "options": [
+      "afronta princípios constitucionais;",
+      "afronta o disposto em súmula vinculante, mas não é cabível a reclamação;",
+      "incursiona em matéria de interesse local e é justificável por razões de segurança;",
+      "usurpa competência própria do Poder Executivo, que pode, ou não, conceder licenças para a instalação dos postos;",
+      "versa sobre direito econômico, de competência legislativa concorrente entre a União, os estados e o Distrito Federal."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 63,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-052",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "A 1ª Câmara Cível do Tribunal de Justiça do Estado Alfa, em litígio envolvendo uma pessoa natural e o Município Beta, constatou a existência de debate entre as partes em relação à conformidade, ou não, com a Constituição da República, da Lei Municipal nº X/1987. Outra constatação era a de que o tema, ao primeiro exame, autorizaria a edição de súmula vinculante pelo Supremo Tribunal Federal. À luz da sistemática vigente, é correto afirmar que:",
+    "options": [
+      "a reserva de plenário somente deve ser observada no controle concentrado de constitucionalidade, não na situação descrita;",
+      "apenas os legitimados à deflagração do controle concentrado de constitucionalidade podem requerer a edição da súmula vinculante;",
+      "o Município Beta pode propor incidentalmente a edição da súmula vinculante, o que não acarretará a suspensão do processo submetido à 1ª Câmara Cível;",
+      "o Tribunal de Justiça do Estado Alfa e o Município Beta podem propor a edição da súmula vinculante, o que acarretará a suspensão do processo submetido à 1ª Câmara Cível;",
+      "a 1ª Câmara Cível, caso entenda que a Lei Municipal nº X/1987 é dissonante da Constituição da República, deve instaurar o incidente próprio e aguardar o pronunciamento do Tribunal Pleno."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 66,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-053",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Durante o trâmite de um projeto de lei ordinária iniciado na Câmara dos Deputados, o Senado Federal, ao atuar como Casa revisora, introduziu emenda substancial que alterava o conteúdo original da proposição. O projeto, entretanto, não retornou à Câmara e foi encaminhado diretamente à sanção presidencial, resultando em lei promulgada. À luz da jurisprudência do Supremo Tribunal Federal e da Constituição de 1988, é correto afirmar que:",
+    "options": [
+      "o vício é formal e sanável, e a nulidade da lei depende de comprovação de prejuízo concreto ao processo legislativo;",
+      "a sanção presidencial supre o vício formal, pois exprime concordância do chefe do Executivo com o texto final, tornando irrelevante o retorno à Casa iniciadora;",
+      "o vício é formal e insanável, mas pode ser convalidado se houver aprovação unânime nas duas Casas Legislativas, hipótese em que o STF reconhece a superação do prejuízo procedimental;",
+      "em situações que envolvam concretização de direitos fundamentais, o STF entende ser possível relativizar a exigência de retorno à Casa iniciadora, aplicando o princípio da máxima efetividade constitucional;",
+      "o vício é formal e insanável, por violação ao devido processo legislativo (CF, Art. 65), não sendo possível a convalidação nem mesmo por sanção presidencial, embora seja admitida modulação dos efeitos da decisão que pronunciar a nulidade."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 67,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-054",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "Diante de grave desastre ambiental de abrangência regional, o estado e os municípios afetados firmaram convênio para execução conjunta das medidas de reparação. Segundo a Constituição Federal, tal cooperação é:",
+    "options": [
+      "possível apenas se houver autorização legislativa federal prévia;",
+      "compatível com a competência comum para proteção ambiental;",
+      "inconstitucional, pois a execução ambiental é competência privativa da União;",
+      "vedada, pois compromete a autonomia municipal;",
+      "possível, mas somente mediante lei complementar estadual."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 68,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-055",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Um juiz de primeira instância, ao julgar uma ação individual, entendeu que determinado decreto estadual é incompatível com a Constituição Federal. Para solucionar o caso, ele deixou de aplicar o decreto, sem submeter a questão ao órgão especial do Tribunal. Nessa hipótese, é correto afirmar que:",
+    "options": [
+      "o juiz deveria provocar o Ministério Público antes de afastar a aplicação do decreto;",
+      "a cláusula de reserva de plenário é exigível apenas quando se trata de lei federal ou estadual, não de decreto;",
+      "o juiz agiu corretamente, pois a cláusula de reserva de plenário aplica-se apenas aos tribunais;",
+      "o juiz deveria suscitar o incidente de inconstitucionalidade, pois a cláusula de reserva de plenário alcança também os juízos monocráticos;",
+      "o juiz violou a reserva de plenário, pois deveria remeter a questão ao Supremo Tribunal Federal."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-MS",
+      "ano": 2025,
+      "questionNumber": 69,
+      "booklet": "Tipo 1",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-056",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A sociedade empresária XYZ é credora da sociedade de economia mista FDE, integrada à Administração Pública indireta do Estado Sigma. Em razão do não pagamento do valor devido, situação que se postergava no tempo, a sociedade empresária XYZ requereu a decretação da falência da sociedade de economia mista FDE. A sociedade de economia mista FDE, por sua vez, se manifestou no sentido de que o Art. X da Lei Federal nº Y vedava a decretação de sua falência, informação que era correta. O juízo competente, ao analisar o caso, observou corretamente, em relação ao Art. X da Lei Federal nº Y, que esse preceito é:",
+    "options": [
+      "constitucional, desde que sua aplicação seja limitada às sociedades de economia mista que explorem atividade econômica em sentido amplo, prestando serviço público;",
+      "constitucional, mas apenas em relação às sociedades de economia mista que atuem em regime de concorrência com a iniciativa privada, considerando os seus objetivos estatutários;",
+      "inconstitucional, pois, independentemente da atividade econômica desenvolvida, as sociedades de economia mista possuem personalidade jurídica de direito privado; logo, não podem ter privilégios;",
+      "inconstitucional, mas apenas em relação às sociedades de economia mista que desenvolvam suas atividades econômicas em regime de livre concorrência com a iniciativa privada, que não podem ter privilégios;",
+      "constitucional, mesmo em relação às sociedades de economia mista que desempenhem atividades em regime de concorrência com a iniciativa privada, o que é influenciado pelo princípio do paralelismo das formas."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 61,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-057",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Maria, vereadora do Município Alfa, situado no Estado de Goiás, impetrou mandado de segurança contra ato da Mesa Diretora da Câmara Municipal, que considerou aprovadas as contas de governo apresentadas pelo prefeito municipal, sem prévia manifestação do plenário. Nas informações apresentadas, a Mesa Diretora esclareceu que o ato foi lastreado no Art. X do Regimento Interno, segundo o qual, caso haja parecer favorável do Tribunal de Contas e nenhum parlamentar, no prazo de 30 dias, solicite a análise do plenário, as contas serão consideradas aprovadas. O órgão jurisdicional competente concluiu corretamente que o referido Art. X:",
+    "options": [
+      "diz respeito a matéria interna corporis, insuscetível, portanto, de ser revista pelo Poder Judiciário;",
+      "somente deve ser considerado válido caso esteja lastreado em comando normativo da lei orgânica municipal;",
+      "produz o efeito de tornar definitivo o parecer do Tribunal de Contas, sem a correlata manifestação da Câmara Municipal, o que não é admitido;",
+      "não é válido, pois a sistemática nele prevista somente é aplicável em relação ao parecer prévio do Tribunal de Contas exarado nas contas de gestão;",
+      "assegura a competência da Câmara Municipal e a eficácia reforçada do parecer do Tribunal de Contas, que deixa de prevalecer pelo voto de 2/3 dos vereadores do Município Alfa."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 63,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-058",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Joana logrou êxito em ser eleita deputada estadual para a Assembleia Legislativa do Estado Alfa. Logo após a proclamação dos eleitos, mas em momento anterior à expedição do diploma, celebrou contrato de adesão, ao qual se submetem todos os interessados, com sociedade de economia mista integrada à Administração Pública indireta do Estado Alfa. Em relação ao referido contrato, é correto afirmar que:",
+    "options": [
+      "não poderia ser celebrado;",
+      "não apresenta irregularidade na sua celebração, mas não pode continuar a produzir efeitos após a posse de Joana;",
+      "não apresenta irregularidade na sua celebração, mas não pode continuar a produzir efeitos após a diplomação de Joana;",
+      "somente poderia ser celebrado caso a sociedade de economia mista tenha como objeto social a prestação de serviço público;",
+      "não apresenta irregularidade na sua celebração e pode continuar a produzir efeitos mesmo após a expedição do diploma e a posse de Joana."
+    ],
+    "correctIndex": 4,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 64,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-059",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "A associação XYZ, cujo quadro associativo congrega profissionais da área de atuação X, ingressou com ação coletiva visando a eximir os seus associados da obrigação de recolher a denominada \"taxa de incêndio\", instituída por lei ordinária do Estado Sigma, que tem como fato gerador a utilização, efetiva ou potencial, dos serviços públicos de prevenção e combate a incêndios, busca e salvamento em edificações. De acordo com a associação XYZ, a taxa seria inconstitucional por três razões: I. o Estado Sigma não teria competência para instituí-la; II. o fato gerador da taxa não consubstancia serviço público específico e divisível; e III. um dos elementos considerados na base de cálculo da taxa já fora considerado na base de cálculo do imposto predial e territorial urbano (IPTU), embora não houvesse identidade entre uma e outra. O órgão jurisdicional competente, ao analisar os argumentos apresentados após o aperfeiçoamento da relação processual, concluiu corretamente que:",
+    "options": [
+      "não há vício de inconstitucionalidade na cobrança da taxa;",
+      "há vício de inconstitucionalidade na cobrança da taxa, tendo acolhido apenas o argumento I;",
+      "há vício de inconstitucionalidade na cobrança da taxa, tendo acolhido apenas o argumento II;",
+      "há vício de inconstitucionalidade na cobrança da taxa, tendo acolhido apenas os argumentos II e III;",
+      "há vício de inconstitucionalidade na cobrança da taxa, tendo acolhido os argumentos I, II e III."
+    ],
+    "correctIndex": 0,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 66,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-060",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Após ampla mobilização popular, um grupo de parlamentares da Assembleia Legislativa do Estado Alfa apresentou projeto de lei instituindo a obrigatoriedade de hospitais, clínicas ou consultórios, tanto nos atendimentos particulares como naqueles custeados por planos de saúde, apresentarem extrato indicando todos os procedimentos realizados e os materiais utilizados, com discriminação dos respectivos custos. O projeto veio a ser aprovado, e o veto aposto pelo chefe do Poder Executivo foi derrubado, resultando, ao fim do processo legislativo, na publicação da Lei Estadual nº X. Submetida a Lei Estadual nº X ao controle concentrado de constitucionalidade, o órgão jurisdicional competente, à luz dos balizamentos estabelecidos pela Constituição da República, concluiu corretamente que esse diploma normativo:",
+    "options": [
+      "afrontou competência legislativa privativa e indelegável da União; logo, é inconstitucional;",
+      "deve ser considerado constitucional, caso haja lei complementar da União autorizando a sua edição;",
+      "afrontou a iniciativa legislativa privativa do chefe do Poder Executivo; logo, é inconstitucional;",
+      "foi editado com base na competência legislativa concorrente do Estado Alfa; logo, é constitucional caso tenha observado as normas gerais editadas pela União;",
+      "foi editado no âmbito da competência legislativa comum entre os entes federativos, em que há preeminência do interesse mais específico; logo, é constitucional."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 67,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-061",
+    "category": "constitucional",
+    "difficulty": 1,
+    "question": "A Constituição do Estado de Goiás prevê um rol de princípios que regerão a Administração Pública direta e indireta de quaisquer dos poderes do estado e dos municípios. Incluído nesse rol, encontra-se o princípio do(a):",
+    "options": [
+      "finalidade;",
+      "razoabilidade;",
+      "contraditório;",
+      "interesse público;",
+      "segurança jurídica."
+    ],
+    "correctIndex": 1,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 68,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-062",
+    "category": "constitucional",
+    "difficulty": 2,
+    "question": "Tício, vereador do Município Alfa, em discurso proferido no plenário da Câmara de Vereadores, fez acusações contra Mévio, imputando-lhe a prática de crimes. Segundo Mévio, as acusações eram falsas e Tício saberia da inveracidade de suas alegações. Inconformado, Mévio ajuizou ação de indenização por danos morais contra o município, com base no Art. 37, §6º, da Constituição Federal de 1988. Considerando o entendimento do Superior Tribunal de Justiça, a legislação em vigor que trata da responsabilidade civil do Estado, é correto afirmar que:",
+    "options": [
+      "o município pode ser condenado a indenizar os danos sofridos por Mévio, possuindo direito de regresso contra o parlamentar;",
+      "a Art. 37, §6º, da Constituição estabelece que o Estado responde subjetivamente pelos danos causados por seus agentes no exercício de suas funções;",
+      "a imunidade material dos parlamentares afasta qualquer pretensão indenizatória em face do ente público, por ser causa excludente da responsabilidade civil objetiva estatal;",
+      "o município é obrigado a indenizar danos causados por discursos levianos e mentirosos, diante da responsabilidade civil objetiva do Estado, não havendo direito de regresso;",
+      "a responsabilidade civil do Estado se baseia na teoria do risco administrativo, exigindo-se apenas que a conduta tenha sido perpetrada por agente público e que haja dano ao particular."
+    ],
+    "correctIndex": 2,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 86,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-063",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "O deputado estadual Fabinho, em um discurso dentro da casa legislativa, proferiu inúmeros xingamentos contra Mariazinha. Disse que ela era uma “velha caquética, hipocondríaca, que se utilizava indevidamente dos recursos do SUS”. Disse também que ela “se apropriou de dinheiro público e abastecia ilegalmente o agro no Estado de Goiás”. O discurso foi à tona e gerou inúmeras discussões na casa legislativa. Teve ainda grande repercussão na mídia. Mariazinha então ajuizou ação de responsabilidade civil contra o estado e pediu a compensação em danos materiais e morais. Fundamentou a sua pretensão na teoria da dupla garantia, pois o estado, na condição de garante de seus agentes públicos, deveria ser acionado primeiro. O estado apresentou contestação tempestiva sustentando, em resumo, que o discurso do deputado estava abarcado pela imunidade parlamentar. Considerando a situação narrada e a jurisprudência do Supremo Tribunal Federal, é correto afirmar que a pretensão de Mariazinha:",
+    "options": [
+      "é procedente. À luz do Art. 37, §6º, da Constituição Federal, a ação obrigatoriamente deve ser ajuizada contra o Estado, pois se trata de responsabilidade objetiva. Nesse caso, subsiste a obrigação do estado;",
+      "é parcialmente procedente. O estado, na condição de garante, não tem a obrigação de compensá-la em danos morais, pois, nesse ponto, a responsabilidade é subjetiva;",
+      "é parcialmente procedente. O estado, na condição de garante, somente tem obrigação de indenizá-la naquilo que extrapola eventual imunidade parlamentar e, no ponto, trata-se de responsabilidade objetiva;",
+      "é improcedente. Nas hipóteses em que a conduta do parlamentar extrapolar os limites da imunidade material, eventual responsabilização recairá de forma pessoal, direta e exclusiva sobre o próprio parlamentar, sob o regime de responsabilidade civil subjetiva;",
+      "deveria ter sido ajuizada em litisconsórcio necessário do deputado com o Estado de Goiás, pois não incide a teoria da dupla garantia. Em se tratando de responsabilidade subjetiva, não há falar na hipótese do Art. 37, §6º, da Constituição Federal."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 89,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "const-064",
+    "category": "constitucional",
+    "difficulty": 3,
+    "question": "Marinete, uma fofoqueira de sua cidade, Cristalina/GO, descobriu que havia uma empresa na cidade que operava loteria licitamente, mediante autorização de uma lei estadual. A fofoca chegou até ela, porque Carlinha ganhou um prêmio de R$ 2.000.000,00 e passou a ostentar bolsas de grife pelo local. Dentro desse cenário e com muita inveja de Carlinha, Marinete ajuizou uma ação contra o Estado de Goiás alegando que o prêmio de foi calcado em exploração ilegal de loterias e que, para tanto, deveria o estado proceder à prévia licitação. Dentro desse cenário e à luz da jurisprudência do Supremo Tribunal Federal e da legislação que rege a matéria, é correto afirmar que a lei estadual é:",
+    "options": [
+      "constitucional. A exploração de loterias não possui natureza jurídica de serviço público, de modo que não há falar em exigência de licitação. Nesse ponto, revela-se suficiente a publicação de lei complementar;",
+      "constitucional. A exploração de loterias não possui natureza jurídica de serviço público, de modo que não há falar em exigência de licitação. Nesse ponto, revela-se suficiente a publicação de lei ordinária;",
+      "constitucional. A exploração de loterias, em que pese não pressupor licitação prévia, exige a publicação de lei específica nesse sentido. Ademais, com o advento da Lei nº 14.133/2021, há hipótese específica de credenciamento para esse tipo de serviço;",
+      "inconstitucional. A exploração de concursos de loterias possui natureza de serviço público, exigindo, por consequência, uma delegação estatal precedida de licitação;",
+      "inconstitucional. A exploração de concursos de loterias é serviço público essencial, porquanto diretamente ligada aos princípios que regem a ordem econômica, na forma do Art. 170 da Constituição Federal. Dessa forma, o próprio texto constitucional veda a delegação aos agentes privados."
+    ],
+    "correctIndex": 3,
+    "source": {
+      "banca": "FGV",
+      "prova": "Juiz Substituto TJ-GO",
+      "ano": 2026,
+      "questionNumber": 90,
+      "booklet": "Tipo 1 — Branca",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "answerKeyCheckedAt": "2026-09-28"
+    }
+  }
+]

@@ -1,0 +1,3476 @@
+{
+  "version": 1,
+  "updatedAt": "2026-09-28",
+  "hashMethod": "SHA-256 of UTF-8 JSON.stringify(question), including metadata; hash baseline created 2026-09-28. All 468 entries were compared with their original booklets and final answer keys on 2026-09-28.",
+  "nextExam": null,
+  "scope": "Comparison with original booklet and final answer key, not an updated legal review. Whitespace ignored; original extra isolated period after question 49 omitted.",
+  "sources": {
+    "tjsc2024": {
+      "page": "https://conhecimento.fgv.br/concursos/tjscjuiz24",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutojz-subst-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjscjuizsub2024_gabarito_definitivov2.pdf",
+      "bookletSha256": "0807f919b54484c7bf3a01ad1e83c6c3c7e831bcc7c150df0a5d3c1cb854ab02",
+      "answerKeySha256": "2c876e34516ce707b439f2ab0c45334232ff1ec561cf37d2cd20bd6964362a38"
+    },
+    "tjpe2024": {
+      "page": "https://conhecimento.fgv.br/concursos/tjpe24",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-tjpeobj01jz-subst-pe-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_tjpe.pdf",
+      "bookletSha256": "a8aea0fa15ace7a5e54f0186f68f45884465d5675261503b3fcb9f9307ea0eb6",
+      "answerKeySha256": "8f4e2f67a6eafa99950f3073a050aa7a33fa09f57166fbac23e1a6d512b292cf"
+    },
+    "tjse2025": {
+      "page": "https://conhecimento.fgv.br/concursos/tjse24",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substitutotjse-jsub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabaritos-definitivo.pdf",
+      "bookletSha256": "f65ca8dfa490d6530c7ac5c8359a22ff1939594c76f8959a0ee8fd3c1ff3bc45",
+      "answerKeySha256": "fee68dc6cec2e6308da55465c94321110f2b9b68b762f7a531a8add5b338e25b"
+    },
+    "tjms2025": {
+      "page": "https://conhecimento.fgv.br/concursos/tjmsjuiz25",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms-t1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-1.2026-gabarito-definitivo-e-resultado-preliminar-da-prova-objetiva.pdf",
+      "answerKeyTextMirror": "https://cdn.midiamax.com.br/wp-content/uploads/2026/01/Concurso-TJMS.pdf",
+      "bookletSha256": "ee01ac77ba651e3865ac1bc27268b5f46116e6a26c60e9416d8ce1469dc62aac",
+      "answerKeySha256": "73c843b8030439ab686b06bb693318182900bd396c129e99c1bf0af1e2eedcf7",
+      "answerKeyTextMirrorSha256": "0ee97c941ae7ad530f81958444850d7600d096dc3e5e8bafb7d6bcd8d11204fe"
+    },
+    "tjgo2026": {
+      "page": "https://conhecimento.fgv.br/concursos/tjgo2025",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/juiz-substituto-j-sub-tipo-1.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/tjgo-juiz-substituto-gabarito-definitivo.pdf",
+      "bookletSha256": "092d910a4124f727e257cf770eb283e159f9ba67a732c7255ce859cc76666e67",
+      "answerKeySha256": "457c2934790db9c30cdb64f51f0db06d2ac4fcbcbfa6ff8f998deddb58dc0e49"
+    },
+    "enam20251": {
+      "page": "https://conhecimento.fgv.br/exames/enam/3exame",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_2.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-enam-2025.1_v2.pdf",
+      "bookletSha256": "7502617162357db8e1c0a8936b30aa464ca2cf750c2724ca5f1d1f437fbc9106",
+      "answerKeySha256": "47525507cca8b25720fff3a3d874b45d66b2b0a5ab3d77a614ee48cab664b0f4"
+    },
+    "enam20252": {
+      "page": "https://conhecimento.fgv.br/exames/enam/4exame",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/magistraturacns001-tipo-1_3.pdf",
+      "answerKeyUrl": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-v2.pdf",
+      "bookletSha256": "8756905cba3feb0a1da3dd38546d9c33a005ec4d21e9c3c1006d1846755801c0",
+      "answerKeySha256": "3efb5faa80cb98874af206f601fb97148d75fc7ef97cb0f24fa906ae94ed2108"
+    }
+  },
+  "corrections": [
+    {
+      "id": "penal-028",
+      "field": "options[4]",
+      "before": "admitese",
+      "after": "admite-se"
+    },
+    {
+      "id": "penal-033",
+      "field": "question",
+      "before": "postaremse",
+      "after": "postarem-se"
+    },
+    {
+      "id": "const-040",
+      "field": "question",
+      "before": "fáticosjurídicos",
+      "after": "fáticos-jurídicos"
+    },
+    {
+      "id": "civil-096",
+      "field": "options[4]",
+      "before": "excompanheiros",
+      "after": "ex-companheiros"
+    },
+    {
+      "id": "civil-102",
+      "field": "options[0]",
+      "before": "cartapatente",
+      "after": "carta-patente"
+    },
+    {
+      "id": "admin-054",
+      "field": "question",
+      "change": "Restaurado Texto 1 compartilhado e sua referência, ausentes no banco."
+    },
+    {
+      "id": "admin-055",
+      "field": "question",
+      "change": "Restaurado Texto 1 compartilhado e sua referência, ausentes no banco."
+    },
+    {
+      "id": "civil-128",
+      "field": "question, options[4]",
+      "change": "Trechos \"atuar no\" e \"atuarão,\" devolvidos da alternativa E ao enunciado."
+    },
+    {
+      "id": "admin-067",
+      "field": "question",
+      "before": "jurídicoambiental",
+      "after": "jurídico-ambiental"
+    },
+    {
+      "id": "const-050",
+      "field": "question",
+      "before": "argumentavase",
+      "after": "argumentava-se"
+    },
+    {
+      "id": "penal-053",
+      "field": "status",
+      "change": "Arquivada como anulada (questão 46, tipo 1, gabarito definitivo TJ-MS 2025)."
+    },
+    {
+      "id": "civil-043",
+      "field": "question",
+      "before": "sextafeira",
+      "after": "sexta-feira"
+    },
+    {
+      "id": "civil-048",
+      "field": "options[2]",
+      "before": "boafé",
+      "after": "boa-fé"
+    },
+    {
+      "id": "civil-053",
+      "field": "question",
+      "before": "excompanheiro",
+      "after": "ex-companheiro"
+    },
+    {
+      "id": "civil-053",
+      "field": "options[3]",
+      "before": "prófamília",
+      "after": "pró-família"
+    },
+    {
+      "id": "civil-053",
+      "field": "options[4]",
+      "before": "prófamília",
+      "after": "pró-família"
+    },
+    {
+      "id": "const-012",
+      "field": "options[1]",
+      "before": "pedopornográfico",
+      "after": "pedo-pornográfico"
+    },
+    {
+      "id": "const-017",
+      "field": "options[0]",
+      "before": "licençapaternidade",
+      "after": "licença-paternidade"
+    },
+    {
+      "id": "const-023",
+      "field": "options[3]",
+      "before": "segurodesemprego",
+      "after": "seguro-desemprego"
+    },
+    {
+      "id": "div-015",
+      "field": "question",
+      "before": "intoleranciareligiosa",
+      "after": "intolerancia-religiosa"
+    },
+    {
+      "id": "penal-003",
+      "field": "question",
+      "before": "pósgraduação",
+      "after": "pós-graduação"
+    }
+  ],
+  "entries": {
+    "admin-001": {
+      "sha256": "0546c122cbc0aa935c9ba60c6b5b715f22051e30d1d85da7b0222ec05b78f5dd",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 17
+    },
+    "admin-002": {
+      "sha256": "7563f8ad9766667cb8f8dc913753c05df00c2ed2ec512a2569f72d37a7426fec",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 18
+    },
+    "admin-003": {
+      "sha256": "fe13f6ed3479957a75476168050e62c3e041b83b891cf1dc05b03da586a797f3",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 19
+    },
+    "admin-004": {
+      "sha256": "17df63210fca55ab5437e3291631764924ce4fe2cfb488dfd7860faf22efca71",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 20
+    },
+    "admin-005": {
+      "sha256": "4f19b84808eb9862d71c1aa5ecfa24bbf7366020bfcc89d0baf1771bb24bb2ff",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 21
+    },
+    "admin-006": {
+      "sha256": "87e46f675b466e89a8404d785978946ff57ec623e4c56647e0961c30ddcf7d4f",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 22
+    },
+    "admin-007": {
+      "sha256": "c85be4552ab123baed3faa8f122aaafb35aebd89b342528e327fc8f0c83800db",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 23
+    },
+    "admin-008": {
+      "sha256": "3bc1d9099a7a594685652cd2143a289c08da53a48144c657b749269fe8dfe346",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 24
+    },
+    "admin-009": {
+      "sha256": "843413e0ed42777552bfef333c222b58b52313450343fce3e7df2b4881ccba53",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 25
+    },
+    "admin-010": {
+      "sha256": "c53cc05bc7838d72645247d1308e16ceed7f4635b80a00a19489b0db4415dbdd",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 26
+    },
+    "admin-012": {
+      "sha256": "67701ee78fb17b92b66605f3eb2ab31e601eda4955170d2437f9a9260f43297b",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 28,
+      "annulled": true
+    },
+    "admin-017": {
+      "sha256": "e54428356a453a52f266642058de86491a9eba541f949f91344a3b1e913f3866",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 17
+    },
+    "admin-018": {
+      "sha256": "9852dd9bb187700993d6fba39eb7a03740b0b198831ad04d3248bb916e871651",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 18
+    },
+    "admin-019": {
+      "sha256": "04d38ab03c37414f5703f7966d36ab382bfea334fa4b7665931d92df0bbad931",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 19
+    },
+    "admin-020": {
+      "sha256": "7df7e6768f879df5b7918b42ef0f5dc14203646709c09173532c148f8509a65f",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 20
+    },
+    "admin-021": {
+      "sha256": "fad99ed4e4da1c06497114d9636a1c1f499cae55fab059420629cbaf30cc78e9",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 21
+    },
+    "admin-022": {
+      "sha256": "1ae33485d429243ef93b05b5f8b8bace8509f21eb76a508e4149ba776ec52d53",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 22
+    },
+    "admin-023": {
+      "sha256": "689fba050739cc6f31ac99100399de8e9abd7ce939ee771230b2472204e7a13d",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 23
+    },
+    "admin-024": {
+      "sha256": "b26dd43eda9fb30511063f09d3a12cfacc2fb6283193ce2ec3dbc0cdf8d46e2e",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 24
+    },
+    "admin-025": {
+      "sha256": "ddb97ad1b4650b5659fb57a9ad47522e2537b115c1d8861a2598b22b3dda23ee",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 25
+    },
+    "admin-026": {
+      "sha256": "f99f56b98bb6b05189f4f8a17a64d4c0202c109c5dd1030e0620f46dbc9bf3ad",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 26
+    },
+    "admin-027": {
+      "sha256": "9bd7ea54772e4c9cc66e52be18cc13699e9514584bc9bd997ade0cccddc3b5f9",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 63
+    },
+    "admin-028": {
+      "sha256": "493255a3dbc5166aa94a5b8a2e9b7a5280385e24afc42210347e0ba1b6928b00",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "admin-029": {
+      "sha256": "ae2be615f01fd9d7efd86d3fe0d213d57cbd364d2bd5706a71647eceb243d6e2",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "admin-030": {
+      "sha256": "e04000787e0237e816f6d089f5e94444c14baf280cbb7880d04fc2a8bf5db8cd",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "admin-031": {
+      "sha256": "1f7f4d50ce528be5ff190aead91c10c2dd231714b49410bd693e4145047a6d4d",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 80
+    },
+    "admin-032": {
+      "sha256": "4da965ba216e2e21529df92f8b8f420e22cd7ab281c9c5e5135238ec7468cf18",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 81
+    },
+    "admin-033": {
+      "sha256": "3896283b19c90df1b3295d078160dc59d218992042a11ed2574c5e96bf43b0dd",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 87
+    },
+    "admin-034": {
+      "sha256": "677cc5423d8d5526024333ede7e3876813c68ecdf324c06d97bc55c019d373e9",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 88
+    },
+    "admin-035": {
+      "sha256": "65cc1a3c9810fd07b0c2a52ef4f04f16eba37a64c56dd71e3addd7cc86f893bc",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "admin-036": {
+      "sha256": "249e2738ac332164350d378e5834c276868b8693fe55ccab88f4fa6a79b2f15f",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "admin-037": {
+      "sha256": "8f2c2a2bbe22dba446f53918fa37223bd265dac310803587b6608d665dbbecb0",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 80
+    },
+    "admin-038": {
+      "sha256": "3b4bdc76d70914ac0add1eb35008bbfac2eaccd47cda0104e83b7fa1beb6f9f2",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 86
+    },
+    "admin-039": {
+      "sha256": "b673b7ae51c2e3c274f3877e44c9a0ccb8077d30d13b8390c4099cdd4033808f",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 88
+    },
+    "admin-040": {
+      "sha256": "d454d2c5a7175f10aab7b949dfe1fa7df7387d9c62031fb96103cbf53a40e334",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 89
+    },
+    "admin-041": {
+      "sha256": "32a6fd4d0752c52f70f25073d44e42eca09e70d685f1db8c3fd0f5abf9138dea",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 95
+    },
+    "admin-042": {
+      "sha256": "1de764ce2846ad235ca15db53aaea6f8d276d4e5ce66b789aef45391d26adebb",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "admin-043": {
+      "sha256": "672fba12e890b009772fd9e38a6a4cdf592b22e56e2109c67e19fc521c3d87ba",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "admin-044": {
+      "sha256": "c6edd43617be32575786e4be4ea0abbc4c6a70a9bcda50ace7584af3917734ba",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 80
+    },
+    "admin-045": {
+      "sha256": "63ebd827df97e827d46f2a840940c2efec7dbc92548bf88d294f8a9118d2ffaa",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 81
+    },
+    "admin-046": {
+      "sha256": "cf4084e9ef1a709dc7457a8ae279770a0fe3e9a0a9a6c822e395a2f7deaac01f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 82
+    },
+    "admin-047": {
+      "sha256": "907c4d44f38dffb7c25134b665c0736b27be18423a0cffdcc8fc1f88e5d58ea1",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 83
+    },
+    "admin-048": {
+      "sha256": "efeb43c5d111eed942e8a8be3662274f41d326755d7ef91d3043e9ffad911692",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 84
+    },
+    "admin-049": {
+      "sha256": "19e6c8d534cb3c5a807b8e5edab83f33c013e3184814e76d1bd61943664052b1",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 86
+    },
+    "admin-050": {
+      "sha256": "ed101ca81ae6ca620e27c71db553f14e44129a1f61e294cac8a2064334e666c1",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 87
+    },
+    "admin-051": {
+      "sha256": "0f828f315d96951c21efa46a153f1f1711052d7703cd17fbc1b227182dfc8dca",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 88
+    },
+    "admin-052": {
+      "sha256": "1e0e2e5809cae442578249d3cb0a84263d1632a35cc4e7b1c9c8efe155e360c1",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 89
+    },
+    "admin-053": {
+      "sha256": "1222041286627e4b7cb6de79070193fe60aa4270d4c9a6eb15476b4877f95b34",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 91
+    },
+    "admin-054": {
+      "sha256": "38759f2dd0bc5812abd379b8e747f8a66a9c2b1a75c581698337d8d1bbf81c3a",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 92
+    },
+    "admin-055": {
+      "sha256": "8ea5be5e43609a4d5c7d5c6793772eee6168ea79f6bda7866eb090cdb007f41f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 93
+    },
+    "admin-056": {
+      "sha256": "e43f1a2117998f2a280debab0ecac7091c69f97cefcf5096696fcaf28ebcc8e6",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 94
+    },
+    "admin-057": {
+      "sha256": "3d2ddd3451d6ffb0a70695819fd7a342a8389386e0eaf64ad76d5c17fdd81ef6",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 95
+    },
+    "admin-058": {
+      "sha256": "2017d2777950b84d458f6de516b7d05d0c107069c87696ae7b7c24461ea77867",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 96
+    },
+    "admin-059": {
+      "sha256": "e2dfacdbf35b69e1f0e8a4001119b056556518c7236b97acb4b0fbe5954c2bba",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 61
+    },
+    "admin-060": {
+      "sha256": "52d95fc3ec4cf9fc27bdbbaed0b31212d64eab3c967a403fafb0b67280dd0582",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 65
+    },
+    "admin-061": {
+      "sha256": "3b8ec2dc422bd65ff3de0b318ee6a393279efa1161f07d316a156666ab54686c",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 76
+    },
+    "admin-062": {
+      "sha256": "886fd60fa21099b1b0ce33f1e686246abcccbea9aee3f7d87ef8ef6b9816e612",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "admin-063": {
+      "sha256": "004c7f8640431082958fb870f815618e0a2b406b4e26197f71180d9785425bee",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "admin-064": {
+      "sha256": "5ce93e3c4591d954e98d59d0dd9c7618ab7a98c8fa593c66b23cb57f6a1bca59",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "admin-065": {
+      "sha256": "1a7b967f545a61ab7a5e2ce43ff70c1eb83b02da9fe6074c4e2a5335af7d2b26",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 81
+    },
+    "admin-066": {
+      "sha256": "a5477506e8c5d300f59400f3ca2feb116c5e86151437c53ebebd57bcce53991a",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 82
+    },
+    "admin-067": {
+      "sha256": "f64373787d52bd1f0fbf2c0fc53aa6f264cccdf3e531cceae6abff803b081564",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 83
+    },
+    "admin-068": {
+      "sha256": "e2833e2af18ee8dfb22d1471692a50ce5d59002184e0a4d5f242ce23ed9a6c9a",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 84
+    },
+    "admin-069": {
+      "sha256": "4436bd51312bbb1aa69de9f95987c3ffba02becb47bcc50eeed146d31ede90ce",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 85
+    },
+    "admin-070": {
+      "sha256": "73df4dd870d5baa80206db7cbe8a220b9ecc8556563c80d7ee4221cf001e12ca",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 86
+    },
+    "admin-071": {
+      "sha256": "4cec9cce8dbd2bffe3926f7d8049ddba3d5ce3a04bb85d95e2b360db740e6214",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 87
+    },
+    "admin-072": {
+      "sha256": "5266254f0053bf9eef0eeb6869d036bd23b37c583b32d20b8bdfb4274660e3f8",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 88
+    },
+    "admin-073": {
+      "sha256": "bd357d73c4efad6070be9c17683cb2742960ca5bca7be13d65d2edfcbbe90980",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 89
+    },
+    "admin-074": {
+      "sha256": "2bd3f3f4a4a11ac6b7b4e20efbc23092825c6e0c33f8ea86f92fbc510dd2be1a",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 90
+    },
+    "admin-075": {
+      "sha256": "903961f47d29f1ae27b8faece8bdd7565db9880c18a3432acbcf00e5c2349318",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 91
+    },
+    "admin-076": {
+      "sha256": "a07e3bc26721b3edb78d9aded354fcc707952c2a5b4d1daafd7b071f98ae578d",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 92
+    },
+    "admin-077": {
+      "sha256": "d8325378417c9efcc0fa7d6aa1bb1f85e7a0b24424cec8b68d1031439c07dd20",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 93
+    },
+    "admin-078": {
+      "sha256": "ae535756202d1457958743432b117cb09123354a07b70f5930c2b6bbf575e042",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 76
+    },
+    "admin-079": {
+      "sha256": "fa9d3527c1f8d17e2be22c5309cf0970aeed1b5b0db50dedd30d3334b3caf4d7",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "admin-080": {
+      "sha256": "4c2b07827e63a52a7e540e91df87850c80eef47213dc8e1467b35b167da4f655",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "admin-081": {
+      "sha256": "c5bcc1189f1e8395e7408984582bebb32d4d2d7e8aa6972dc1edab2ed7794027",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "admin-082": {
+      "sha256": "dd8309838ae1ae0b40d893c489acbbf8d94981f4e9ac13c47b06754236eb343b",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 80
+    },
+    "admin-083": {
+      "sha256": "ea1d765f9da7371cf86fd5a50ad191b110e7ed0696068d6f1d17eb50131b50e5",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 81
+    },
+    "admin-084": {
+      "sha256": "2321e33ddf2eeff65136ca5d623b2c6582f49fb0312459653438334e40461547",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 82
+    },
+    "admin-085": {
+      "sha256": "aff9d12fceec7726afc6b2ec3bae3f3177202fc5e4d81f04327bd8e0b818a3cd",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 83
+    },
+    "admin-086": {
+      "sha256": "fd913bf3f58ef32fed3b3df67ea086cd4fe294a48c79e167a2039ab41915a746",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 84
+    },
+    "admin-087": {
+      "sha256": "1056d483b4a212871d25c97ab2ac143dc0464f4477f43690635913aa7caea91b",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 85
+    },
+    "admin-088": {
+      "sha256": "2102dd1cd049809bc716da889b79c84d7bd0be13c67d91f31fa5d2b7aec21d5f",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 87
+    },
+    "admin-089": {
+      "sha256": "0ad01baeb459784819a52a6a697ba2c73a21b135ee1dda0733aa2a12272ed580",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 88
+    },
+    "admin-090": {
+      "sha256": "6f7fce9d377866063a61aadc8a4e613bc5134f8912900acf19c169266b660c58",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 91
+    },
+    "admin-091": {
+      "sha256": "e7cfcf58230b626da361fd0cf16e4aee40c204d6644731a232f32c0d3f40ccfd",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 95
+    },
+    "civil-001": {
+      "sha256": "5015202a9c334b780c24667741eb36493fdf532ac4df6d7cf2bc38b6d48d84bc",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 39
+    },
+    "civil-002": {
+      "sha256": "20a69e91a55386cb8cd51ce6b63f8865a9aa16c8da3688d44e8500c6ba84d1fa",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 40
+    },
+    "civil-003": {
+      "sha256": "f3ed2662794a7d40348458ac38d2084de6d2ff700e9c3018eeaad00910a8d5cd",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 41
+    },
+    "civil-004": {
+      "sha256": "f56bc504a45bcd3828c6d4618e3df0b855f1b0c2e62fb0453027d86bbdba86c7",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 42
+    },
+    "civil-005": {
+      "sha256": "8a65a5ded505a3dce168210cdcb2de328ca60feeec7cb63d4ee6d85ec7d5009f",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 43
+    },
+    "civil-006": {
+      "sha256": "3d4042bd0db1a2091ad814f852941fab12b9958f24370e38c6a5910e400d960a",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 44
+    },
+    "civil-007": {
+      "sha256": "d5040996c980d5e98b287c3570467a87739de4911b6c78875b8a756f9ffbdbf3",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 45
+    },
+    "civil-008": {
+      "sha256": "27424360601491838e02ecba6a3ad03a5fb787e9b183bccfb3e1c2c707cd7c12",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 46
+    },
+    "civil-009": {
+      "sha256": "85742243af0761171361ebc228632e3eb02b6000d87e7387e8cb75ef8cd7b471",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 47
+    },
+    "civil-010": {
+      "sha256": "811dd271c160dbe23278ae395a4320d98484a1cb2de515b495b3aec7b1a281fa",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 48
+    },
+    "civil-011": {
+      "sha256": "386cfbffaf6e74bf6e042ba8d8a4d447cc3a36493facf21aaa83f0bba1ec0820",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 49
+    },
+    "civil-012": {
+      "sha256": "a2433c089f0924610375725d4da9c56171315b7f4acb53adde77bae5c43160d7",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 50
+    },
+    "civil-013": {
+      "sha256": "e53dc09cb817cffa670c053dff76cb626a2d14798643e065beedbf2533618350",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 51
+    },
+    "civil-014": {
+      "sha256": "1d0b14dcd0198dfd7228f1f6ecd9f5590f650331e923f995a65e5df465bc3156",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 52
+    },
+    "civil-015": {
+      "sha256": "ce92dc999c72703d10cdc1fb1bfb21bc5d3a362fd23956ea79acff199edbd57c",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 53
+    },
+    "civil-016": {
+      "sha256": "1e44aa5261e32208594dcfeaaaac8835ea58117cb8239a9f8d863d8131bfc318",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 54
+    },
+    "civil-017": {
+      "sha256": "1554326710b75c1fc50ce6e8120534a07e70d3a68559b718b2e927c975e072d7",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 55
+    },
+    "civil-018": {
+      "sha256": "eb4454f282b916b5323dfcd82df6f6cbc64a1ffcd1bf558c33ca1280f0de3e02",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 56
+    },
+    "civil-019": {
+      "sha256": "bd1d7cf27bb22edbec5eb8fc1b7ba433ae2d947cc1d66938a05e97d50f79dabf",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 57
+    },
+    "civil-020": {
+      "sha256": "c3b8d06d1135c6bce037b683ce663b39b88ccc26061408238c8b76cb01a19681",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 58
+    },
+    "civil-021": {
+      "sha256": "6021f9ad66fa68cce6dcde8b9e4faffa5b2d3cba721004e65e545c0b99900bdf",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 59
+    },
+    "civil-022": {
+      "sha256": "3996d7ba7129e9c90f5f921ca96dce2007ac1193dae002fc2f02e304a4f91910",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 60
+    },
+    "civil-023": {
+      "sha256": "49715c326e23aa9b8b92d08a222d2fb157063c4643d5a4bf9ee551eea89a14d1",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 61
+    },
+    "civil-024": {
+      "sha256": "756bdd767a9e4e650fe741d0837ce6d9537c730c71f95dc1f49b09133e079861",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 62
+    },
+    "civil-025": {
+      "sha256": "f11b2c3204bdc1bcf1ae15e3a0fb463d624779d0cf7210fd03fa467e40035f69",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 63
+    },
+    "civil-026": {
+      "sha256": "cd8f74610be144184afd4c154eef8280456d59539cbb3d63e5484bd2e3d7e750",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 64
+    },
+    "civil-027": {
+      "sha256": "4c948a32be1f70cf89cb99d0fd450e9d6d8c2e40825525c3a5e7af6f956bd197",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 65
+    },
+    "civil-028": {
+      "sha256": "0d86f92c275ad060dc7b38998db17ada3a1024cbc1179bb91ec1e16634cac97d",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 66
+    },
+    "civil-029": {
+      "sha256": "3df00e60fc918b18098d1ed69528ed4ae9af56357c2b6333deeea3c9d67dbcc8",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 67
+    },
+    "civil-030": {
+      "sha256": "4ac95281e1992c437b931c53072bd78b6438973557e6d9c355de257a345d40d1",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 68
+    },
+    "civil-031": {
+      "sha256": "5ba5b3a34c6504afd84a5522154598982e3fa475380a14fefb36617b3a467b05",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 39
+    },
+    "civil-032": {
+      "sha256": "7f8c23f138cbaeeb8e64afa126218cedba6f60010269a9ae59cba546e1070bb8",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 40
+    },
+    "civil-033": {
+      "sha256": "9ddfed6a8d670c2ef7202f0b99c0a3e1ee15046c20d0f683d5ce1b0afea07331",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 41
+    },
+    "civil-034": {
+      "sha256": "3f4ea4410a7e579dea03da13d9dbefd79e0cec2587fc3e2157a7860681e8448d",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 42
+    },
+    "civil-035": {
+      "sha256": "b2b3412a899e536feaeed5806ef7adbc733f7a1d99fd9999b46022103e5a4974",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 43
+    },
+    "civil-036": {
+      "sha256": "a8ae774c0719a18de20494e6225009a537321fe47adab903242c2b4cae364e26",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 44
+    },
+    "civil-037": {
+      "sha256": "951a3e328561a8c774465c4e95823bd55d93a22246b89133d1542eb6aef1f1b7",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 45
+    },
+    "civil-038": {
+      "sha256": "ecd4eae2c711447769bb56ff3a23b45efff083e23b48db180a34d8f83df2b7a5",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 46
+    },
+    "civil-039": {
+      "sha256": "2cbd736e1608d06b6114ce583fc5915c9b68fe55fc71438364cede877e3bbdbf",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 47
+    },
+    "civil-040": {
+      "sha256": "ce70c83a0611d242f9a5405a1ad3c37e064510c4621bf4a6f1eb340d6e2853cc",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 48
+    },
+    "civil-041": {
+      "sha256": "47b154ec9492f488c8a817ff61c1af66c807fcc431600361e33b654c12d01161",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 49
+    },
+    "civil-042": {
+      "sha256": "110adb39965954ffd8245be3209288bab0c9acc7caf7c011b1d54e6ce502e505",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 50
+    },
+    "civil-043": {
+      "sha256": "a7527cb4479635731099d20691868a87c16bb43a2dc3e8726cb5bb1fd51eeb89",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 51
+    },
+    "civil-044": {
+      "sha256": "318e9afa71d12492f8b37c1636b5b8c0f49e9f24564396e2039ecc86d5e5999c",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 52
+    },
+    "civil-045": {
+      "sha256": "0c99eabc3eff2f2b881080b4827b471bc49c6b364f1e3e42fff2b395c2cc8a89",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 53
+    },
+    "civil-046": {
+      "sha256": "3b3e1a84d9c93aefbf538a237f81f7ccee52490f4df9cd3339d31fd5cd3cf241",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 54
+    },
+    "civil-047": {
+      "sha256": "1d199fddfad25fa1e6f5fad84e98b153ea1b1e49dac3dba580d54d3268a0c777",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 55
+    },
+    "civil-048": {
+      "sha256": "bbfc0fe3d2e454c4990376c1300c6b11b3efd6341d22e285c33c7cc7bd30e193",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 56
+    },
+    "civil-049": {
+      "sha256": "a324cc4f901bff008afaf648b17964b7fa39092c1ba82867ce44c86aeecc5cc0",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 57
+    },
+    "civil-050": {
+      "sha256": "c357bd7acf2724811ff0a71dfda49a27d4a88602f4ea24a9390acb9d802ff4f5",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 58
+    },
+    "civil-051": {
+      "sha256": "67e3663ac93340f5f66f1f9526e2874542b8c2dd3a5c6cc8d4998fa6ad61ac85",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 59
+    },
+    "civil-052": {
+      "sha256": "769ca736a21d009cdcc03c773594f7a703af013839798e038175a757da110933",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 60
+    },
+    "civil-053": {
+      "sha256": "798aaaddff2c6004446865745f7cbf84b13f49d93905b247eef0f689a3204f60",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 61
+    },
+    "civil-054": {
+      "sha256": "5961984aa4d03b3f3ff6626af3a1f445e85ca8897e1bb7958abcee36354b7e64",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 62
+    },
+    "civil-055": {
+      "sha256": "0e072a4c839d95675b435438a569f8b3ac21942950e0ecc7a8caa7c79177e488",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 63
+    },
+    "civil-056": {
+      "sha256": "5464f3231a4640dca78880fe6e4e4901d7a4c4e50c4e27510bd34a06e5382760",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 64
+    },
+    "civil-057": {
+      "sha256": "334c19dcf1a0aa8a19aaf5aa433ef494a395bc6b89ff6dc5a5637a23dee92f32",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 65
+    },
+    "civil-058": {
+      "sha256": "84d81463fd943f768fe69a71ef602952c8a495f130ca623d12584e78dd93bd57",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 66
+    },
+    "civil-059": {
+      "sha256": "fc6707281286f66cf633490d70986e421c435dd5dc16cf42a919dd6bcf7c2f80",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 67
+    },
+    "civil-060": {
+      "sha256": "a5665ae9251684b07a133310b390f3bbe8606ccb47e3d3fc244459dc7894317c",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 68
+    },
+    "civil-061": {
+      "sha256": "eb2f88a60c2e651abe9ff0f38d30c22465a0b142bef5ebf6d66c8cbd5ec103e2",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 1
+    },
+    "civil-062": {
+      "sha256": "64d5d50bbc29411f9872d4f43fa7c97c979e3ff06b840e7d247587b89b840d63",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 2
+    },
+    "civil-063": {
+      "sha256": "843ec5bb4404536f7a09037220ca2c34c481d0d33147970225ed65480c8017fb",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 3
+    },
+    "civil-064": {
+      "sha256": "878d9ce307b91d4cff4c965a41d7ccebbe73e3dcc45e4b89b843bf8932937646",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 4
+    },
+    "civil-065": {
+      "sha256": "89ee716cd51d669989f7ccf7ef856287e01527d546a109d92aa2a499c1c4e8ab",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 5
+    },
+    "civil-066": {
+      "sha256": "3d0b459521e3d4a54a10fca78f273f69c1e4aa89406eebb3a0d1c3b4e2c52ba4",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 6
+    },
+    "civil-067": {
+      "sha256": "7003f69fb33b40170641f2d373e4b636e09a497d833e9cb96c4903d9b837bcdf",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 7
+    },
+    "civil-068": {
+      "sha256": "79627e1f4246b68bb89a4b779263b52b7c561e73fc394e38c56d0f160a4b989d",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 8
+    },
+    "civil-069": {
+      "sha256": "952101ead13d1284b40af051151bf8ba5bc3da618ccd336d0c81c789a08cff57",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 9
+    },
+    "civil-070": {
+      "sha256": "e342d40c5eefe1b99d71e7f308db6f16499c2b59273d1cb649e3b52224205916",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 10
+    },
+    "civil-071": {
+      "sha256": "06df3422f510c0a32698cce52e78e561cb8d4b49d2979468ee637796868e2c5f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 11
+    },
+    "civil-072": {
+      "sha256": "54aea68ba49ef94357f2e192e4d004f768d3c419eb8686290b4dee081e7e1ed8",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 12
+    },
+    "civil-073": {
+      "sha256": "c394b76dcc6601c9fea13ba7e949622905351d96a230996f2f38b30a95e14df0",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 13
+    },
+    "civil-074": {
+      "sha256": "ace76924f1004deac832c42f6a81725a89f634d86694f231efcff5381ae76864",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 14
+    },
+    "civil-075": {
+      "sha256": "e70687235bb2072073cd9dea77b304dfacca5789905a3345a9a624778666e837",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 15
+    },
+    "civil-076": {
+      "sha256": "b4923dc5f0cf97f7a948f2c74b2ece9c01639aece77c92a81da49f4717229b73",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 16
+    },
+    "civil-077": {
+      "sha256": "fae5b294914bbe9f5a284e5d4fa1203c7a5a1ba8f2dd700b52a764fc560de700",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 17
+    },
+    "civil-078": {
+      "sha256": "aec388196e3096bc42f9a20bc19f7a1826f9f56d16411a0cc58adddcf94b2cd6",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 18
+    },
+    "civil-079": {
+      "sha256": "300d702ef26ede50598d162e9eaffa23c6260f57e2dd26381b2c83044180917a",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 19
+    },
+    "civil-080": {
+      "sha256": "c54008f1e831a783c32d5ad07ea37b2e3f05aa47b02b7dafd2a91f939edd2624",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 20
+    },
+    "civil-081": {
+      "sha256": "fc6d372c14845e07133334e4b42f73c08fc48bfde78cab243c589ece96fba9eb",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 21
+    },
+    "civil-082": {
+      "sha256": "935fe04e9f183d5eb64a49edf3867c9dd21ad74168841a1c2826829fde519394",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 22
+    },
+    "civil-083": {
+      "sha256": "426c6b754bdea6bf42978607ba753364d85e957d919eaa162d1a5f661413885c",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 23
+    },
+    "civil-084": {
+      "sha256": "01122aa4231cfe327fcf58f3a4d2415f19ce851ac2803fb2a0696bdad52c9c89",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 24
+    },
+    "civil-085": {
+      "sha256": "d34a57fc20204840f9df5b8061d4f5eb7bceff641991d99f0470f8ce8efe6011",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 25
+    },
+    "civil-086": {
+      "sha256": "f05c15a6c864805fdcefa6fd16e66389726cf7056bee7e05290d097fe69e5e17",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 26
+    },
+    "civil-087": {
+      "sha256": "4f7bc9361010b0affd0800656082ece41c3247e64d65a78d4f6a4bf1d588ce60",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 27
+    },
+    "civil-088": {
+      "sha256": "3406bded5dc46306582e6c542d3b1f1906d5645d98e3a2e10223d3d59295e2a5",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 28
+    },
+    "civil-089": {
+      "sha256": "99161d9b1f42169fbacc0e4f4f7f11949f80e238fa5f9a60271407c3b1bf0a80",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 29
+    },
+    "civil-090": {
+      "sha256": "f66447170c9ae4ccd9fd61842ef0988b976fc565b8818c684d8cf255dc74dd4f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 30
+    },
+    "civil-091": {
+      "sha256": "c6124c1da24e48cad5799542f059a8d0f6d04d380a1c473ad7c3fff40c47a116",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 31
+    },
+    "civil-092": {
+      "sha256": "46558a24b80c3ee5b33466b0f35a4703448abe7e0b8fb95a547cff9fc721c16f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 32
+    },
+    "civil-093": {
+      "sha256": "ae56de34c077494110a7e9c251f3f7d746eca32a39077466a846f0b049487b13",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 33
+    },
+    "civil-094": {
+      "sha256": "8525e7fb097e94c0b981895df2b566eac49274b524ab2be54091af1aa4bdbbd4",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 34
+    },
+    "civil-095": {
+      "sha256": "df4bc39302dd8e418eae0c80fef8e91411b1fd2d13a52c3a5a6cb9fb1585db95",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 35
+    },
+    "civil-096": {
+      "sha256": "3b5db5978db728c5d037ae5592fd7097338c7f478847f113c15dc4fbd592574e",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 36
+    },
+    "civil-097": {
+      "sha256": "da2ea2df4de311262991277703280c295f6a70db0629a0fc7bec9f724f20c13b",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 37
+    },
+    "civil-098": {
+      "sha256": "837f221b6c7d9ad82608100301eb24b17272cd12653eedcabdecf4e90e6b4015",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 38
+    },
+    "civil-099": {
+      "sha256": "520621a93ba351351c14b86dcd797922121e4be328040c8a5a2cfcbe2747ad7d",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 39
+    },
+    "civil-100": {
+      "sha256": "d82413414ead4ce29ce6abf13c93d20e5cf500795ecf4a5f601590810cae2df3",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 40
+    },
+    "civil-101": {
+      "sha256": "caa11caf6e807b651172cfdac05538582bc8362662b066fd8366616a194f5de6",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 71
+    },
+    "civil-102": {
+      "sha256": "7745d1805c664775833d45b69cf4edd7449fc78c651cba7efe2c0c62b5213795",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 72
+    },
+    "civil-103": {
+      "sha256": "bc8887c80577a6e8761b2fb563c2587678dd873754c5e34ae67ccc5908e5912c",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 73
+    },
+    "civil-104": {
+      "sha256": "355dc2c7dd709ece3dddde15c40687d2acfd3544d586a791e80be00916d68a89",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 74
+    },
+    "civil-105": {
+      "sha256": "f2d70a42231943857f6f9a32d3ce52df14c31668019e98717e7e00e424c165fc",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 75
+    },
+    "civil-106": {
+      "sha256": "0a750da0db2582ddcb7cf7b9ea120fd627385abac00b830b4ed7a6d055558a06",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 76
+    },
+    "civil-107": {
+      "sha256": "eabc10dd56d4d34d6d834a4b0cb858e4bbaef86f0dc758b2201fa1aa543ce3d9",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "civil-108": {
+      "sha256": "d88001a7d6d2b865605c6700db3492e0b9a098aeda09a341a90647ea26454891",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 85
+    },
+    "civil-109": {
+      "sha256": "2cd19e39d4ec882ea0250e23a04a6234a737ace0bda8b58b22ab7888e20ff78f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 90
+    },
+    "civil-110": {
+      "sha256": "c26198231673311a3eb9ac6d3a654256fbcd02f18ca12c5ec25371befdd567a4",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 1
+    },
+    "civil-111": {
+      "sha256": "76566dfa813c050d962eec90c27b7d05a54e97f78ef09245f1f987abcb08c52f",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 2
+    },
+    "civil-112": {
+      "sha256": "240470d98216af59b964dcb4658a3bfc0f732b178c48d415d5a7820663fff268",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 3
+    },
+    "civil-113": {
+      "sha256": "ad33ce3a3c616b09d436ec98afc6e47e4217d333bd5cb34591d82f69840aa813",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 4
+    },
+    "civil-114": {
+      "sha256": "201d5e6ad6a15df317faa47f9c39570659805be0903622f7265f07a31e4c8d93",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 5
+    },
+    "civil-115": {
+      "sha256": "cc2f260012d9958f9f1b1eb0cf371438fc84338aa2dedb9dc3f10a4e5eae59ed",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 6
+    },
+    "civil-116": {
+      "sha256": "f1ac47567a15c74c769e2b911eba9a77a117e2a2df7234ea05914343fc1e6573",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 7
+    },
+    "civil-117": {
+      "sha256": "86f99d71084c7a671caf0898dede9fc9fdc998507a56a420f7782cc351495474",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 8
+    },
+    "civil-118": {
+      "sha256": "9cf6e763ddbe3984e7c711a5e07672e74229c3ba58b2bb8fcb50e036028fc11a",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 9
+    },
+    "civil-119": {
+      "sha256": "1437da06162f4379ba87d32fede79728caef6cf6057c42e4bda2a17d47663a67",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 10
+    },
+    "civil-120": {
+      "sha256": "300896c1e8a073e7ac5b5f50cffd2f56db211abed943b5cc1073543295967a02",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 11
+    },
+    "civil-121": {
+      "sha256": "17d156b18c10349c36aad27050d5e700b5b0993909b5b52c2a0ab1ebde5fab47",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 12
+    },
+    "civil-122": {
+      "sha256": "5cce313f7db8f0d2f3a0e032907b903357bc8ea107965e1f93f709813d69fb41",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 13
+    },
+    "civil-123": {
+      "sha256": "74ad30ccea565b6eb6a0a37470ec762db436f20fcf529552058990c4844701ac",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 14
+    },
+    "civil-124": {
+      "sha256": "065d4edd3c26288d8d4551596c91c6e73a37191d6f8e49211654176ddc364f11",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 15
+    },
+    "civil-125": {
+      "sha256": "f8c44483864a538e7ba579a6d75799429f84383fd4e7dc99ba435752877c9532",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 16
+    },
+    "civil-126": {
+      "sha256": "9b50458d8ec409aa803775a38736c430d75f258d14297cf4270162ab91082f17",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 17
+    },
+    "civil-127": {
+      "sha256": "61cf36c4a8414a8cb96ea2651691d2ff66dffa90ce1ac89c165470cf19b22385",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 18
+    },
+    "civil-128": {
+      "sha256": "f106de0e645a576b0d8a8421742d81cb1745e0dc0d38b1fcc9c0309d35671fc9",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 19
+    },
+    "civil-129": {
+      "sha256": "d6e8ef2a568692bb2499e11589578880aab580cbf35d1119890100ae6b662985",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 20
+    },
+    "civil-130": {
+      "sha256": "0606923013dee3c0972610a8ef655be3f518f19b7db1536249acd87b9ea9e63d",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 21
+    },
+    "civil-131": {
+      "sha256": "9cdf09270651ff11f39b5dbbe9e39396026eca935f28a6e3209fe7482a6c8abe",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 22
+    },
+    "civil-132": {
+      "sha256": "dc0e174d0e8377a8c842c8bd33f2d71d2e2b1d665ceb774237040afe848b5a24",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 23
+    },
+    "civil-133": {
+      "sha256": "ea1b760b7311614a9ffb8378ddac9c6bdbe9d042bc3bb044170b86ba8f8fd3db",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 24
+    },
+    "civil-134": {
+      "sha256": "ddfe2e7c44ddf808c588cb1a6bb6c10c7ed265554b5eb20f8700dcade10988f6",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 25
+    },
+    "civil-135": {
+      "sha256": "642f9c1cae9dda38fef6c5b1abcd953e463ff9458cfbcf7ccdce9352359fbfb4",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 26
+    },
+    "civil-136": {
+      "sha256": "ecc3488af2676b444059cd15874c2f0e0050dccde42ce6559f3782914ec5c763",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 27
+    },
+    "civil-137": {
+      "sha256": "2a7d8fb503b42c369b080f5cc34382bd368da04266118b8bdbfb8273f1fe1de6",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 28
+    },
+    "civil-138": {
+      "sha256": "c3e3a815b3bbc8e6ffe4c9611bf87a3759846d076310ce17d4929268aa533dae",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 29
+    },
+    "civil-139": {
+      "sha256": "675517ded73aaa621a339af9a98f980573ea86c4eabfc4bdfafc42d333f17c8d",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 30
+    },
+    "civil-140": {
+      "sha256": "76fb9df9e61975fc2e0dc671a427fca6d03e78ab69bf608eefb9a19ef30d7856",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 31
+    },
+    "civil-141": {
+      "sha256": "db3356a6bb3b8092e773e2809deb52492846a8b39d30aa946effba77aa9cdd80",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 32
+    },
+    "civil-142": {
+      "sha256": "345b7806d88dd470a88d6e13fd52a6162cf970aec4019629d99b0a663d67bf50",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 33
+    },
+    "civil-143": {
+      "sha256": "6747073bd8708b6a862b48f18aa84d7ac1bee7b078a32bdbddddab3b34eb95c1",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 34
+    },
+    "civil-144": {
+      "sha256": "c61b20a15241caa30ad4c9d8bcc14488872689345722d0cd55c5c0717cdb0107",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 35
+    },
+    "civil-145": {
+      "sha256": "8f8cfbc1c5b8bfb76306d186320ad72a6c5ba372f449d53fe08d3a9ebc491d85",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 36
+    },
+    "civil-146": {
+      "sha256": "8c0d75b3b25cfb61b0997e0dd151ca15188c6643916abb206ebece4e1de7fe72",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 37
+    },
+    "civil-147": {
+      "sha256": "c37bc00f4cf4e75d9afc1194a86d10aab808803baecb138b5df3de5f8b55b044",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 38
+    },
+    "civil-148": {
+      "sha256": "5c958d78903f167a7be7cf7a2b49900ad2bad6021d2d6977ba8015441ad072f7",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 39
+    },
+    "civil-149": {
+      "sha256": "e76f4afdc7aa17f66dadf81b174a3ff066514486532adabf4a8f7f7db4fdd251",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 40
+    },
+    "civil-150": {
+      "sha256": "e14b2360d8889d1dd476553ffdc40692b97ec78f5ef3137762118372ed84c7fb",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 71
+    },
+    "civil-151": {
+      "sha256": "2e02c74feecd21200fd3c5f42ccf58e5f6d5cd877e439b9f50686ed6eacee7f2",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 72
+    },
+    "civil-152": {
+      "sha256": "7d97b0877b402fc4793ae06ff2be99a3e8abdc3414bff8b2984695c068c260af",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 73
+    },
+    "civil-153": {
+      "sha256": "fe97615edec1689b106ba63c8b3287b4a26ea95c95263bdd80ec4d91c9f39181",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 74
+    },
+    "civil-154": {
+      "sha256": "4b5de37ce8162d2a2d67aa896e8f6d336dfa621e12a0b4b3fe139e500d9ef297",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 75
+    },
+    "civil-155": {
+      "sha256": "8c57ac566af708a1a269bd1c26e8c5bbf4d02dc2a03cfdb571a784e38dd11843",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 94
+    },
+    "civil-156": {
+      "sha256": "7231911c361e9c03f2be5ead070cf6e0b956bb2516a333bf3139dffa8d635c66",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 1
+    },
+    "civil-157": {
+      "sha256": "4bc88b2dfa22198dbb9adfdd09083ddc6723a3797bf88be6d52e14951950150b",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 2
+    },
+    "civil-158": {
+      "sha256": "ad32928588f61853777ccad1e7c464bf1abe2bc1f7d15aa5874bce346f1d622e",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 3
+    },
+    "civil-159": {
+      "sha256": "a0fa140962d6962571260021e82cd4be29ab3a2e204336da5a6c308f273271c4",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 4
+    },
+    "civil-160": {
+      "sha256": "bd058c06334f94f9d90a91b118e5e43702f4d388ed89782f125e3224e0d65e7e",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 5
+    },
+    "civil-161": {
+      "sha256": "40db39bc44e4682751880d0702329df5141973216837a56c7151498fd0ce0c46",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 6
+    },
+    "civil-162": {
+      "sha256": "f879b30b09f3915364c2947f9ee759c5ee71d4abe8821a4694ab434947a080ff",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 7
+    },
+    "civil-163": {
+      "sha256": "208ebeda867129060a750358e39b30d3c0b8a000a2f2c7c8c387be2cfddb18dd",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 8
+    },
+    "civil-164": {
+      "sha256": "d0f41ce8a07ebf76fd1bc242618ca0e86f0a3e433b1fd3b0218510230454dd16",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 9
+    },
+    "civil-165": {
+      "sha256": "c85dd65392a89dff18bc33ca9f096a373481ce960fe60eea1ffe7b81364cbf9a",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 10
+    },
+    "civil-166": {
+      "sha256": "1c0e659b0bd40f3efad4ab3d9a6cc264ffc3c1d1a0e9f9da55fcd9ad60109afe",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 11
+    },
+    "civil-167": {
+      "sha256": "b937fae7739f03a9c6c8e15a85329eaf3c76f9b44685d80c97cb7923609d98a3",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 12
+    },
+    "civil-168": {
+      "sha256": "0f31d012a265b49cf228192a747e80fd0c4d1930b8b68e82ec790f0aa1721e23",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 13
+    },
+    "civil-169": {
+      "sha256": "2c3b37f35f37609a4b735849c61080158c09880fb7975ea930681283e0753ccf",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 14
+    },
+    "civil-170": {
+      "sha256": "1eb7090deb992fa43619c08b268e22447ce06b61ea0e7890966f160518b99af2",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 15
+    },
+    "civil-171": {
+      "sha256": "c9934d4a7fb9b09711577034c8eeda5c6010cf90a199c37286a1c42a41d2a630",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 16
+    },
+    "civil-172": {
+      "sha256": "d0dd8532b375d58162307c7e43d4c157752c6dd37e865757417e75196ee02852",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 17
+    },
+    "civil-173": {
+      "sha256": "03ae60edaca5f2269d0195bea5109a18966ad96c7d21c756b2c1028ab857e02c",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 18
+    },
+    "civil-174": {
+      "sha256": "96c2d6cdd8615157116967c38814bc814f56a51bb1b57d49c9a8773c37e82e60",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 19
+    },
+    "civil-175": {
+      "sha256": "06f42eaf73bfef0bef0fc37ba5a8622f6d065a936cc41772816e22139ab007a2",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 20
+    },
+    "civil-176": {
+      "sha256": "7be456c6ae6d539949bf5f47648ac00679669839dd79606610c0d6dad43765ab",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 21
+    },
+    "civil-177": {
+      "sha256": "14be2e88e9b2a0f1bc207dac32c99541f6a47431c814ad31ddff8e40d9e65f70",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 22
+    },
+    "civil-178": {
+      "sha256": "7384acc9aa3d95a0cf3177afdd8d60e247357cb26e5cd35eac36e11a14628ec1",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 23
+    },
+    "civil-179": {
+      "sha256": "7610e1440e06ca757f3518e5aca7963227a78f009843328b4c312705da3ad529",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 24
+    },
+    "civil-180": {
+      "sha256": "162e87ad98076d14dcaf7a46b2969dbc0d50dec3b36c990ff36ae3faeec319fd",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 25
+    },
+    "civil-181": {
+      "sha256": "c94d3dfacaae4651ec63173afedcae8603edf04472fbec639818568422fa13ff",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 26
+    },
+    "civil-182": {
+      "sha256": "c5b7c16ea47b0b964cffd5633d1e58aaaa3792415eb5dde92589fbdeee12f301",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 27
+    },
+    "civil-183": {
+      "sha256": "9aae6dab1abacf55e5781e4f22762ecc18f2ababaa82a710655d7af9b725593c",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 28
+    },
+    "civil-184": {
+      "sha256": "64e9c590bfb2d0fa557567d463015749bc1eab46f6b2ebdde2d764cb9a75b922",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 29
+    },
+    "civil-185": {
+      "sha256": "48a26dc8dbd3c3a7c03d037f004f8690ad5f71ca3d16972dc23cee0fd349942a",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 30
+    },
+    "civil-186": {
+      "sha256": "25e2a1a941f4a12abc8cc0b603fca96e0ada92a462fed0e77006eb46ca434645",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 31
+    },
+    "civil-187": {
+      "sha256": "26b89739ddcb13c453790599466cfb896137fa7a59ad020c6b78e9c202d690ef",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 32
+    },
+    "civil-188": {
+      "sha256": "6f497b8a42ccf21d2701b31f53ebacdab05253f52122be48582b47beaf8b5401",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 33
+    },
+    "civil-189": {
+      "sha256": "c26ff7d55d8065c3c238b8f5347dbe9db887d2b629a5396f38c4c7b2ea87d6fc",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 34
+    },
+    "civil-190": {
+      "sha256": "3835da9014037299504f39eb170fcefaf571c965e90c52071b942e703546142f",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 35
+    },
+    "civil-191": {
+      "sha256": "ddc67e68ab68757d203d8a43e6cd9503f57be97767e5b8d5fe9653a788350461",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 36
+    },
+    "civil-192": {
+      "sha256": "c19cc3705727169bb8b16a7c5e6634809e7ffa0ab1d2506d8540c8be6d8bc6ed",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 37
+    },
+    "civil-193": {
+      "sha256": "65b3ab03ce4c1e6d830dbd5589a596fffb1bb6109ece41c81785b9843ce2f05e",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 38
+    },
+    "civil-194": {
+      "sha256": "f8c813c575b1d6c32a78e1c91e7589cd721ab737bf0ae011445bac160070b85d",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 39
+    },
+    "civil-195": {
+      "sha256": "09a6551363796b33c75e853d63aa9b9d767b02bdfca78932feb1f1294d6226cc",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 40
+    },
+    "civil-196": {
+      "sha256": "581abd429a6db2a8eaddab47e11c6cb60fe6351b897e2a9abe6dc7b9916d0521",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 71
+    },
+    "civil-197": {
+      "sha256": "cc77f6d82f5e806536113a5f7abbbfbef0095e30c664cdd0791d080cfe5ad7f0",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 72
+    },
+    "civil-198": {
+      "sha256": "36bb14702aab083022c87e74173f7274e79168e38c49b153a76a3990d11712ee",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 73
+    },
+    "civil-199": {
+      "sha256": "0ffffb5d9d1d3462d558bdfba3280897ff1f9e727ded2def568141db789e2d3e",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 74
+    },
+    "civil-200": {
+      "sha256": "ca4c629914879b1cde8037a35a4af751272c94d9ed65d6665ad56477f971d85a",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 75
+    },
+    "const-001": {
+      "sha256": "e4d0d043aa01439aa8ebbe4e2a9ac0b73360b9395c284ea10fc1107672b4530d",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 1
+    },
+    "const-002": {
+      "sha256": "a1b34d12d6cd9bf65a65d5eab519048c30931e374f7d5f719242e52ab96b1994",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 2
+    },
+    "const-003": {
+      "sha256": "3b53ddfc4684b68b5d6ded68746cff2e5eca500f7d04f7826e3ff282195d4ec2",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 3
+    },
+    "const-004": {
+      "sha256": "a6f63a6d0fd42aa88b7c734daf0cccfd7b0330cd5414994ddffa777465650425",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 4
+    },
+    "const-005": {
+      "sha256": "a45a778856c867aebf0f8f8438f0c829317c43a9426615072a8d1aa0c4cd9432",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 5
+    },
+    "const-006": {
+      "sha256": "cc1d8b6d78f3e6e1bc4d85e14cdf16d7e729f6f3dc2ab0f356288b5b673622f9",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 6
+    },
+    "const-007": {
+      "sha256": "43926a6f44a9b78150019d2cfa2726fe11602eb11dda64410c22060f6fee591e",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 7
+    },
+    "const-008": {
+      "sha256": "3db432ba47d6b37eedb781d0a9d0000b2b4585e5b7e02c38d76cb470bf6bef36",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 8
+    },
+    "const-009": {
+      "sha256": "2a203837694ee154550fbab14d2ba5f26e5b469ee5abef98f18e85ef535527c0",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 9
+    },
+    "const-010": {
+      "sha256": "a43891a696affad504eca760844842fde08c6148f869b6237bfb6c3e79525ff1",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 10
+    },
+    "const-011": {
+      "sha256": "d0ca595af5328b916ae379235a9c6db80402f5a368b32ee01bfcf02c48261e8b",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 11
+    },
+    "const-012": {
+      "sha256": "a46595c39a278e8c6a54360a96ba6ba19f679e1c4cb6e66aaa1373b0159c79a8",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 12
+    },
+    "const-013": {
+      "sha256": "349b26c0cc290320b0e267a0955bfef6d2cf4897fc2183ec9f948d1a3a15b2ee",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 13
+    },
+    "const-014": {
+      "sha256": "799e232bbd00df5cbddf5f11fa57a855c52f81337869cad784ad9f874fd771b2",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 14
+    },
+    "const-015": {
+      "sha256": "30f8446aba92b6bbcf6529452ba1e10bb31636e66758db9f252f7c0a3bf1b270",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 15
+    },
+    "const-016": {
+      "sha256": "7b3460b1336c468e1ef4fda8cc42e9b75c5981f4625718171f06c895c8c13dde",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 16
+    },
+    "const-017": {
+      "sha256": "79a275cdcd2e6567e736d885c4057bcfe450f5976b7ce60385aac2733e282fb4",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 1
+    },
+    "const-018": {
+      "sha256": "a738e8f78aefb048ce90bd88db2d4e99dba40489b0a294a8683787bacc556352",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 2
+    },
+    "const-019": {
+      "sha256": "37ffb33fcafd9e623462ff0823dd7c0672bd06b7224c2b5be29a037d3efbf4c9",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 3
+    },
+    "const-020": {
+      "sha256": "733ebc5cf3e1cca1cba5a6200d7d213221d7e82c1ab378ee7387d7f19ecff3de",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 4
+    },
+    "const-021": {
+      "sha256": "336c4c11f26d685f622363c4261a08f3d5cb2f4d35c2cf920f8ca8bae307f039",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 5
+    },
+    "const-022": {
+      "sha256": "3ff8fb7aa2bee273f8c87482001521e345c1969e7baadca54a6413061f75d1aa",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 6
+    },
+    "const-023": {
+      "sha256": "25a3c6f59b4580993aa58b1fb625ba28dbae5cb445f0c727d2c0ff67870b95d5",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 7
+    },
+    "const-024": {
+      "sha256": "4555b00ab2e0a12912439f73940669eaf433b23ace6d19f865cf651dffc6701d",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 8
+    },
+    "const-025": {
+      "sha256": "3fa31bfb1ceb8810dce71dccf68ac679cca7d9bde6579f40b4c958955c834edb",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 9
+    },
+    "const-026": {
+      "sha256": "857732bd44a4628f7dad7baeb75ee2531c70f596d975f49e3db689c14b08d10c",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 10
+    },
+    "const-027": {
+      "sha256": "b0803bffee4259e0fb0cfaa62c9787e5a7ce4fa36d6f70665160a667d01a04ab",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 11
+    },
+    "const-028": {
+      "sha256": "5ca2379e20d71e672a12d07d693a47d36df872456f64591b645086f33c43a84e",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 12
+    },
+    "const-029": {
+      "sha256": "2826866ede49dac67bad98f083a2abc7605c97626cb9bf1f76a8707d23676adb",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 13
+    },
+    "const-030": {
+      "sha256": "a20e27d43391f285688b10e2be18cf6091d26024ffd26c8333c4bff147b85ff9",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 14
+    },
+    "const-031": {
+      "sha256": "a3d6a56814bea569893dde0fe7d1c457c08ee5c01a447c3771770d9a9305976f",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 15
+    },
+    "const-032": {
+      "sha256": "732d6dc3ed5ddb9db3f9b6b243240414c7d7d79c251f999ba4f48b3c60abfa9a",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 16
+    },
+    "const-033": {
+      "sha256": "23daf87ed3579d794e9cf039db164f7859481d25089160f3f33ede607419a9fa",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 62
+    },
+    "const-034": {
+      "sha256": "beae9f284753da903a6ea79e4198fe112d6011c6035095405b3274b95b6783dc",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 64
+    },
+    "const-035": {
+      "sha256": "0f701d7a3ea7df518200b35af6ef72b9d9d0787c941aa2d6e648982e76fe9fa9",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 85
+    },
+    "const-036": {
+      "sha256": "3cbad10efddf32171db5930897af577d7763715753dfd48cfb35eb3502229ab9",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 89
+    },
+    "const-037": {
+      "sha256": "f2c450e20f4e4383255384f93c6c5cd1eb4161e3d85027a46235f7f6a61446cb",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 92
+    },
+    "const-038": {
+      "sha256": "bf44fac226fede43837b32d12ecb3982c328d8a8e15729f567db33bb485fd9d3",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 93
+    },
+    "const-039": {
+      "sha256": "f90257a1130211b93edba4c77f3b68c38c90d9742e41092e5b27029dae20674e",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 100
+    },
+    "const-040": {
+      "sha256": "774419f593a1cd44ba1b7d9df02958ca2f8ff41420862b8b48331d5589eccf4a",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "const-041": {
+      "sha256": "5dfe10e13130567a1f3ab37c015b008890cee5c23b2ad496f826f2b24b79597d",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 93
+    },
+    "const-042": {
+      "sha256": "efd8ef9672c5d8d8aabf072a7fa6376ebd6f3a29d0cb5451c11338226ea39e95",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 60
+    },
+    "const-043": {
+      "sha256": "fe30c43cbd3e94cfcccf3efcb80ff52da84de10b35ca83f8f4b7cbf0d70594ec",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 61
+    },
+    "const-044": {
+      "sha256": "80644c8e12ef57ec67d4267c360b5d0e90407f91a43d67bad1c4f47623477834",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 62
+    },
+    "const-045": {
+      "sha256": "b0bfe66cada5eb6a2a408577fda48aa5cfdecc84920c81b7201c72a65140b481",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 64
+    },
+    "const-046": {
+      "sha256": "b100b1a4222be5bd56d0053a2b18578e1e7bfa906af75f988aab7727575c98f6",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 65
+    },
+    "const-047": {
+      "sha256": "0265773d1537ad1d253e945f28de621de9596d5daf6e22ba4fecad473f9e7d3e",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 67
+    },
+    "const-048": {
+      "sha256": "0756909968ed9d496c9f25d906941f9308780da40183c022f364a5d7e88d6add",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 68
+    },
+    "const-049": {
+      "sha256": "fb9d7bea024f4547d91eb7763d3023b273f55cddc5567417c9ec7dd5acbc26d3",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 60
+    },
+    "const-050": {
+      "sha256": "823c9d1d98bb0665827853a2ee34cfdc29b1e5f2896a306697e88a2897cf4f0e",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 62
+    },
+    "const-051": {
+      "sha256": "633ee4016b5df8068465e2982ff92827424a48468e36a81eb6bc45c6b1964580",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 63
+    },
+    "const-052": {
+      "sha256": "247053e0506455c50da31ca41683ea9d97fe4d7819eb3904756b5520b54fd15e",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 66
+    },
+    "const-053": {
+      "sha256": "6273c2e9c419b2a4ab5d94f154d130d075cad23ce4d8415c543b11d0460cd786",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 67
+    },
+    "const-054": {
+      "sha256": "93574c2f30e739602e4c8fa3025e6fddf56328f924476aef975d672115e173ff",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 68
+    },
+    "const-055": {
+      "sha256": "be764a379361cb842e0fb970de515e4a867d5b0ac9faab61f2dfffd182c07a4a",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 69
+    },
+    "const-056": {
+      "sha256": "b1f96111f3e786685063837f732964586a2811c5035e43abeaa1d37d8a536be0",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 61
+    },
+    "const-057": {
+      "sha256": "01e91e95b7ffd10c469e1a63f9cdd84f9d27fdba2984af4140986497bb52afa7",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 63
+    },
+    "const-058": {
+      "sha256": "30e80142db08b5b3739f74846943497783d8dce231ce6dc426ffb7558d75bce7",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 64
+    },
+    "const-059": {
+      "sha256": "66984220e605352868448a434b02526430059beb18004711ef32920c429c9024",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 66
+    },
+    "const-060": {
+      "sha256": "9f83ade9cee88ae4c12ee9772acd9c50e15c986bc16ff1c38ed3dd6d9b9ae183",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 67
+    },
+    "const-061": {
+      "sha256": "efb099d82d2c66d25f84664c5fad628d71b660fa3f78bb78ca78c4c1c82028fb",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 68
+    },
+    "const-062": {
+      "sha256": "6da975aab47d7b0181a530a64eb82a51c344462f71975575d5a08da211a3184f",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 86
+    },
+    "const-063": {
+      "sha256": "76678d79642aa6cd66f4e1d83395ece4fb7316f92dcefb47c7c2f7c298a1a7c8",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 89
+    },
+    "const-064": {
+      "sha256": "68a3b780a4ee1345ba78ad9d4dcc13f03d7c9ac9191063a088a30cd56e2cc67c",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 90
+    },
+    "div-001": {
+      "sha256": "e48790eec712ef63752de29497b9e54342224220ed5cfa2ad8ade44a990b1847",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 33
+    },
+    "div-002": {
+      "sha256": "3ebfb3a7e9be2259074d137a5c44c7c6ae668d4502e27dad79f108db7e128f15",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 34
+    },
+    "div-003": {
+      "sha256": "06aff90d72ae3d2fc53f953ab7970ebe230cffaf8c1b5e345f5f4bb2c87fb34b",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 35
+    },
+    "div-004": {
+      "sha256": "40186edf76e8ae0c3ac78ff87305be28617274ed07949a5f891c45fd34b3a773",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 36
+    },
+    "div-005": {
+      "sha256": "653acf93b8a8ddc4c7346e8bce3e602571d9df24225318bf7b845067b1454b74",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 37
+    },
+    "div-006": {
+      "sha256": "9fe5d3144740d138a7b98c6e8e85712278824deb7e436d4dd96feed86eb70cb6",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 38
+    },
+    "div-007": {
+      "sha256": "033a60a80c4fb339328c13f55d217bd201966549777e43dff078fbb9acb21eb5",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 27
+    },
+    "div-008": {
+      "sha256": "610075971dd80d8cde7d2909ac5ea3eb75408a52921f568e7a7f02ca5dfcfff3",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 28
+    },
+    "div-009": {
+      "sha256": "281fb333ede388e0532ef51758d79b037dee8f1f5561603572feab7a17010373",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 29
+    },
+    "div-010": {
+      "sha256": "0f09abc3919fd9e8dfb12410e26fea0d8416d0da51939a8bb405d4d894a00a78",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 30
+    },
+    "div-011": {
+      "sha256": "7faed45e75d8e64b76f8943fbb55bbcaa73c7abb3885d13e82cb972834503992",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 31
+    },
+    "div-012": {
+      "sha256": "89cb68ba7416bf24851e91412e6f827a38e2fe15d8bfaaff485230dabaf71cf5",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 32
+    },
+    "div-013": {
+      "sha256": "85873588c2ab2fb64c35eab529d8ffcdc8d8c009437f9d2f9a0297b9b0bebeb6",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 33
+    },
+    "div-014": {
+      "sha256": "2f104ac83f4a5202c80186488c07d6ef9cefa2687e31bce0d9e9650764bd3c3f",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 35
+    },
+    "div-015": {
+      "sha256": "1c302eeae671570c2c6d739ef5c60563e4c87e9e4352a604e8fe6b4bc44ca7e3",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 36
+    },
+    "div-016": {
+      "sha256": "4607bf67346df86328147ca2f69718e68c2e0448acee8bdb94b147e47903fa9a",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 37
+    },
+    "div-017": {
+      "sha256": "15490adabb71d6261d70b455e3ac025596aaf6ba555e9190fed0843adaa73b5a",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 38
+    },
+    "div-018": {
+      "sha256": "96f718a38ba445be89de7b1dde1be76df5b8221795f67c0fadb51b7c0dcc3400",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 82
+    },
+    "div-019": {
+      "sha256": "01679c685d2938b5c74878fd8b9441316ac81327649fe93d837abe769d082ef9",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 83
+    },
+    "div-020": {
+      "sha256": "39aad27da274e2b1cdfbcfcd9377f1a33cc426e44e63b56a730cf00f4948393d",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 99
+    },
+    "div-021": {
+      "sha256": "568a5e5945d0e31dd066ceb0c21b165dd7d7bde06addbf93aaf798a0e4ea766f",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 83
+    },
+    "div-022": {
+      "sha256": "c792775cad16099aee6c287dbaaa2e33db41e3043e2aa4b380553eea8cd7a853",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 84
+    },
+    "div-023": {
+      "sha256": "c09145196bc184a50b965d67c6bb2f3989eb33b1506d317d623cd2581d01a404",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 85
+    },
+    "div-024": {
+      "sha256": "cf7fac675dba86082222e7c663042836ec25e0265e3d705b4c640da37d5a5ac9",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 99
+    },
+    "div-025": {
+      "sha256": "0fd2c222df41c5eb5f61377dc3eebc88b2163e10c16d7ea248894d0aacfdf689",
+      "exam": "Juiz Substituto TJ-PE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 67
+    },
+    "div-026": {
+      "sha256": "a861bc2cd96765188fe1cf7b3cc39e947d9380ea1a551f0f629cb735ba72d569",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 97
+    },
+    "div-027": {
+      "sha256": "f784dd4136c9e9cfd00bf6ab0e3c4e8005a6d0b9f0cde13735a818a7111f8b80",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 98
+    },
+    "div-028": {
+      "sha256": "bbf3059d820ca6f9763ad0eb89686c6a1e26f81bab74a9a48d246c71f43e4f9f",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 99
+    },
+    "div-029": {
+      "sha256": "fad3edd902bf5f07bc5e6b514fa80c333f3e332d61a129acd87f16e47effa400",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 100
+    },
+    "div-030": {
+      "sha256": "44b5c8803e32dce1af56abf84d6c16a9041c42dd66f365781ae9a300c3969d9e",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 95
+    },
+    "div-031": {
+      "sha256": "accf1b9578b98c1b001cfacaee792e674b68148cf961669abb0129912e5f75bf",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 96
+    },
+    "div-032": {
+      "sha256": "0cd4c4b9ec45600775398bf3c9125241f7e1f051b6faf7cbfb20cd4880f4ae71",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 97
+    },
+    "div-033": {
+      "sha256": "d4bbff687ee9e4391a81bda068ecd95120d6a28694eec6c40ce1a5978e98b807",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 98
+    },
+    "div-034": {
+      "sha256": "38cbc0d1b2beeb7a7dde43022a3b407626facd2b01b035a2ee137466e83d5da3",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 99
+    },
+    "div-035": {
+      "sha256": "22592d2618e0647db2b24b1e28ed7f41f83d5dcc24dc1b86d86ac44c207de775",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 100
+    },
+    "div-036": {
+      "sha256": "dae97d2da7096ca12c557edec07d1fca3d2fd61ceab6b768ea72d0e7ff5ea7b5",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 92
+    },
+    "div-037": {
+      "sha256": "7fa89218ba3248b27be49b33cf88d028e06cdbaff3315d196caa9d2bbee34423",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 93
+    },
+    "div-038": {
+      "sha256": "67d04c8f538463cb5984e69662fcee1bdeaa694ee1a069f87e307ac628ba5318",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 94
+    },
+    "div-039": {
+      "sha256": "acc0d900d2955d1116e12bbf6b89b7e3f2f2a607dc2180b70aeb09e4614187a9",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 98
+    },
+    "div-040": {
+      "sha256": "1b3b63e175537b584812aaa1182499e733136656c692a162543256fc64673d08",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 100
+    },
+    "div-041": {
+      "sha256": "5d41ab7a03b03399b5056473f74605c74455da3d6be32d4bbbce10571ea77296",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 29
+    },
+    "admin-011": {
+      "sha256": "f9f35287a4f3cb235faf105a2ce7d369ec30bf7bc3a18d304e733c73393ab207",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 27
+    },
+    "admin-014": {
+      "sha256": "9633d1f52d0b6475513b058b48c624f3943981501422b1c1b3eec741ed42a33c",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 30
+    },
+    "admin-015": {
+      "sha256": "d559f0c315dcfdf4b37447c16c4a22af7b73a39c69d1227a51511e3cea6c8a63",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 31
+    },
+    "admin-016": {
+      "sha256": "9e3614d5c5563cf259a684b77b9c76094362700799125247143a49433da469f7",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 32
+    },
+    "penal-001": {
+      "sha256": "3d29b6c7c081d30b9232816018791f35a42c1a4b733622d0cccafa326d1aabc3",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 69
+    },
+    "penal-002": {
+      "sha256": "4e811cff37ec2df0a98475715159c77accc09f46bf85d6deb8c753e4e6c4aa0c",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 70
+    },
+    "penal-003": {
+      "sha256": "d5368b8fb3818db73daae95c9e1c803505cb93cf3a7322213e6efaf6c43d4b33",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 71
+    },
+    "penal-004": {
+      "sha256": "665c1e32fd3d8ef94872eac3d8f38c51920ca0d74f9656eac771982c5e70595a",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 72
+    },
+    "penal-005": {
+      "sha256": "867fc7c16e15fbacafc6e680e08545fce4eb7b7bc1fdb2bfa7910d290c48a70f",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 73
+    },
+    "penal-006": {
+      "sha256": "c74bc4047b58ca75d7365dd015e585b800a3b760a1c772ba99540b0669426f1b",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 74
+    },
+    "penal-007": {
+      "sha256": "e64a42cfe591821bf8d61bc3580bc583264d74d9e7a76ee50083821dd956a315",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 75
+    },
+    "penal-008": {
+      "sha256": "23a37ed22a2bb5e0216f8fe56615c1b55d5b2b5ace24bca359ed18dc8c5cb9b5",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 76
+    },
+    "penal-009": {
+      "sha256": "95229af62b41cb5a71a1e22311afcc94723332e9eec3f3fdb3e8ef49ef62bf3a",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "penal-010": {
+      "sha256": "ffac90dc427cb695076b5f979f5f802807e447b718c8ad42b662b4de72912fa2",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "penal-011": {
+      "sha256": "55b61c0d894b5d91ff334444983c3b066d3f5623f337e1b25d005e2d864ba54b",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "penal-012": {
+      "sha256": "a139192b0caf984971c2b307d927fd1cb2dde5d7fa1978e36bed9be05d02bebc",
+      "exam": "ENAM 2025.2 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 80
+    },
+    "penal-013": {
+      "sha256": "f534b4edf7b6dc864a3283b088907b62a418c5f354828fe1a7374ed5cc0b7971",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 69
+    },
+    "penal-014": {
+      "sha256": "b092e3b2a4392d4fa9611270ab3df3349750ccb2e88f3ae79e6202d33224eb36",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 70
+    },
+    "penal-015": {
+      "sha256": "23854ee7620698ae96b9345039c82e458f6078e611bfa675a98451d212233852",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 71
+    },
+    "penal-016": {
+      "sha256": "22e86cc8ef57460b42d7d40bee31ca186b61033c3a70196568969f6634958ac7",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 72
+    },
+    "penal-017": {
+      "sha256": "174139287f005e62b05aac5b9a124e8296b02dcc9645e47b60be8f4cebc71015",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 73
+    },
+    "penal-018": {
+      "sha256": "95ea7c17cff4c6f50a018b50a6e732264c6c3757af8960483ca7dd2aa998c51e",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 74
+    },
+    "penal-019": {
+      "sha256": "d88e6017d776dbe469fdf965c12dea631a1c6fc725dc03e6bdd4d79d70ff07f7",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 75
+    },
+    "penal-020": {
+      "sha256": "cbfbf7c7056bcdf1d8f37af25629b2a8877e628643154627dd51e48ccd647a5e",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 76
+    },
+    "penal-021": {
+      "sha256": "07b7930d374e540163eece6e81f8260c4902236e5a9975b3862114776d4f3ae3",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 77
+    },
+    "penal-022": {
+      "sha256": "828d3f1fe54448cf00a3e55d48dc065bc86852d51c330dd11fa747cb4a357a0b",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 78
+    },
+    "penal-023": {
+      "sha256": "4271c8c2d2527e37bb6b94d22b7d2d57436f95740fc20bf5824af6640bb3ac70",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 79
+    },
+    "penal-024": {
+      "sha256": "9656f4bff09942b291168a2da92d0cc83727e5bc8206e8b0b2636b28c4b31b5b",
+      "exam": "ENAM 2025.1 (Exame Nacional da Magistratura)",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 80
+    },
+    "penal-025": {
+      "sha256": "cb132d12314824232a3d66ab9dae76838bb325b04bdeba26b1d92c1f516eb5a8",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 41
+    },
+    "penal-026": {
+      "sha256": "5a17bc35f9c47a4f2c082e5cf223c9dbcbd2fda1607945533c7faf1fe9441796",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 42
+    },
+    "penal-027": {
+      "sha256": "8e1233f725eb3348b09035faf2559575a9df7bb1c2d53a6fbb932fa9806fc9b3",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 43
+    },
+    "penal-028": {
+      "sha256": "1998ac273382529ff127ba1f89730752090db8b633f3d0f4e687a619fdd93037",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 44
+    },
+    "penal-029": {
+      "sha256": "e080bd1e199dc35eb239c6443ff8e7d419ccb628f8729fa417c426868dcc4c79",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 45
+    },
+    "penal-030": {
+      "sha256": "304feb14dfe16870809f11010b717f53795de6d9cd3a4712cd5b75848f992b2f",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 46
+    },
+    "penal-031": {
+      "sha256": "2540a3814ccd71420e021bac8a286363f82438e9fd497ae262b9ec487be29221",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 47
+    },
+    "penal-032": {
+      "sha256": "2e94023fa8ad15fe953c61d158ea05bf8cd22cc79f1f60ac14c02dc683d06c6c",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 48
+    },
+    "penal-033": {
+      "sha256": "0d335418e3644d45467626040782b24da58d89a78f132e7076edba745deb24bf",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 49
+    },
+    "penal-034": {
+      "sha256": "0464d2f8fa39a96bcebbe854ca6b9d5bf2fdcf4e16c399f30dd9949ffe1e6091",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 50
+    },
+    "penal-035": {
+      "sha256": "d9c0586c67ec8a61aed86304e2a9ea97d6070162e2bd1efefd7433eb2a43d95f",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 51
+    },
+    "penal-036": {
+      "sha256": "a2ab2ce3839969eeed575367693f72ba9d3952667d40ccc5b009fdc7c683a3bd",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 52
+    },
+    "penal-037": {
+      "sha256": "96e557bff227851d660b4a7a14a6068d687dc9c6fdb6c768ace769b1a26f4aae",
+      "exam": "Juiz Substituto TJ-SC",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 60
+    },
+    "penal-038": {
+      "sha256": "9c2ac42b4ce9110d365157b494fd2d9f9486a1277ffdd7871829c615977bea8a",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 41
+    },
+    "penal-039": {
+      "sha256": "e332b9c9e93c0bd946e7d7bf2f6c7803ce085f60abca1b35bad1f6531a59606b",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 42
+    },
+    "penal-040": {
+      "sha256": "39bd6ae281f5358614ce205949f19544beee275a7619321b7dd7129c163c112e",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 43
+    },
+    "penal-041": {
+      "sha256": "3209a725a5fed7f121cb192633b303f8fd6d9a654508b6703baca28d793925e2",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 44
+    },
+    "penal-042": {
+      "sha256": "374c76db3d3d196b65bef30c30444699a75ba243224880616c61cd31da75b755",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 46
+    },
+    "penal-043": {
+      "sha256": "52cd3a44def8db60ab91700a9aceebabced8a7485f1579cb736e903b72056c2d",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 47
+    },
+    "penal-044": {
+      "sha256": "8b9c341e80056a66e4e905bd6ebcb8b979bea02510e96a191150a33739e6fdd6",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 48
+    },
+    "penal-045": {
+      "sha256": "60111de9028585d58faec6eaf879d17a1d85454e4999e13c15f2232ebd068b0e",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 55
+    },
+    "penal-046": {
+      "sha256": "383cfdf8012af87282d2de370af26d20f5646edc49733ba2faf90d101d2045f2",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 56
+    },
+    "penal-047": {
+      "sha256": "f06fd961fe39a5a129f7eee95a46dc67c6ace43c6f364c62b14728240163f331",
+      "exam": "Juiz Substituto TJ-SE",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 59
+    },
+    "penal-048": {
+      "sha256": "2cd1951d37c653083a3f701681ec0b4b39de49eadb6ef4e01251679825ed545f",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 41
+    },
+    "penal-049": {
+      "sha256": "0cf6f3e3d2cc3b1bf31064f3989007aca91c691419a2187f3bcbba931e90d830",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 42
+    },
+    "penal-050": {
+      "sha256": "52baa6084e20f266a31dae0d75881956cd96b9582325d78ef650e2f4317ebb6c",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 43
+    },
+    "penal-051": {
+      "sha256": "8831a3ec90e405e72feb663a7c1c4ee68377ac121d2116af71162d96bab55470",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 44
+    },
+    "penal-052": {
+      "sha256": "9ac536ebe9f0f89acb753996cc5252a2b7b7c7d34b9539bb26b053fed35e01a7",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 45
+    },
+    "penal-053": {
+      "sha256": "fd44db8fc25906c058a349e2b1c8a15942fb317cdd53ecac611e60584f17a4cd",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 46,
+      "annulled": true
+    },
+    "penal-054": {
+      "sha256": "776108f69e80893c5021bb85d5528d9c7a54458ad2e17babd6926f490a37e75e",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 47
+    },
+    "penal-055": {
+      "sha256": "fcb982bdb22bfd5216f37a6a691d86bb980a2ea5bf13fa12976e65d1994fdeba",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 48
+    },
+    "penal-056": {
+      "sha256": "11b78b3e52283b75317db078a42f2564439623f6b564eb6692978a2d5186df42",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 49
+    },
+    "penal-057": {
+      "sha256": "f177691b0c9e072251f2b0fb72180fad9148bca91565a1ccf7692a05c3d7a741",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 50
+    },
+    "penal-058": {
+      "sha256": "92b67da15edf5b2718eeaf0ad294582b45bf680eb228a2b522487a79a74d0d02",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 51
+    },
+    "penal-059": {
+      "sha256": "f60a2e9e7ffb6e487fa21920f64bd4853bc4b5c2202302e35756670c44197cc8",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 52
+    },
+    "penal-060": {
+      "sha256": "e7257a70d48a3eedddf05e507c88d8898c38f9c7b9948290f1cb9e4f3ebc0724",
+      "exam": "Juiz Substituto TJ-MS",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 54
+    },
+    "penal-061": {
+      "sha256": "8098629fc1e085fe37de1250b0f87b91325e9b8e0511969ef84d86867b34defc",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 41
+    },
+    "penal-062": {
+      "sha256": "78b539aff176193904bc7e5c01701e6ce9b4ca1e6c589ef36db32ad4464571dd",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 42
+    },
+    "penal-063": {
+      "sha256": "5c154fa793888bf8395b3ceb8d0294d5cbd79fdc4969302980b1e8bec465716c",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 43
+    },
+    "penal-064": {
+      "sha256": "cf888ad6ab7b17c65bf26b7fdb1bb1d1826226f237b99bd96454792d6d617ddd",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 44
+    },
+    "penal-065": {
+      "sha256": "08e5b38c7ef2f296fb63d1d87ae3385613b357c539387e55408d5f42e7723467",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 45
+    },
+    "penal-066": {
+      "sha256": "15588b04113f4a92284d4284531e773b14a5ce2f3b98e1663553a216181f53de",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 46
+    },
+    "penal-067": {
+      "sha256": "a2cdad26b550d777f364430ec2177e4d66275dd7ffb2ece91eb60d21808590b2",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 47
+    },
+    "penal-068": {
+      "sha256": "0ccbac429a6c31506db6c24f1862ca9b054e73510e2251202f338f8dae7efd4a",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 48
+    },
+    "penal-069": {
+      "sha256": "792cbf11109a64d9f147dbde36186cd6f1809609904caa4675d8ea526ce6e333",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 49
+    },
+    "penal-070": {
+      "sha256": "a3415febe08a958a96aaa9ffebec022afa360b1e6fc6cf5f864deb73c0908f64",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 50
+    },
+    "penal-071": {
+      "sha256": "b8a5948073ad3a4fb7842d5fc0b0e9757faf7c704de2c4e0d90fc488c4365421",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 58
+    },
+    "penal-072": {
+      "sha256": "94868084c0e29f5e72cb454bb8d4ebda47ed3e9b5c40a2f24c0183060b5b0f67",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 59
+    },
+    "penal-073": {
+      "sha256": "35da7b4d44ae152fadb29c94533bf313f3d327efa5a32aa755167ba347c6442b",
+      "exam": "Juiz Substituto TJ-GO",
+      "status": "text-and-answer-checked",
+      "checkedAt": "2026-09-28",
+      "questionNumber": 96
+    }
+  },
+  "resume": {
+    "exam": "Juiz Substituto TJ-MS",
+    "pendingCount": 91,
+    "status": "paused-by-user",
+    "date": "2026-09-28",
+    "completedThisRound": 0,
+    "notes": "Fontes oficiais baixadas; caderno extraído. Gabarito definitivo ainda não lido: PDF sem texto extraível nas primeiras páginas. Renderização com pypdfium2 bloqueada por acesso à instalação; pedido de execução ampliada interrompido. Ver docs/question-bank-review.md, seção Ponto de retomada.",
+    "bookletPath": "tmp/pdfs/tjms2025-tipo1.pdf",
+    "bookletTextPath": "tmp/pdfs/tjms2025-tipo1.txt",
+    "answerKeyPath": "tmp/pdfs/tjms2025-gabarito.pdf",
+    "officialPage": "https://conhecimento.fgv.br/concursos/tjmsjuiz25"
+  }
+}
