@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cf",
+    "name": "Constituição Federal",
+    "short": "CF/88",
+    "category": "constitucional",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "count": 221,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "cc",
+    "name": "Código Civil",
+    "short": "CC",
+    "category": "civil",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "count": 1295,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "cpc",
+    "name": "Código de Processo Civil",
+    "short": "CPC",
+    "category": "civil",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "count": 1193,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "falencia",
+    "name": "Lei de Falências e Recuperação",
+    "short": "Lei 11.101/05",
+    "category": "civil",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+    "count": 356,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "cp",
+    "name": "Código Penal",
+    "short": "CP",
+    "category": "penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "count": 155,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "abuso",
+    "name": "Lei de Abuso de Autoridade",
+    "short": "Lei 13.869/19",
+    "category": "penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+    "count": 14,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "licitacoes",
+    "name": "Lei de Licitações e Contratos",
+    "short": "Lei 14.133/21",
+    "category": "administrativo",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "count": 377,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "lia",
+    "name": "Lei de Improbidade Administrativa",
+    "short": "Lei 8.429/92",
+    "category": "administrativo",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "count": 70,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "processo-adm",
+    "name": "Lei do Processo Administrativo",
+    "short": "Lei 9.784/99",
+    "category": "administrativo",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "count": 77,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "lindb",
+    "name": "Lei de Introdução às Normas do Direito Brasileiro",
+    "short": "LINDB",
+    "category": "administrativo",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "count": 27,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "etica",
+    "name": "Código de Ética da Magistratura Nacional",
+    "short": "Código de Ética",
+    "category": "diversos",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/127",
+    "count": 12,
+    "checkedAt": "2026-09-28"
+  },
+  {
+    "id": "loman",
+    "name": "Lei Orgânica da Magistratura",
+    "short": "LOMAN",
+    "category": "diversos",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp35.htm",
+    "count": 125,
+    "checkedAt": "2026-09-28"
+  }
+]
