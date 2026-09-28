@@ -1,0 +1,361 @@
+.ls-game {
+  --ls-color: var(--cat-constitucional);
+  position: relative;
+  min-height: 100dvh;
+  max-width: var(--app-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding: calc(10px + var(--safe-top)) 14px calc(16px + var(--safe-bottom));
+  overflow-x: clip;
+}
+
+.ls-game::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.ls-game[data-flash="ok"]::after { background: radial-gradient(circle, transparent 40%, rgba(47, 196, 107, 0.45)); opacity: 1; }
+.ls-game[data-flash="bad"]::after { background: radial-gradient(circle, transparent 40%, rgba(255, 77, 94, 0.45)); opacity: 1; }
+
+.ls-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ls-close {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 25, 90, 0.35);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.ls-timer {
+  position: relative;
+  flex: 1;
+  height: 26px;
+  border-radius: 14px;
+  background: rgba(0, 25, 90, 0.35);
+  overflow: hidden;
+}
+.ls-timer-fill {
+  height: 100%;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #7ff0a8, var(--green));
+  transition: width 0.1s linear;
+}
+.ls-timer-fill[data-low] { background: linear-gradient(180deg, #ff8f9a, var(--red)); }
+.ls-timer span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.3);
+}
+
+.ls-score {
+  position: relative;
+  min-width: 64px;
+  padding: 4px 12px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 0 #c5d3ef;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  text-align: center;
+  color: var(--ink);
+}
+.ls-gain {
+  position: absolute;
+  right: 6px;
+  top: -6px;
+  color: var(--green-dark);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.ls-subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 34px;
+  margin: 10px 2px 6px;
+}
+.ls-title {
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  text-shadow: 0 2px 0 rgba(0, 20, 80, 0.3);
+}
+.ls-combo {
+  padding: 4px 12px;
+  border-radius: 14px;
+  background: var(--orange);
+  box-shadow: 0 3px 0 var(--orange-dark);
+  color: #fff;
+  font-family: var(--font-display);
+  animation: pop-in 0.3s var(--ease-back);
+}
+
+.ls-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.ls-status {
+  color: #fff;
+  text-align: center;
+  font-weight: 800;
+}
+
+/* ---------- introdução ---------- */
+.ls-intro {
+  padding: 24px 20px 20px;
+  text-align: center;
+}
+.ls-intro h1 { font-size: 1.9rem; color: var(--ls-color); }
+.ls-intro p { color: var(--ink-soft); line-height: 1.5; }
+.ls-intro ul {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  list-style: none;
+  border-radius: var(--radius-md);
+  background: var(--card-2);
+  text-align: left;
+  font-size: 0.92rem;
+}
+.ls-intro li { display: flex; align-items: center; gap: 8px; }
+.ls-key {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 900;
+}
+.ls-key--ok { background: var(--green); }
+.ls-key--bad { background: var(--red); }
+.ls-best { font-size: 0.9rem; }
+
+/* ---------- cartão da afirmação ---------- */
+.ls-card {
+  position: relative;
+  padding: 18px 18px 22px;
+  border-top: 8px solid var(--ls-color);
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+}
+.ls-card:active { cursor: grabbing; }
+
+.ls-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.ls-card-head img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--card-line);
+}
+.ls-cite {
+  font-weight: 900;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+.ls-prompt {
+  margin: 0 0 6px;
+  color: var(--ink-faint);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.ls-lead {
+  margin: 0 0 6px;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.ls-statement {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.55;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ls-stamp {
+  position: absolute;
+  top: 18px;
+  padding: 4px 12px;
+  border: 4px solid;
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  background: rgba(255, 255, 255, 0.9);
+  pointer-events: none;
+}
+.ls-stamp--ok { left: 16px; color: var(--green-dark); transform: rotate(-12deg); }
+.ls-stamp--bad { right: 16px; color: var(--red-dark); transform: rotate(12deg); }
+
+.ls-blank {
+  display: inline-block;
+  min-width: 70px;
+  padding: 0 6px;
+  border-bottom: 3px solid var(--ls-color);
+  color: var(--ls-color);
+  font-weight: 900;
+}
+
+.ls-options {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.ls-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 10px 14px;
+  border: 2px solid var(--card-line);
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: 0 4px 0 var(--card-line);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+.ls-option:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--card-line); }
+.ls-option:disabled { cursor: default; }
+.ls-option.is-correct { border-color: var(--green); background: #e6f9ee; box-shadow: 0 4px 0 var(--green-dark); }
+.ls-option.is-wrong { border-color: var(--red); background: #ffe8ea; box-shadow: 0 4px 0 var(--red-dark); animation: shake 0.4s; }
+.ls-option-key {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--card-2);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.ls-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-top: 14px;
+}
+
+/* ---------- correção ---------- */
+.ls-correction {
+  padding: 18px;
+  border-top: 8px solid var(--red);
+}
+.ls-correction h2 { color: var(--red-dark); font-size: 1.5rem; }
+.ls-verdict { margin: 6px 0 12px; font-weight: 800; }
+.ls-literal-label {
+  margin: 0 0 4px;
+  color: var(--ink-faint);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.ls-literal {
+  margin: 0;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--card-2);
+  line-height: 1.55;
+  font-weight: 700;
+}
+.ls-literal-lead { color: var(--ink-soft); }
+.ls-mark-ok {
+  padding: 0 3px;
+  border-radius: 4px;
+  background: #c8f3d9;
+  color: #0f6b35;
+  font-weight: 900;
+}
+.ls-paused {
+  margin: 10px 0 12px;
+  color: var(--ink-faint);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+/* ---------- resultado ---------- */
+.ls-results { display: grid; gap: 4px; }
+.ls-results-card {
+  padding: 22px 18px 18px;
+  text-align: center;
+}
+.ls-record {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 4px 14px;
+  border-radius: 14px;
+  background: var(--gold);
+  color: var(--gold-ink);
+  font-family: var(--font-display);
+  animation: pulse 1.2s infinite;
+}
+.ls-results-label { margin: 0; color: var(--ink-faint); font-weight: 900; text-transform: uppercase; font-size: 0.8rem; }
+.ls-results-score { margin: 0; font-family: var(--font-display); font-size: 3.6rem; line-height: 1.1; color: var(--ls-color); }
+.ls-results-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 14px 0;
+}
+.ls-results-stats div {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 4px;
+  border-radius: var(--radius-sm);
+  background: var(--card-2);
+}
+.ls-results-stats strong { font-family: var(--font-display); font-size: 1.35rem; font-weight: 400; }
+.ls-results-stats span { color: var(--ink-soft); font-size: 0.78rem; }
+.ls-results-rewards {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 16px;
+  font-weight: 900;
+  font-size: 1.15rem;
+}
+.ls-results-rewards span { display: inline-flex; align-items: center; gap: 5px; }
+.ls-results-actions { display: grid; gap: 12px; }
+.ls-review { display: grid; gap: 10px; }
+.ls-review-item { padding: 14px; }

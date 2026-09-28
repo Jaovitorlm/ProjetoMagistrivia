@@ -1,26 +1,24 @@
-.review-screen { max-width: 800px; margin: 0 auto; padding: 28px 22px 60px; }
-.review-screen > .dashboard-eyebrow { margin-top: 28px; }
-.review-screen h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); margin: 12px 0; }
-.review-intro { color: #c2cce3; line-height: 1.7; }
-.review-count { color: #b6a3ec; font-size: .8rem; }
-.review-empty { padding: 36px 24px; text-align: center; border: 1px dashed #9c8bc377; border-radius: 20px; }
-.review-empty > span { font-size: 3rem; color: #dac1ff; }
+.review-screen { max-width: var(--app-width); margin: 0 auto; padding: calc(14px + var(--safe-top)) 14px 60px; color: #fff; }
+.review-screen h1 { font-size: 2rem; margin: 16px 0 6px; text-shadow: 0 2px 0 rgba(0, 20, 80, 0.3); }
+.review-intro { color: var(--on-sky-soft); line-height: 1.5; margin: 0 0 6px; }
+.review-count { color: #fff; font-weight: 900; font-size: 0.85rem; }
+.review-empty { padding: 28px 20px; text-align: center; }
+.review-empty > span { font-size: 2.6rem; color: var(--gold); }
 .review-empty h2 { font-size: 1.3rem; }
-.review-empty p { color: #b7c2dd; line-height: 1.7; }
-.review-empty button { padding: 12px 18px; }
-.review-card { border: 1px solid #8f9db644; border-radius: 20px; padding: 24px; margin: 24px 0; background: #202c47; }
-.review-card-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #b6c1dc; font-size: .75rem; }
-.review-card h2 { color: #dfcbff; font-size: 1.2rem; }
-.review-annotation { margin: 18px 0; border-left: 3px solid #ba9eea; padding: 12px 16px; background: #a18ade12; font-size: .85rem; }
-.review-annotation p { margin: 6px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; color: #d9e1f1; }
-.review-question { line-height: 1.8; font-size: .95rem; }
-.review-options { padding-left: 25px; }
-.review-options li { padding: 12px; margin: 8px 0; border-radius: 10px; font-size: .85rem; line-height: 1.7; }
-.review-options li[data-correct] { background: #55d89d16; outline: 1px solid #55d89d77; }
-.review-options strong, .review-options em { display: inline-block; margin: 7px 12px 0 0; font-size: .7rem; font-style: normal; color: #99edc5; }
-.review-options em { color: #ffe0a7; }
-.review-source, .review-snapshot-note, .review-timeout { font-size: .75rem; color: #b3c0dc; line-height: 1.7; }
+.review-empty p { color: var(--ink-soft); line-height: 1.5; }
+.review-card { padding: 18px; margin: 16px 0; }
+.review-card-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: var(--ink-faint); font-size: 0.78rem; font-weight: 800; }
+.review-card h2 { color: var(--purple-dark); font-size: 1.2rem; margin-top: 6px; }
+.review-annotation { margin: 14px 0; border-left: 4px solid var(--purple); padding: 10px 14px; background: #f3eeff; border-radius: 0 10px 10px 0; font-size: 0.88rem; }
+.review-annotation p { margin: 6px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.review-question { line-height: 1.6; font-size: 0.98rem; }
+.review-options { padding-left: 24px; }
+.review-options li { padding: 10px 12px; margin: 8px 0; border-radius: 12px; background: var(--card-2); font-size: 0.9rem; line-height: 1.5; }
+.review-options li[data-correct] { background: #e6f9ee; box-shadow: inset 0 0 0 2px var(--green); }
+.review-options strong, .review-options em { display: inline-block; margin: 6px 12px 0 0; font-size: 0.74rem; font-style: normal; font-weight: 900; color: var(--green-dark); }
+.review-options em { color: var(--orange-dark); }
+.review-source, .review-snapshot-note, .review-timeout { font-size: 0.78rem; color: var(--ink-soft); line-height: 1.5; }
 .review-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-.review-actions a, .review-actions button { min-height: 44px; display: inline-flex; align-items: center; padding: 10px 0; font-size: .78rem; color: #d6c6fc; }
-.review-actions button { margin-left: auto; cursor: pointer; border: 1px solid #a7b6d44d; background: #ffffff08; border-radius: 9px; padding: 10px 14px; }
-@media (max-width: 480px) { .review-card { padding: 18px; } .review-actions button { margin-left: 0; } }
+.review-actions a { min-height: 44px; display: inline-flex; align-items: center; font-weight: 800; font-size: 0.85rem; color: var(--sky-2); }
+.review-actions button { margin-left: auto; min-height: 44px; padding: 8px 14px; border: 0; border-radius: 12px; background: var(--green); box-shadow: 0 4px 0 var(--green-dark); color: #fff; font-weight: 900; cursor: pointer; }
+.review-screen > [role="status"] { color: #fff; font-weight: 800; }

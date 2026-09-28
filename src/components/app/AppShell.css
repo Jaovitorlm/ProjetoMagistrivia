@@ -1,0 +1,68 @@
+.shell {
+  height: 100dvh;
+  max-width: var(--app-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.pager {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.pager::-webkit-scrollbar { display: none; }
+
+.pager-page {
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 0;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scrollbar-width: none;
+  padding: 4px 14px 28px;
+}
+
+.tabbar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 8px 10px calc(8px + var(--safe-bottom));
+  background: #fff;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -6px 20px -8px rgba(0, 20, 80, 0.45);
+}
+
+.tabbar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 52px;
+  padding: 6px 2px;
+  border: 0;
+  border-radius: 16px;
+  background: none;
+  color: var(--ink-faint);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.tabbar-item[aria-current="page"] {
+  background: #e8f0ff;
+  color: var(--sky-2);
+}
+.tabbar-item[aria-current="page"] .tabbar-icon { animation: pop-in 0.35s var(--ease-back); }
+.tabbar-icon { display: grid; place-items: center; height: 28px; }
+.tabbar-label {
+  font-weight: 900;
+  font-size: 0.74rem;
+}
+.pager-page::-webkit-scrollbar { display: none; }

@@ -79,29 +79,3 @@ export function recordMatchResult(
     bestWinStreak: Math.max(stats.bestWinStreak, currentWinStreak),
   };
 }
-
-export interface Rank {
-  name: string;
-  minWins: number;
-}
-
-export const RANKS: Rank[] = [
-  { name: "Estagiário(a)", minWins: 0 },
-  { name: "Bacharel", minWins: 3 },
-  { name: "Advogado(a)", minWins: 7 },
-  { name: "Juiz(a) Substituto(a)", minWins: 12 },
-  { name: "Juiz(a) Titular", minWins: 20 },
-  { name: "Desembargador(a)", minWins: 30 },
-];
-
-export function rankFor(matchesWon: number): Rank {
-  let current = RANKS[0];
-  for (const rank of RANKS) {
-    if (matchesWon >= rank.minWins) current = rank;
-  }
-  return current;
-}
-
-export function nextRank(matchesWon: number): Rank | null {
-  return RANKS.find((rank) => rank.minWins > matchesWon) ?? null;
-}

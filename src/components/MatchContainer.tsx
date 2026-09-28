@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import MatchScreen from "./screens/MatchScreen";
 import MatchEndScreen from "./screens/MatchEndScreen";
 import { useMatchEngine } from "../game/useMatchEngine";
+import { grant, recordConquest, REWARDS, track } from "../game/progress";
 import type { CategoryId, Match } from "../types";
 
 // Carregado sob demanda (React.lazy em App.tsx): leva junto o motor da partida
@@ -22,26 +23,42 @@ export default function MatchContainer({
   onExit,
   onRematch,
 }: MatchContainerProps) {
-  const { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance } =
+  const { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance, skip } =
     useMatchEngine(match);
 
-  const resultRecorded = useRef(false);
+  const resultRecorded = useRef(match.status === "finished");
 
+  // Cada resposta conta para as estatísticas e rende Mérito/Honorários.
   useEffect(() => {
-    if (
-      (state.phase === "question-result" || state.phase === "crown-result") &&
-      state.lastAnswer &&
-      state.currentCategory
-    ) {
-      registerAnswer(state.currentCategory, state.lastAnswer.correct);
+    const { phase, lastAnswer, currentCategory } = state;
+    if ((phase !== "question-result" && phase !== "crown-result") || !lastAnswer || !currentCategory) return;
+    registerAnswer(currentCategory, lastAnswer.correct);
+    if (!lastAnswer.correct) {
+      grant({ ...REWARDS.matchWrong, silent: true });
+      track("match-correct", 0); // 0: não avança a missão, só marca o Expediente do dia
+      return;
+    }
+    track("match-correct");
+    if (phase === "crown-result") {
+      recordConquest(currentCategory);
+      track("crown-won");
+      grant({ coins: REWARDS.matchCorrect.coins + REWARDS.crownWon.coins, xp: REWARDS.matchCorrect.xp + REWARDS.crownWon.xp, label: "Personagem conquistado" });
+    } else {
+      grant({ ...REWARDS.matchCorrect, label: "Acertou" });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.phase]);
 
   useEffect(() => {
+    if (state.phase === "wheel-spinning") track("spin");
+  }, [state.phase]);
+
+  useEffect(() => {
     if (state.match.status === "finished" && !resultRecorded.current) {
       resultRecorded.current = true;
-      registerMatchResult(state.match.winner === "player");
+      const won = state.match.winner === "player";
+      registerMatchResult(won);
+      grant({ ...(won ? REWARDS.matchWon : REWARDS.matchLost), label: won ? "Vitória" : "Partida encerrada" });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.match.status, state.match.winner]);
@@ -57,6 +74,7 @@ export default function MatchContainer({
         winner={state.match.winner ?? "bot"}
         player={state.match.player}
         botParticipant={state.match.botParticipant}
+        justFinished={match.status !== "finished"}
         onRematch={onRematch}
         onMenu={onExit}
       />
@@ -71,6 +89,7 @@ export default function MatchContainer({
       onSpinComplete={wheelLanded}
       onPickCrownCategory={selectCrownCategory}
       onAnswer={answer}
+      onSkip={skip}
       onAdvance={advance}
     />
   );

@@ -1,21 +1,16 @@
-.backup-panel { display: grid; grid-template-columns: 1fr auto; gap: 8px 32px; align-items: center; margin-bottom: 40px; padding: 24px 26px; border: 1px solid #a39dd329; border-radius: 20px; background: linear-gradient(135deg, #2b304f66, #19243c); }
-.backup-copy h2 { font-size: 1.25rem; margin: 8px 0 6px; }
-.backup-copy p { color: #aeb8d0; font-size: .8rem; line-height: 1.7; margin: 0; max-width: 560px; }
-.backup-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
-.backup-btn { cursor: pointer; min-height: 44px; padding: 10px 16px; color: #dfccff; background: #b596ed16; border: 1px solid #b596ed55; border-radius: 10px; font-size: .8rem; white-space: nowrap; }
-.backup-btn:hover { background: #b596ed26; }
-.backup-btn-danger { color: #ffd3dc; background: var(--danger-soft); border-color: #fb718577; }
-.backup-btn-danger:hover { background: #fb718533; }
-.backup-status { grid-column: 1 / -1; }
-.backup-status:empty { display: none; }
-.backup-note { margin: 8px 0 0; font-size: .78rem; color: #82e7b7; }
-.backup-note-error { color: #ffb3c1; }
-.backup-confirm { margin-top: 10px; padding: 16px; border-radius: 14px; background: #0f172b88; border: 1px solid #fb718544; }
-.backup-confirm p { margin: 0 0 12px; font-size: .8rem; line-height: 1.7; color: #d7deee; }
-.backup-confirm strong { color: var(--text-hi); }
-.backup-confirm-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-@media (max-width: 800px) {
-  .backup-panel { grid-template-columns: 1fr; padding: 20px; }
-  .backup-actions { justify-content: flex-start; }
-  .backup-actions .backup-btn { flex: 1 1 140px; }
+.backup-panel {
+  display: grid;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 16px;
 }
+.backup-copy h2 { font-size: 1.25rem; color: var(--ink); }
+.backup-copy p { margin: 4px 0 0; color: var(--ink-soft); font-size: 0.85rem; line-height: 1.5; }
+.backup-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.backup-actions .btn { flex: 1 1 140px; }
+.backup-status:empty { display: none; }
+.backup-note { margin: 0; font-size: 0.82rem; font-weight: 800; color: var(--green-dark); }
+.backup-note-error { color: var(--red-dark); }
+.backup-confirm { padding: 12px; border-radius: var(--radius-sm); background: #fff1f2; border: 2px solid #ffc9cf; }
+.backup-confirm p { margin: 0 0 12px; font-size: 0.85rem; line-height: 1.5; }
+.backup-confirm-actions { display: flex; gap: 10px; flex-wrap: wrap; }

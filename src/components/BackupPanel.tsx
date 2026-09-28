@@ -35,15 +35,14 @@ export default function BackupPanel() {
   const exportedOn = summary?.exportedAt ? new Date(summary.exportedAt).toLocaleDateString("pt-BR") : null;
 
   return (
-    <section className="backup-panel" aria-labelledby="backup-title">
+    <section className="backup-panel card" aria-labelledby="backup-title">
       <div className="backup-copy">
-        <span className="dashboard-eyebrow">SEU PROGRESSO</span>
         <h2 id="backup-title">Guarde uma cópia</h2>
-        <p>Partidas, estatísticas e questões salvas ficam só neste navegador. Exporte um backup para não perder nada ou para continuar em outro aparelho.</p>
+        <p>Partidas, nível, Honorários, estatísticas e questões salvas ficam só neste aparelho. Exporte um backup para não perder nada ou para continuar em outro aparelho.</p>
       </div>
       <div className="backup-actions">
-        <button type="button" className="backup-btn" onClick={handleExport}>↓ Exportar backup</button>
-        <button type="button" className="backup-btn" onClick={() => fileInput.current?.click()}>↑ Importar backup</button>
+        <button type="button" className="btn btn--white btn--small" onClick={handleExport}>↓ Exportar backup</button>
+        <button type="button" className="btn btn--white btn--small" onClick={() => fileInput.current?.click()}>↑ Importar backup</button>
         <input ref={fileInput} type="file" accept="application/json,.json" hidden onChange={e => void handleFile(e.target.files?.[0])} />
       </div>
       <div className="backup-status" role="status" aria-live="polite">
@@ -56,8 +55,8 @@ export default function BackupPanel() {
               {" "}<strong>Ele vai substituir todo o progresso atual deste navegador.</strong>
             </p>
             <div className="backup-confirm-actions">
-              <button type="button" className="backup-btn backup-btn-danger" onClick={() => handleRestore(status.backup)}>Substituir progresso</button>
-              <button type="button" className="backup-btn" onClick={() => setStatus({ kind: "idle" })}>Cancelar</button>
+              <button type="button" className="btn btn--red btn--small" onClick={() => handleRestore(status.backup)}>Substituir progresso</button>
+              <button type="button" className="btn btn--white btn--small" onClick={() => setStatus({ kind: "idle" })}>Cancelar</button>
             </div>
           </div>
         )}

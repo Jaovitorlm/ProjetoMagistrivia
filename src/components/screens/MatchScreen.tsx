@@ -1,9 +1,11 @@
-import type { CategoryId } from "../../types";
+import type { CategoryId, DuelParticipant, Match } from "../../types";
 import type { EngineState } from "../../game/useMatchEngine";
-import PlayerHUD from "../PlayerHUD";
+import { CATEGORIES, CATEGORY_ORDER } from "../../data/categories";
 import Wheel from "../Wheel";
 import QuestionPanel from "../QuestionPanel";
 import CrownSelect from "../CrownSelect";
+import { BotAvatar } from "../MatchCard";
+import { CrownIcon } from "../app/icons";
 import "./MatchScreen.css";
 
 interface MatchScreenProps {
@@ -13,56 +15,70 @@ interface MatchScreenProps {
   onSpinComplete: () => void;
   onPickCrownCategory: (category: CategoryId) => void;
   onAnswer: (index: number) => void;
+  onSkip: () => void;
   onAdvance: () => void;
 }
 
-export default function MatchScreen({
-  state,
-  onBack,
-  onSpinRequest,
-  onSpinComplete,
-  onPickCrownCategory,
-  onAnswer,
-  onAdvance,
-}: MatchScreenProps) {
+function Slots({ p }: { p: DuelParticipant }) {
+  return (
+    <span className="vs-slots" aria-label={`${p.characters.length} de 5 personagens`}>
+      {CATEGORY_ORDER.map(c => (
+        <span key={c} className="vs-slot" data-owned={p.characters.includes(c) || undefined} style={{ ["--c" as string]: CATEGORIES[c].color }}>
+          {p.characters.includes(c) && <img src={CATEGORIES[c].character.portrait} alt="" width={22} height={22} />}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+function VersusBar({ match, onBack }: { match: Match; onBack: () => void }) {
+  return (
+    <header className="vs">
+      <button type="button" className="vs-back" onClick={onBack} aria-label="Voltar para as partidas">‹</button>
+      <div className="vs-side">
+        <span className="vs-me" aria-hidden="true">Eu</span>
+        <div className="vs-info">
+          <span className="vs-name">Você</span>
+          <Slots p={match.player} />
+        </div>
+      </div>
+      <span className="vs-badge" aria-hidden="true">VS</span>
+      <div className="vs-side vs-side--right">
+        <div className="vs-info">
+          <span className="vs-name">{match.bot.name}</span>
+          <Slots p={match.botParticipant} />
+        </div>
+        <BotAvatar name={match.bot.name} seed={match.bot.avatarSeed} size={42} />
+      </div>
+    </header>
+  );
+}
+
+export default function MatchScreen({ state, onBack, onSpinRequest, onSpinComplete, onPickCrownCategory, onAnswer, onSkip, onAdvance }: MatchScreenProps) {
   const { phase, match, pendingSegment, currentQuestion, isCrownAttempt, lastAnswer } = state;
 
   const revealed = phase === "question-result" || phase === "crown-result";
   const showWheel = phase === "turn-idle" || phase === "wheel-spinning";
-  const showQuestion =
-    currentQuestion &&
-    (phase === "question" ||
-      phase === "question-result" ||
-      phase === "crown-question" ||
-      phase === "crown-result");
-  const showCrownSelect = phase === "crown-select";
-  const showWaiting = phase === "waiting";
+  const showQuestion = currentQuestion && (phase === "question" || phase === "question-result" || phase === "crown-question" || phase === "crown-result");
 
   return (
-    <div className="match-screen" data-question={showQuestion || undefined}>
-      <button type="button" className="match-back" onClick={onBack}>
-        ← Partidas
-      </button>
+    <div className="match-screen">
+      <VersusBar match={match} onBack={onBack} />
 
-      {showQuestion ? <div className="match-compact-score" aria-label="Placar da partida"><span>Você <strong>{match.player.characters.length}/5</strong></span><span className="match-compact-caption">personagens conquistados</span><span>{match.bot.name} <strong>{match.botParticipant.characters.length}/5</strong></span></div> : <div className="match-hud-row">
-        <PlayerHUD participant={match.player} isTurn align="left" />
-        <span className="match-vs">vs</span>
-        <PlayerHUD
-          participant={match.botParticipant}
-          isTurn={false}
-          align="right"
-          subtitle={match.bot.bio}
-        />
-      </div>}
+      {showWheel && (
+        <div className="crown-meter" aria-label={`${match.player.crownProgress} de 3 acertos para a coroa`}>
+          <span>Coroa</span>
+          {[0, 1, 2].map(i => <CrownIcon key={i} size={26} color={i < match.player.crownProgress ? "#ffc53d" : "rgba(255,255,255,.3)"} />)}
+        </div>
+      )}
 
-      <div className="match-stage">
-        {showWaiting && (
-          <div className="match-waiting">
-            <p className="match-waiting-title">Aguardando {match.bot.name}…</p>
-            <p className="match-waiting-sub">
-              Essa partida ainda não está pronta pra você jogar de novo. Volte mais
-              tarde ou jogue outra partida enquanto isso.
-            </p>
+      <main className="match-stage">
+        {phase === "waiting" && (
+          <div className="match-waiting card">
+            <BotAvatar name={match.bot.name} seed={match.bot.avatarSeed} size={72} />
+            <h2>{match.bot.name} está jogando…</h2>
+            <p>A vez voltará para você em alguns minutos. Enquanto isso, jogue outra partida ou uma rodada de Lei Seca!</p>
+            <button type="button" className="btn btn--block" onClick={onBack}>Voltar</button>
           </div>
         )}
 
@@ -71,7 +87,6 @@ export default function MatchScreen({
             spinning={phase === "wheel-spinning"}
             target={pendingSegment}
             disabled={phase !== "turn-idle"}
-            turnLabel="Sua vez"
             onSpinRequest={onSpinRequest}
             onSpinComplete={onSpinComplete}
           />
@@ -86,28 +101,20 @@ export default function MatchScreen({
             revealed={revealed}
             chosenIndex={revealed ? (lastAnswer?.chosenIndex ?? null) : null}
             onAnswer={onAnswer}
+            onSkip={onSkip}
           />
         )}
 
-        {revealed && (
-          <button type="button" className="match-advance" onClick={onAdvance}>
-            Continuar
+        {phase === "crown-select" && <CrownSelect owned={match.player.characters} onPick={onPickCrownCategory} />}
+      </main>
+
+      {revealed && (
+        <div className="match-advance-bar">
+          <button type="button" className={`btn btn--big btn--block ${lastAnswer?.correct ? "btn--green" : ""}`} onClick={onAdvance} autoFocus>
+            {lastAnswer?.correct ? "Continuar" : "Passar a vez"}
           </button>
-        )}
-
-        {showCrownSelect && (
-          <CrownSelect owned={match.player.characters} interactive onPick={onPickCrownCategory} />
-        )}
-      </div>
-
-      {match.log.length > 0 && <details className="match-log">
-        <summary>Últimos acontecimentos da partida</summary>
-        {match.log.slice(-3).map((line, i) => (
-          <div key={i} className="match-log-line">
-            {line}
-          </div>
-        ))}
-      </details>}
+        </div>
+      )}
     </div>
   );
 }

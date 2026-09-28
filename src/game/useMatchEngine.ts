@@ -46,6 +46,7 @@ type Action =
   | { type: "WHEEL_LANDED" }
   | { type: "SELECT_CROWN_CATEGORY"; category: CategoryId }
   | { type: "ANSWER"; chosenIndex: number }
+  | { type: "SKIP" }
   | { type: "ADVANCE" };
 
 function initialState(match: Match): EngineState {
@@ -187,6 +188,17 @@ function reducer(state: EngineState, action: Action): EngineState {
       };
     }
 
+    case "SKIP": {
+      // Ajuda "Pular": troca a questão por outra da mesma matéria, sem contar resposta.
+      if ((state.phase !== "question" && state.phase !== "crown-question") || !state.currentQuestion || !state.currentCategory) {
+        return state;
+      }
+      const usedQuestionIds = [...state.match.usedQuestionIds, state.currentQuestion.id];
+      const question = drawQuestion(state.currentCategory, new Set(usedQuestionIds));
+      if (!question || question.id === state.currentQuestion.id) return state;
+      return { ...state, currentQuestion: question, match: { ...state.match, usedQuestionIds } };
+    }
+
     case "ADVANCE": {
       const player = state.match.player;
 
@@ -263,8 +275,9 @@ export function useMatchEngine(initialMatch: Match) {
   );
   const answer = useCallback((chosenIndex: number) => dispatch({ type: "ANSWER", chosenIndex }), []);
   const advance = useCallback(() => dispatch({ type: "ADVANCE" }), []);
+  const skip = useCallback(() => dispatch({ type: "SKIP" }), []);
 
-  return { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance };
+  return { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance, skip };
 }
 
 export type { EngineState };

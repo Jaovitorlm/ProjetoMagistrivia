@@ -1,9 +1,10 @@
 import { MATCHES_STORAGE_KEY } from "./matches";
 import { STATS_STORAGE_KEY } from "./persistence";
+import { PROGRESS_STORAGE_KEY } from "./progress";
 import { REVIEWS_STORAGE_KEY } from "./questionReviews";
 
 /** Tudo o que o jogo guarda no navegador. Um backup é a cópia literal dessas chaves. */
-const KEYS = [STATS_STORAGE_KEY, MATCHES_STORAGE_KEY, REVIEWS_STORAGE_KEY] as const;
+const KEYS = [STATS_STORAGE_KEY, MATCHES_STORAGE_KEY, REVIEWS_STORAGE_KEY, PROGRESS_STORAGE_KEY] as const;
 const BACKUP_APP = "magistrivia";
 const BACKUP_VERSION = 1;
 
@@ -72,6 +73,10 @@ export function parseBackup(text: string): BackupFile {
   const stats = data[STATS_STORAGE_KEY];
   if (stats !== undefined && (!isObject(stats) || typeof stats.totalAnswered !== "number")) {
     throw new Error("O backup está incompleto ou corrompido (estatísticas).");
+  }
+  const progress = data[PROGRESS_STORAGE_KEY];
+  if (progress !== undefined && (!isObject(progress) || typeof progress.xp !== "number" || typeof progress.coins !== "number")) {
+    throw new Error("O backup está incompleto ou corrompido (nível e Honorários).");
   }
   for (const key of [MATCHES_STORAGE_KEY, REVIEWS_STORAGE_KEY]) {
     if (data[key] !== undefined && !Array.isArray(data[key])) {

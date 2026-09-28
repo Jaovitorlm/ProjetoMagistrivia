@@ -6,13 +6,12 @@ export default function ReviewScreen({ onBack }: { onBack: () => void }) {
   const [reviews, setReviews] = useState(loadQuestionReviews);
   const [message, setMessage] = useState("");
   return <main className="review-screen">
-    <button type="button" className="match-back" onClick={onBack}>← Voltar à arena</button>
-    <span className="dashboard-eyebrow">REVISAR TAMBÉM É EVOLUIR</span>
+    <button type="button" className="btn btn--white btn--small" onClick={onBack}>← Voltar</button>
     <h1>Sua central de revisão</h1>
     <p className="review-intro">Dúvidas fazem parte do caminho. Retome com calma, confira as fontes e transforme cada questão em aprendizado.</p>
     <p className="review-count">{reviews.length} {reviews.length === 1 ? "questão salva" : "questões salvas"} · Somente neste navegador</p>
     <p role="status">{message}</p>
-    {reviews.length === 0 ? <div className="review-empty"><span aria-hidden="true">✧</span><h2>Um espaço para suas próximas descobertas</h2><p>Depois de responder uma questão, use “Sinalizar para revisar” para guardar dúvidas ou temas que merecem outra leitura.</p><button type="button" className="review-save" onClick={onBack}>Voltar e continuar a jornada</button></div> : reviews.map(({ question: q, chosenIndex, reason, note, savedAt }) => <article className="review-card" key={q.id}>
+    {reviews.length === 0 ? <div className="review-empty card"><span aria-hidden="true">✧</span><h2>Um espaço para suas próximas descobertas</h2><p>Depois de responder uma questão, use “Sinalizar para revisar” para guardar dúvidas ou temas que merecem outra leitura.</p><button type="button" className="btn btn--green" onClick={onBack}>Voltar e continuar a jornada</button></div> : reviews.map(({ question: q, chosenIndex, reason, note, savedAt }) => <article className="review-card card" key={q.id}>
       <div className="review-card-heading"><span>{q.id} · {q.source.banca}</span><time dateTime={new Date(savedAt).toISOString()}>{new Date(savedAt).toLocaleDateString("pt-BR")}</time></div>
       <h2>{reason}</h2>
       {note && <blockquote className="review-annotation"><strong>Sua anotação</strong><p>{note}</p></blockquote>}

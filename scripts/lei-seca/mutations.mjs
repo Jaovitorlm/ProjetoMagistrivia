@@ -149,7 +149,7 @@ for (const [a, b] of PAIRS) {
 for (const oneWay of ["anulável", "anuláveis", "mútuo", "detenção"]) PAIR_MAP.delete(oneWay);
 
 // Contextos em que a troca vira absurdo evidente, e não pegadinha.
-const SKIP_BEFORE = /(?:salário|artigo|parágrafo|inciso|capítulo|título|dispositivo)\s+$/i;
+const SKIP_BEFORE = /(?:salários?|artigos?|parágrafos?|incisos?|capítulos?|títulos?|dispositivos?)\s+$/i;
 const SKIP_AFTER = /^\s+(?:do Trabalho|Militar|junto|do Distrito)/;
 
 const escape = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
