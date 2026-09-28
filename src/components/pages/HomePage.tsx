@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { Match } from "../../types";
 import { CATEGORY_LIST } from "../../data/categories";
 import { sortMatches } from "../../game/matches";
-import { claimChest, claimMission, MISSION_REWARD, missionsForDay, useProgress } from "../../game/progress";
+import { claimChest, claimMission, dailyKeyCount, DAILY_CHEST_REWARD, MISSION_REWARD, missionsForDay, useProgress } from "../../game/progress";
 import { play } from "../../game/sfx";
 import MatchCard from "../MatchCard";
 import { BoltIcon, ChestIcon, CoinIcon, StarIcon } from "../app/icons";
@@ -31,8 +31,9 @@ export default function HomePage({ matches, onNewMatch, onOpenMatch, onDeleteMat
             <img key={c.id} src={c.character.portrait} alt="" width={64} height={64} style={{ ["--i" as string]: i, borderColor: c.color }} />
           ))}
         </div>
-        <h1 id="home-hero-title">Duelo de Magistratura</h1>
-        <p>Gire a roleta, responda questões reais da FGV e conquiste os 5 personagens antes do adversário.</p>
+        <span className="home-eyebrow">MAGISTRIVIA · ARENA DE ESTUDO</span>
+        <h1 id="home-hero-title">Conhecimento em jogo.</h1>
+        <p>Questões reais da FGV. Cinco disciplinas. Conquiste os personagens em duelos contra o computador.</p>
         <button type="button" className="btn btn--green btn--big btn--block home-play" onClick={() => { play("tap"); onNewMatch(); }}>
           Nova partida
         </button>
@@ -41,7 +42,7 @@ export default function HomePage({ matches, onNewMatch, onOpenMatch, onDeleteMat
         </button>
       </section>
 
-      <DailyPanel />
+      <DailyPanel onLeiSeca={onLeiSeca} />
 
       {yourTurn.length > 0 && (
         <section aria-labelledby="your-turn-title">
@@ -76,13 +77,14 @@ export default function HomePage({ matches, onNewMatch, onOpenMatch, onDeleteMat
   );
 }
 
-function DailyPanel() {
+function DailyPanel({ onLeiSeca }: { onLeiSeca: () => void }) {
   const p = useProgress();
   const missions = missionsForDay(p.daily.day);
+  const completed = dailyKeyCount(p);
   const [opening, setOpening] = useState(false);
 
   const openChest = () => {
-    if (p.daily.chestClaimed || opening) return;
+    if (p.daily.chestClaimed || opening || completed < 5) return;
     setOpening(true);
     play("whoosh");
     setTimeout(() => {
@@ -94,20 +96,30 @@ function DailyPanel() {
   return (
     <section className="daily card" aria-labelledby="daily-title">
       <div className="daily-head">
-        <h2 id="daily-title">Missões do dia</h2>
+        <h2 id="daily-title">Baú das cinco chaves</h2>
         <button
           type="button"
           className="daily-chest"
           data-claimed={p.daily.chestClaimed || undefined}
           data-opening={opening || undefined}
           onClick={openChest}
-          disabled={p.daily.chestClaimed}
-          aria-label={p.daily.chestClaimed ? "Baú do dia já aberto. Volte amanhã." : "Abrir o baú do dia"}
+          disabled={p.daily.chestClaimed || completed < 5 || opening}
+          aria-label={p.daily.chestClaimed ? "Baú do dia já aberto. Volte amanhã." : completed < 5 ? `Conquiste as cinco chaves. ${completed} obtidas.` : "Abrir o baú do dia"}
         >
           <ChestIcon size={46} open={p.daily.chestClaimed} />
-          <span>{p.daily.chestClaimed ? "Aberto" : "Abrir baú!"}</span>
+          <span>{p.daily.chestClaimed ? "Aberto" : completed < 5 ? `${completed}/5 chaves` : "Abrir baú"}</span>
         </button>
       </div>
+      <p className="daily-note">No modo infinito, faça 10 acertos seguidos em cada disciplina. As cinco chaves liberam {DAILY_CHEST_REWARD.coins} Honorários, {DAILY_CHEST_REWARD.xp} de Mérito e uma insígnia. Repetidas viram +{DAILY_CHEST_REWARD.duplicateCoins} Honorários.</p>
+      <ul className="daily-keys" aria-label="Chaves do dia">
+        {CATEGORY_LIST.map(c => <li key={c.id} data-owned={p.daily.keys.includes(c.id) || undefined}>
+          <span aria-hidden="true">{p.daily.keys.includes(c.id) ? "⚿" : "○"}</span> {c.shortName}
+          <span className="visually-hidden">{p.daily.keys.includes(c.id) ? ": conquistada" : ": pendente"}</span>
+        </li>)}
+      </ul>
+      <p className="daily-note">Chaves e sequências reiniciam à meia-noite do aparelho. Resgate o baú antes disso.</p>
+      <button type="button" className="btn btn--block" onClick={onLeiSeca}>Conquistar chaves</button>
+      <h3 className="daily-missions-title">Missões extras</h3>
       <ul className="missions">
         {missions.map(m => {
           const value = Math.min(p.daily.missions[m.id] ?? 0, m.target);
@@ -131,6 +143,7 @@ function DailyPanel() {
           );
         })}
       </ul>
+      <p className="daily-note">Sua sequência diária conta quando você responde uma questão. Honorários são moedas virtuais para ajudas, sem valor em dinheiro.</p>
       <p className="daily-note"><StarIcon size={16} /> Cada missão também vale {MISSION_REWARD.xp} de Mérito.</p>
     </section>
   );

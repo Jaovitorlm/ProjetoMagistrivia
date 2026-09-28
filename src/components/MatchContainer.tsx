@@ -23,19 +23,22 @@ export default function MatchContainer({
   onExit,
   onRematch,
 }: MatchContainerProps) {
-  const { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance, skip } =
+  const { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance, skip, updateQuestionSession } =
     useMatchEngine(match);
 
   const resultRecorded = useRef(match.status === "finished");
+  const recordedAnswer = useRef(match.activeTurn?.phase === "question-result" || match.activeTurn?.phase === "crown-result" ? match.activeTurn.currentQuestion?.id : undefined);
 
   // Cada resposta conta para as estatísticas e rende Mérito/Honorários.
   useEffect(() => {
     const { phase, lastAnswer, currentCategory } = state;
     if ((phase !== "question-result" && phase !== "crown-result") || !lastAnswer || !currentCategory) return;
+    if (recordedAnswer.current === state.currentQuestion?.id) return;
+    recordedAnswer.current = state.currentQuestion?.id;
     registerAnswer(currentCategory, lastAnswer.correct);
+    if (lastAnswer.chosenIndex >= 0) track("study-answer");
     if (!lastAnswer.correct) {
       grant({ ...REWARDS.matchWrong, silent: true });
-      track("match-correct", 0); // 0: não avança a missão, só marca o Expediente do dia
       return;
     }
     track("match-correct");
@@ -90,6 +93,7 @@ export default function MatchContainer({
       onPickCrownCategory={selectCrownCategory}
       onAnswer={answer}
       onSkip={skip}
+      onQuestionSessionChange={updateQuestionSession}
       onAdvance={advance}
     />
   );

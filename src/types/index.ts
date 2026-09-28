@@ -76,6 +76,8 @@ export interface BotProfileData {
 }
 
 export interface Match {
+  /** Estado da jogada em andamento, retomado sem sortear outra questão. */
+  activeTurn?: MatchTurnSnapshot;
   id: string;
   createdAt: number;
   updatedAt: number;
@@ -92,6 +94,23 @@ export interface Match {
   botTurnReadyAt: number | null;
   playerFirstTurnDone: boolean;
   botFirstTurnDone: boolean;
+}
+
+export interface QuestionSession {
+  deadline: number;
+  limit: number;
+  hidden: number[];
+}
+
+export interface MatchTurnSnapshot {
+  phase: MatchPhase;
+  pendingSegment: WheelSegmentId | null;
+  currentQuestion: Question | null;
+  isCrownAttempt: boolean;
+  currentCategory: CategoryId | null;
+  progressWasFull: boolean;
+  lastAnswer: { correct: boolean; chosenIndex: number } | null;
+  questionSession: QuestionSession | null;
 }
 
 export interface PlayerStats {

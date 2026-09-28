@@ -2,13 +2,15 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from "motion/react";
 import { CATEGORIES } from "../../data/categories";
 import { citation, comboMultiplier, loadPool, makeItem, ROUND_SECONDS, type LeiSecaItem, type LeiSecaPool } from "../../game/leiSeca";
-import { getProgress, grant, recordLeiSecaRound, REWARDS, track } from "../../game/progress";
+import { getProgress, grant, recordLeiSecaRound, leiSecaReward, track } from "../../game/progress";
 import { buzz, play } from "../../game/sfx";
 import { celebrate } from "../../game/celebrate";
 import { CoinIcon, StarIcon } from "../app/icons";
 import "./LeiSecaGame.css";
 
 export interface LeiSecaRoundConfig {
+  mode?: "timed" | "infinite";
+  category?: import("../../types").CategoryId;
   /** Chave do recorde (id da lei ou "geral"). */
   key: string;
   title: string;
@@ -16,7 +18,7 @@ export interface LeiSecaRoundConfig {
   color: string;
 }
 
-interface Answered {
+export interface Answered {
   item: LeiSecaItem;
   correct: boolean;
   chosen: string;
@@ -38,6 +40,7 @@ export default function LeiSecaGame({ config, onExit }: { config: LeiSecaRoundCo
   const [history, setHistory] = useState<Answered[]>([]);
   const [flash, setFlash] = useState<"ok" | "bad" | null>(null);
   const [gain, setGain] = useState<{ id: number; points: number } | null>(null);
+  const finishedRef = useRef(false);
   const recent = useRef(new Set<string>());
   const [previousBest, setPreviousBest] = useState(() => getProgress().leiSeca.bestByDiploma[config.key] ?? 0);
 
@@ -59,6 +62,7 @@ export default function LeiSecaGame({ config, onExit }: { config: LeiSecaRoundCo
   const start = () => {
     if (!pool) return;
     play("whoosh");
+    finishedRef.current = false;
     setPreviousBest(getProgress().leiSeca.bestByDiploma[config.key] ?? 0);
     setScore(0); setCombo(0); setBestCombo(0); setHistory([]); setTimeLeft(ROUND_SECONDS * 1000);
     nextItem(pool);
@@ -79,14 +83,15 @@ export default function LeiSecaGame({ config, onExit }: { config: LeiSecaRoundCo
   }, [phase]);
 
   const finish = useCallback(() => {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
     setPhase("over");
     const correct = history.filter(h => h.correct).length;
     recordLeiSecaRound({ diplomaKey: config.key, score, correct, answered: history.length, bestCombo });
-    track("lei-seca-round");
+    if (history.length > 0) track("lei-seca-round");
     if (correct) track("lei-seca-correct", correct);
     track("lei-seca-combo", bestCombo);
-    const coins = correct * REWARDS.leiSecaCorrect.coins + Math.floor(score / 100) * 5;
-    const xp = correct * REWARDS.leiSecaCorrect.xp + 10;
+    const { coins, xp } = leiSecaReward(correct, score, history.length);
     grant({ coins, xp, label: "Rodada de Lei Seca" });
     if (score > previousBest && score > 0) {
       play("win");
@@ -100,6 +105,7 @@ export default function LeiSecaGame({ config, onExit }: { config: LeiSecaRoundCo
 
   const answer = useCallback((chosen: string, correct: boolean) => {
     if (phase !== "playing" || !item || !pool) return;
+    track("study-answer");
     setHistory(h => [...h, { item, correct, chosen }]);
     if (correct) {
       const nextCombo = combo + 1;
@@ -231,7 +237,7 @@ function CardHead({ item }: { item: LeiSecaItem }) {
   );
 }
 
-function SwipeCard({ item, disabled, onAnswer }: { item: Extract<LeiSecaItem, { type: "certo-errado" }>; disabled: boolean; onAnswer: (chosen: string, correct: boolean) => void }) {
+export function SwipeCard({ item, disabled, onAnswer }: { item: Extract<LeiSecaItem, { type: "certo-errado" }>; disabled: boolean; onAnswer: (chosen: string, correct: boolean) => void }) {
   const x = useMotionValue(0);
   const rotate = useTransform(x, [-220, 220], [-14, 14]);
   const okOpacity = useTransform(x, [30, SWIPE_THRESHOLD], [0, 1]);
@@ -266,7 +272,7 @@ function SwipeCard({ item, disabled, onAnswer }: { item: Extract<LeiSecaItem, { 
   );
 }
 
-function ClozeCard({ item, disabled, chosen, onAnswer }: { item: Extract<LeiSecaItem, { type: "lacuna" }>; disabled: boolean; chosen?: string; onAnswer: (chosen: string, correct: boolean) => void }) {
+export function ClozeCard({ item, disabled, chosen, onAnswer }: { item: Extract<LeiSecaItem, { type: "lacuna" }>; disabled: boolean; chosen?: string; onAnswer: (chosen: string, correct: boolean) => void }) {
   return (
     <motion.article
       className="ls-card card"
@@ -300,7 +306,7 @@ function LiteralWithMark({ item }: { item: LeiSecaItem }) {
   return <>{item.literal.slice(0, at)}<mark className="ls-mark-ok">{item.literal.slice(at, at + len)}</mark>{item.literal.slice(at + len)}</>;
 }
 
-function Correction({ answered, onContinue }: { answered: Answered; onContinue: () => void }) {
+export function Correction({ answered, onContinue, timed = true }: { answered: Answered; onContinue: () => void; timed?: boolean }) {
   const { item } = answered;
   let verdict: string;
   if (item.type === "certo-errado") {
@@ -314,7 +320,7 @@ function Correction({ answered, onContinue }: { answered: Answered; onContinue: 
       <p className="ls-verdict">{verdict}</p>
       <p className="ls-literal-label">Texto da lei · {citation(item)}</p>
       <p className="ls-literal">{item.lead && <span className="ls-literal-lead">{item.lead} </span>}<LiteralWithMark item={item} /></p>
-      <p className="ls-paused">O relógio está pausado.</p>
+      <p className="ls-paused">{timed ? "O relógio está pausado." : "Sequência reiniciada. Leia a correção e tente novamente."}</p>
       <button type="button" className="btn btn--block" onClick={onContinue} autoFocus>Entendi, continuar</button>
     </motion.div>
   );
@@ -324,8 +330,7 @@ function Results({ score, previousBest, correct, answered, bestCombo, mistakes, 
   score: number; previousBest: number; correct: number; answered: number; bestCombo: number; mistakes: LeiSecaItem[]; onAgain: () => void; onExit: () => void;
 }) {
   const record = score > previousBest && score > 0;
-  const coins = correct * REWARDS.leiSecaCorrect.coins + Math.floor(score / 100) * 5;
-  const xp = correct * REWARDS.leiSecaCorrect.xp + 10;
+  const { coins, xp } = leiSecaReward(correct, score, answered);
   return (
     <div className="ls-results">
       <div className="ls-results-card card">

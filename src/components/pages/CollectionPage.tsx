@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { CategoryId, PlayerStats } from "../../types";
 import { CATEGORIES, CATEGORY_ORDER } from "../../data/categories";
-import { levelFor, RANKS, rankFor, useProgress } from "../../game/progress";
+import { COLLECTIBLES, DAILY_CHEST_REWARD, levelFor, RANKS, rankFor, useProgress } from "../../game/progress";
 import { CrownIcon } from "../app/icons";
 import "./Pages.css";
 
@@ -29,8 +29,8 @@ export default function CollectionPage({ stats }: { stats: PlayerStats }) {
     { title: "Vitória na arena", desc: "Vença seu primeiro duelo", done: stats.matchesWon > 0 },
     { title: "Sem fronteiras", desc: "Responda uma questão de cada matéria", done: CATEGORY_ORDER.every(c => stats.perCategory[c].total > 0) },
     { title: "Time completo", desc: "Conquiste os 5 personagens ao menos uma vez", done: CATEGORY_ORDER.every(c => (p.conquests[c] ?? 0) > 0) },
-    { title: "Leitor de lei seca", desc: "Acerte 100 itens de Lei Seca", done: p.leiSeca.correct >= 100 },
-    { title: "Combo imbatível", desc: "Faça um combo de 10 na Lei Seca", done: p.leiSeca.bestCombo >= 10 },
+    { title: "Leitor de lei seca", desc: "Acerte 100 itens de Lei Seca", done: p.leiSeca.correct + p.infinite.correct >= 100 },
+    { title: "Combo imbatível", desc: "Faça um combo de 10 na Lei Seca", done: Math.max(p.leiSeca.bestCombo, ...Object.values(p.infinite.bestByCategory)) >= 10 },
     { title: "Expediente em dia", desc: "Jogue 7 dias seguidos", done: p.streak.best >= 7 },
     { title: "Sequência de vitórias", desc: "Vença 3 duelos seguidos", done: stats.bestWinStreak >= 3 },
   ];
@@ -67,6 +67,18 @@ export default function CollectionPage({ stats }: { stats: PlayerStats }) {
           </p>
         </div>
       </section>
+
+      <h2 className="section-title">Acervo jurídico <span>{p.collectibles.length}/{COLLECTIBLES.length}</span></h2>
+      <p className="page-footnote">O baú das cinco chaves sorteia uma das oito insígnias, com chances iguais. Repetidas viram {DAILY_CHEST_REWARD.duplicateCoins} Honorários extras. Itens cosméticos, sem bônus de pontuação.</p>
+      <ul className="achievements collectible-grid">
+        {COLLECTIBLES.map(item => {
+          const owned = p.collectibles.includes(item.id);
+          return <li key={item.id} className="achievement card" data-done={owned || undefined}>
+            <span className="collectible-symbol" aria-hidden="true">{item.symbol}</span>
+            <span><strong>{item.name}</strong><small>{item.detail}</small><small>{owned ? "No seu acervo" : "Disponível no baú das cinco chaves"}</small></span>
+          </li>;
+        })}
+      </ul>
 
       <h2 className="section-title">Carreira</h2>
       <ol className="rank-ladder card">

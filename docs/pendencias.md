@@ -1,5 +1,24 @@
 # Pendências para finalizar o redesenho
 
+## Revisão de produto e economia — 28/09/2026
+
+Veja o [plano de evolução](plano-evolucao.md) para diagnóstico, regras e prioridades.
+
+- [x] Primeira passagem de visual adulto: azul profundo, Inter e sombras discretas.
+- [x] Baú condicionado às cinco chaves diárias, com explicação na interface; missões mantêm recompensas independentes.
+- [x] Modo infinito de Lei Seca por disciplina: dez acertos seguidos concedem a chave; erro reinicia sequência.
+- [x] Acervo com oito insígnias, repetidas convertidas em moedas e persistência no backup.
+- [x] Sequência diária ligada a respostas; missão de giros substituída por estudo.
+- [x] Remover recompensa de rodada vazia e proteger encerramento duplicado na Lei Seca.
+- [x] Verificar regras do baú e restauração de backup com coleção no navegador.
+- [x] Testar chaves, repetidas, compatibilidade com progresso antigo e virada do dia (`node scripts/test-progress.mjs`).
+- [x] Impedir saída durante jogada do duelo e restaurar pergunta, resultado, prazo e ajudas após recarregar (`node scripts/test-match-resume.mjs` e fluxo no navegador).
+- [ ] Implementar ajudas na Lei Seca com recordes separados por modo.
+- [ ] Harmonizar as demais telas e produzir arte própria para o acervo.
+- [ ] Concluir fluxos manuais e testes em aparelho físico listados abaixo.
+
+As pendências originais abaixo continuam valendo onde não foram encerradas explicitamente. Novas expressões e mascote são opcionais para a primeira publicação.
+
 Estado em 28/09/2026. O redesenho está no branch `game-redesign`, com 2 commits ainda não enviados ao GitHub e não publicados.
 
 ## Sua parte

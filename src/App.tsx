@@ -4,7 +4,7 @@ import RewardLayer from "./components/app/RewardLayer";
 import ReviewScreen from "./components/screens/ReviewScreen";
 import type { LeiSecaRoundConfig } from "./components/leiSeca/LeiSecaGame";
 import { useStats } from "./game/useStats";
-import { grant, REWARDS } from "./game/progress";
+import { grant, refreshProgressDay, REWARDS } from "./game/progress";
 import {
   createMatch,
   deleteMatch,
@@ -21,6 +21,7 @@ const POLL_INTERVAL_MS = 5000;
 const loadMatchContainer = () => import("./components/MatchContainer");
 const MatchContainer = lazy(loadMatchContainer);
 const LeiSecaGame = lazy(() => import("./components/leiSeca/LeiSecaGame"));
+const LeiSecaInfinite = lazy(() => import("./components/leiSeca/LeiSecaInfinite"));
 
 type Overlay =
   | { kind: "match"; id: string }
@@ -51,6 +52,16 @@ export default function App() {
   }, [registerMatchResult]);
 
   useEffect(refreshMatches, [refreshMatches]);
+
+  useEffect(() => {
+    refreshProgressDay();
+    const timer = window.setInterval(refreshProgressDay, 30_000);
+    window.addEventListener("focus", refreshProgressDay);
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener("focus", refreshProgressDay);
+    };
+  }, []);
 
   // Fora de uma partida, checa periodicamente se algum turno do adversário já
   // pode ser resolvido (sem o jogador precisar recarregar).
@@ -98,7 +109,9 @@ export default function App() {
   if (overlay?.kind === "review") {
     content = <ReviewScreen onBack={closeOverlay} />;
   } else if (overlay?.kind === "lei-seca") {
-    content = <LeiSecaGame key={overlay.config.key} config={overlay.config} onExit={closeOverlay} />;
+    content = overlay.config.mode === "infinite" && overlay.config.category
+      ? <LeiSecaInfinite key={overlay.config.key} config={overlay.config} onExit={closeOverlay} />
+      : <LeiSecaGame key={overlay.config.key} config={overlay.config} onExit={closeOverlay} />;
   } else if (openMatch) {
     content = (
       <MatchContainer

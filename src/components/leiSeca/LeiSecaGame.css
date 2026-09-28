@@ -359,3 +359,10 @@
 .ls-results-actions { display: grid; gap: 12px; }
 .ls-review { display: grid; gap: 10px; }
 .ls-review-item { padding: 14px; }
+.infinite-title { flex: 1; font-size: .95rem; color: #fff; }
+.infinite-count { color: #fff; font-size: .8rem; }
+.infinite-subheader { color: var(--on-sky-soft); font-size: .8rem; gap: 12px; }
+.infinite-progress { padding: 16px; margin-bottom: 16px; }
+.infinite-progress .progress-track { margin-top: 10px; }
+.infinite-progress p { color: var(--ink-soft); font-size: .8rem; line-height: 1.5; margin-bottom: 0; }
+.infinite-key-notice { background: #e0f1e9; color: #19684f; padding: 14px; border-radius: 12px; }

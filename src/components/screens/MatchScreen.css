@@ -123,3 +123,4 @@
   bottom: calc(10px + var(--safe-bottom));
   z-index: 5;
 }
+.vs-back:disabled { opacity: .35; cursor: not-allowed; }

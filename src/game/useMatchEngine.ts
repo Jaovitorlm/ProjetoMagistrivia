@@ -8,6 +8,7 @@ import type {
   Match,
   MatchPhase,
   Question,
+  QuestionSession,
   TurnOwner,
   WheelSegmentId,
 } from "../types";
@@ -39,6 +40,7 @@ interface EngineState {
   progressWasFull: boolean;
   lastAnswer: { correct: boolean; chosenIndex: number } | null;
   pendingExit: boolean;
+  questionSession: QuestionSession | null;
 }
 
 type Action =
@@ -47,9 +49,13 @@ type Action =
   | { type: "SELECT_CROWN_CATEGORY"; category: CategoryId }
   | { type: "ANSWER"; chosenIndex: number }
   | { type: "SKIP" }
+  | { type: "UPDATE_QUESTION_SESSION"; session: QuestionSession }
   | { type: "ADVANCE" };
 
-function initialState(match: Match): EngineState {
+export function initialState(match: Match): EngineState {
+  if (match.status === "ongoing" && match.turn === "player" && match.activeTurn) {
+    return { ...match.activeTurn, match, pendingExit: false };
+  }
   const phase: MatchPhase =
     match.status === "finished"
       ? "match-end"
@@ -66,6 +72,7 @@ function initialState(match: Match): EngineState {
     progressWasFull: false,
     lastAnswer: null,
     pendingExit: false,
+    questionSession: null,
   };
 }
 
@@ -89,7 +96,7 @@ function endPlayerTurn(state: EngineState): EngineState {
   };
 }
 
-function reducer(state: EngineState, action: Action): EngineState {
+function reduceTurn(state: EngineState, action: Action): EngineState {
   switch (action.type) {
     case "REQUEST_SPIN": {
       if (state.phase !== "turn-idle") return state;
@@ -117,6 +124,7 @@ function reducer(state: EngineState, action: Action): EngineState {
         ...state,
         phase: "question",
         currentQuestion: question,
+        questionSession: { deadline: Date.now() + 120_000, limit: 120, hidden: [] },
         isCrownAttempt: false,
         currentCategory: segment,
         pendingSegment: null,
@@ -124,13 +132,14 @@ function reducer(state: EngineState, action: Action): EngineState {
     }
 
     case "SELECT_CROWN_CATEGORY": {
-      if (state.phase !== "crown-select") return state;
+      if (state.phase !== "crown-select" || state.match.player.characters.includes(action.category)) return state;
       const question = drawQuestion(action.category, new Set(state.match.usedQuestionIds));
       return {
         ...state,
         phase: "crown-question",
         currentCategory: action.category,
         currentQuestion: question,
+        questionSession: { deadline: Date.now() + 120_000, limit: 120, hidden: [] },
       };
     }
 
@@ -141,7 +150,8 @@ function reducer(state: EngineState, action: Action): EngineState {
       ) {
         return state;
       }
-      const correct = action.chosenIndex === state.currentQuestion.correctIndex;
+      const chosenIndex = state.questionSession && Date.now() >= state.questionSession.deadline ? -1 : action.chosenIndex;
+      const correct = chosenIndex === state.currentQuestion.correctIndex;
       const usedQuestionIds = [...state.match.usedQuestionIds, state.currentQuestion.id];
       const player = state.match.player;
 
@@ -153,7 +163,7 @@ function reducer(state: EngineState, action: Action): EngineState {
         return {
           ...state,
           phase: "crown-result",
-          lastAnswer: { correct, chosenIndex: action.chosenIndex },
+          lastAnswer: { correct, chosenIndex },
           match: {
             ...state.match,
             usedQuestionIds,
@@ -174,7 +184,7 @@ function reducer(state: EngineState, action: Action): EngineState {
       return {
         ...state,
         phase: "question-result",
-        lastAnswer: { correct, chosenIndex: action.chosenIndex },
+        lastAnswer: { correct, chosenIndex },
         match: {
           ...state.match,
           usedQuestionIds,
@@ -196,7 +206,12 @@ function reducer(state: EngineState, action: Action): EngineState {
       const usedQuestionIds = [...state.match.usedQuestionIds, state.currentQuestion.id];
       const question = drawQuestion(state.currentCategory, new Set(usedQuestionIds));
       if (!question || question.id === state.currentQuestion.id) return state;
-      return { ...state, currentQuestion: question, match: { ...state.match, usedQuestionIds } };
+      return { ...state, currentQuestion: question, questionSession: { deadline: Date.now() + 120_000, limit: 120, hidden: [] }, match: { ...state.match, usedQuestionIds } };
+    }
+
+    case "UPDATE_QUESTION_SESSION": {
+      if (state.phase !== "question" && state.phase !== "crown-question") return state;
+      return { ...state, questionSession: action.session };
     }
 
     case "ADVANCE": {
@@ -259,6 +274,17 @@ function reducer(state: EngineState, action: Action): EngineState {
   }
 }
 
+/** Salva também as fases sem alteração de placar (giro, pergunta e escolha da coroa). */
+export function reducer(state: EngineState, action: Action): EngineState {
+  const next = reduceTurn(state, action);
+  if (next === state) return state;
+  const { match, pendingExit, ...snapshot } = next;
+  return {
+    ...next,
+    match: { ...match, activeTurn: pendingExit || match.status === "finished" || match.turn === "bot" ? undefined : snapshot },
+  };
+}
+
 export function useMatchEngine(initialMatch: Match) {
   const [state, dispatch] = useReducer(reducer, initialMatch, initialState);
 
@@ -276,8 +302,9 @@ export function useMatchEngine(initialMatch: Match) {
   const answer = useCallback((chosenIndex: number) => dispatch({ type: "ANSWER", chosenIndex }), []);
   const advance = useCallback(() => dispatch({ type: "ADVANCE" }), []);
   const skip = useCallback(() => dispatch({ type: "SKIP" }), []);
+  const updateQuestionSession = useCallback((session: QuestionSession) => dispatch({ type: "UPDATE_QUESTION_SESSION", session }), []);
 
-  return { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance, skip };
+  return { state, requestSpin, wheelLanded, selectCrownCategory, answer, advance, skip, updateQuestionSession };
 }
 
 export type { EngineState };

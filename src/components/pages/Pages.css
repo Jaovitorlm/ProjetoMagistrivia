@@ -16,14 +16,14 @@
 
 /* ---------- Partidas ---------- */
 .home-hero {
-  margin-top: 30px;
-  padding: 0 18px 18px;
+  margin-top: 12px;
+  padding: 24px;
   text-align: center;
 }
 .home-hero-cast {
   display: flex;
   justify-content: center;
-  margin: -30px 0 10px;
+  margin: 0 0 18px;
 }
 .home-hero-cast img {
   width: 58px;
@@ -74,7 +74,7 @@
   font-size: 0.82rem;
   cursor: pointer;
 }
-.daily-chest:not(:disabled) svg { animation: wobble 1.2s ease-in-out infinite; }
+.daily-chest:not(:disabled) svg { animation: none; }
 .daily-chest[data-opening] svg { animation: shake 0.3s infinite; }
 .daily-chest:disabled { background: var(--card-2); box-shadow: none; color: var(--ink-faint); cursor: default; }
 
@@ -334,3 +334,23 @@
 .subject-pct { font-weight: 900; font-size: 0.85rem; text-align: right; }
 
 .profile-actions { display: grid; gap: 12px; }
+
+.home-eyebrow { display: block; font-size: .65rem; font-weight: 800; letter-spacing: .14em; color: #80602d; margin-bottom: 10px; }
+.home-hero h1 { font-size: clamp(1.65rem, 6vw, 2rem); letter-spacing: -.04em; }
+.home-hero p { line-height: 1.65; margin: 12px 0 22px; }
+.home-hero-cast img { border-width: 2px; box-shadow: none; }
+.daily-note { line-height: 1.6; margin-bottom: 12px; }
+.collectible-grid { margin-top: 16px; }
+.collectible-symbol { display: grid; place-items: center; flex: none; width: 36px; height: 44px; border: 1px solid #c4ac7c; border-radius: 8px; color: #80602d; font-size: 1.6rem; background: #f6f0e4; }
+
+.daily-keys { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.daily-keys li { font-size: .72rem; border: 1px solid var(--card-line); padding: 7px 9px; border-radius: 8px; color: var(--ink-soft); }
+.daily-keys li[data-owned] { background: #e0f1e9; border-color: var(--green); color: #19684f; }
+.daily-missions-title { margin: 24px 0 14px; font-size: 1.1rem; }
+.infinite-categories { display: grid; gap: 8px; margin-top: 16px; }
+.infinite-category { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--card-line); text-align: left; cursor: pointer; }
+.infinite-category img { border-radius: 50%; }
+.infinite-category > span:first-of-type { flex: 1; }
+.infinite-category small { display: block; margin-top: 4px; color: var(--ink-soft); }
+.daily-head h2 { font-size: 1.15rem; }
+.daily-chest { flex-shrink: 0; }

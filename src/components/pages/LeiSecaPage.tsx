@@ -29,6 +29,25 @@ export default function LeiSecaPage({ onStart }: { onStart: (config: LeiSecaRoun
         <p className="ls-hero-best">Recorde geral: <strong>{best.geral ?? 0}</strong> · {TOTAL.toLocaleString("pt-BR")} dispositivos</p>
       </section>
 
+      <section aria-labelledby="infinite-heading">
+        <h2 id="infinite-heading" className="section-title">Infinito · cinco chaves</h2>
+        <p className="page-footnote">Escolha um tema e faça 10 acertos seguidos, sem cronômetro. Uma chave por tema libera o baú diário. Um erro zera somente a sequência.</p>
+        <div className="infinite-categories">
+          {CATEGORY_ORDER.map(category => {
+            const def = CATEGORIES[category];
+            const ids = DIPLOMAS.filter(d => d.category === category).map(d => d.id);
+            const owned = p.daily.keys.includes(category);
+            return <button key={category} type="button" className="infinite-category card" disabled={!ids.length}
+              onClick={() => onStart({ mode: "infinite", category, key: `infinite-${category}`, title: def.shortName, diplomaIds: ids, color: def.color })}>
+              <img src={def.character.portrait} alt="" width={44} height={44} />
+              <span><strong>{def.shortName}</strong><small>{owned ? "Chave conquistada hoje" : `${Math.min(p.daily.infiniteStreaks[category] ?? 0, 10)}/10 acertos para a chave`}</small></span>
+              <span aria-hidden="true">{owned ? "⚿" : "→"}</span>
+            </button>;
+          })}
+        </div>
+      </section>
+      <h2 className="section-title">Contra o tempo · por lei</h2>
+
       {CATEGORY_ORDER.map(cat => {
         const def = CATEGORIES[cat];
         const list = DIPLOMAS.filter(d => d.category === cat);

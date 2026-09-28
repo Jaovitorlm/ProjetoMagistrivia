@@ -1,4 +1,4 @@
-import type { CategoryId, DuelParticipant, Match } from "../../types";
+import type { CategoryId, DuelParticipant, Match, QuestionSession } from "../../types";
 import type { EngineState } from "../../game/useMatchEngine";
 import { CATEGORIES, CATEGORY_ORDER } from "../../data/categories";
 import Wheel from "../Wheel";
@@ -16,6 +16,7 @@ interface MatchScreenProps {
   onPickCrownCategory: (category: CategoryId) => void;
   onAnswer: (index: number) => void;
   onSkip: () => void;
+  onQuestionSessionChange: (session: QuestionSession) => void;
   onAdvance: () => void;
 }
 
@@ -31,10 +32,10 @@ function Slots({ p }: { p: DuelParticipant }) {
   );
 }
 
-function VersusBar({ match, onBack }: { match: Match; onBack: () => void }) {
+function VersusBar({ match, onBack, backLocked }: { match: Match; onBack: () => void; backLocked: boolean }) {
   return (
     <header className="vs">
-      <button type="button" className="vs-back" onClick={onBack} aria-label="Voltar para as partidas">‹</button>
+      <button type="button" className="vs-back" onClick={onBack} disabled={backLocked} aria-label={backLocked ? "Conclua a jogada antes de voltar" : "Voltar para as partidas"} title={backLocked ? "Conclua a jogada antes de voltar" : "Voltar para as partidas"}>‹</button>
       <div className="vs-side">
         <span className="vs-me" aria-hidden="true">Eu</span>
         <div className="vs-info">
@@ -54,7 +55,7 @@ function VersusBar({ match, onBack }: { match: Match; onBack: () => void }) {
   );
 }
 
-export default function MatchScreen({ state, onBack, onSpinRequest, onSpinComplete, onPickCrownCategory, onAnswer, onSkip, onAdvance }: MatchScreenProps) {
+export default function MatchScreen({ state, onBack, onSpinRequest, onSpinComplete, onPickCrownCategory, onAnswer, onSkip, onQuestionSessionChange, onAdvance }: MatchScreenProps) {
   const { phase, match, pendingSegment, currentQuestion, isCrownAttempt, lastAnswer } = state;
 
   const revealed = phase === "question-result" || phase === "crown-result";
@@ -63,7 +64,7 @@ export default function MatchScreen({ state, onBack, onSpinRequest, onSpinComple
 
   return (
     <div className="match-screen">
-      <VersusBar match={match} onBack={onBack} />
+      <VersusBar match={match} onBack={onBack} backLocked={phase !== "turn-idle" && phase !== "waiting"} />
 
       {showWheel && (
         <div className="crown-meter" aria-label={`${match.player.crownProgress} de 3 acertos para a coroa`}>
@@ -102,6 +103,8 @@ export default function MatchScreen({ state, onBack, onSpinRequest, onSpinComple
             chosenIndex={revealed ? (lastAnswer?.chosenIndex ?? null) : null}
             onAnswer={onAnswer}
             onSkip={onSkip}
+            session={state.questionSession!}
+            onSessionChange={onQuestionSessionChange}
           />
         )}
 

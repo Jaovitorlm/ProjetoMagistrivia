@@ -1,25 +1,23 @@
-/* Identidade de jogo: fundo azul vivo, cartões brancos, botões "3D" com sombra
-   sólida embaixo e tipografia arredondada. Tema único e claro, igual em
-   qualquer aparelho (sem depender de prefers-color-scheme). */
+/* Arena de estudo: azul profundo, superfícies neutras e hierarquia tipográfica. */
 :root {
   color-scheme: light;
 
-  --sky-1: #2f7bff;
-  --sky-2: #1b5fe0;
-  --sky-3: #1449b8;
-  --sky-deep: #0f3a94;
+  --sky-1: #274760;
+  --sky-2: #172e43;
+  --sky-3: #102333;
+  --sky-deep: #0c1b29;
 
   --card: #ffffff;
-  --card-2: #f2f6ff;
-  --card-line: #dde6f7;
-  --ink: #1b2547;
-  --ink-soft: #56628a;
-  --ink-faint: #8a94b3;
+  --card-2: #f3f5f6;
+  --card-line: #dce2e6;
+  --ink: #202e3a;
+  --ink-soft: #536575;
+  --ink-faint: #68798a;
   --on-sky: #ffffff;
   --on-sky-soft: #d6e4ff;
 
-  --green: #2fc46b;
-  --green-dark: #1f9a51;
+  --green: #238566;
+  --green-dark: #19684f;
   --red: #ff4d5e;
   --red-dark: #d13040;
   --gold: #ffc53d;
@@ -27,10 +25,10 @@
   --gold-ink: #6b4300;
   --purple: #8b5cf6;
   --purple-dark: #6a3fd4;
-  --orange: #ff8a1f;
-  --orange-dark: #db6a00;
-  --blue-btn: #3d8bff;
-  --blue-btn-dark: #2462d6;
+  --orange: #ac6525;
+  --orange-dark: #864b18;
+  --blue-btn: #315f81;
+  --blue-btn-dark: #244961;
 
   --cat-constitucional: #4f7cf6;
   --cat-civil: #22b57e;
@@ -38,15 +36,15 @@
   --cat-administrativo: #f2ab27;
   --cat-diversos: #a374ea;
 
-  --radius-xl: 28px;
-  --radius-lg: 22px;
-  --radius-md: 16px;
+  --radius-xl: 20px;
+  --radius-lg: 12px;
+  --radius-md: 12px;
   --radius-sm: 12px;
 
-  --shadow-card: 0 6px 0 rgba(10, 40, 110, 0.18), 0 14px 30px -12px rgba(10, 30, 90, 0.45);
+  --shadow-card: 0 8px 24px -12px rgba(0, 0, 0, 0.3);
 
-  --font-display: "Lilita One", "Baloo 2", system-ui, sans-serif;
-  --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -87,7 +85,6 @@ body::before {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.16) 0 2px, transparent 3px) 0 0 / 34px 34px,
     radial-gradient(90% 60% at 50% 0%, var(--sky-1), transparent 70%),
     linear-gradient(180deg, var(--sky-2) 0%, var(--sky-3) 100%);
 }
@@ -99,7 +96,7 @@ body::before {
 
 h1, h2, h3 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.01em;
   margin: 0;
 }
@@ -150,11 +147,11 @@ a:focus-visible,
   border-radius: var(--radius-md);
   background: var(--btn-bg);
   color: var(--btn-ink);
-  box-shadow: 0 5px 0 var(--btn-edge), 0 10px 18px -8px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 2px 0 var(--btn-edge), 0 4px 10px -6px rgba(0, 0, 0, 0.25);
   font-family: var(--font-display);
   font-size: 1.1rem;
   letter-spacing: 0.02em;
-  text-transform: uppercase;
+  text-transform: none;
   text-decoration: none;
   cursor: pointer;
   transform: translateY(0);
@@ -163,7 +160,7 @@ a:focus-visible,
 }
 .btn:hover:not(:disabled) { filter: brightness(1.06); }
 .btn:active:not(:disabled) {
-  transform: translateY(4px);
+  transform: translateY(1px);
   box-shadow: 0 1px 0 var(--btn-edge), 0 4px 8px -6px rgba(0, 0, 0, 0.35);
 }
 .btn:disabled { cursor: not-allowed; filter: grayscale(0.5) opacity(0.6); }
@@ -176,7 +173,7 @@ a:focus-visible,
 .btn--ghost { --btn-bg: rgba(255, 255, 255, 0.16); --btn-edge: rgba(0, 20, 80, 0.3); --btn-ink: #fff; }
 .btn--block { width: 100%; }
 .btn--big { min-height: 60px; font-size: 1.35rem; border-radius: var(--radius-lg); }
-.btn--small { min-height: 38px; padding: 6px 14px 8px; font-size: 0.9rem; border-radius: var(--radius-sm); box-shadow: 0 4px 0 var(--btn-edge); }
+.btn--small { min-height: 38px; padding: 6px 14px 8px; font-size: 0.9rem; border-radius: var(--radius-sm); box-shadow: 0 2px 0 var(--btn-edge); }
 
 /* ---------- cartões ---------- */
 .card {
@@ -191,7 +188,7 @@ a:focus-visible,
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin: 22px 4px 10px;
+  margin: 12px 4px 10px;
   color: var(--on-sky);
   font-family: var(--font-display);
   font-size: 1.25rem;
