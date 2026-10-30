@@ -15,6 +15,8 @@ const SRC_DIR = "tmp/leis";
 const OUT_DIR = "src/data/leiSeca";
 const MIN_LEN = 50;
 const MAX_LEN = 360;
+// Contexto (caput que abre a lista) maior que isso não cabe na tela do celular.
+const MAX_LEAD = 260;
 // Tipos de pegadinha, gravados com uma letra para o arquivo ficar menor.
 const KIND_CODE = { numero: "n", termo: "t", fracao: "f", negacao: "x" };
 
@@ -55,11 +57,14 @@ for (const d of DIPLOMAS) {
   const units = [];
   for (const u of all) {
     if (refCount.get(u.ref) > 1 || !inFocus(u) || !usable(u) || seen.has(u.text)) continue;
+    // Inciso ou alínea sem o caput que o introduz é um fragmento sem sentido: só entra com contexto.
+    const fragment = /^[a-zà-ú]/.test(u.text) || /, [IVXLC]+(-[A-Z])?(, "[a-z]")?$/.test(u.ref);
+    if (fragment && (!u.lead || u.lead.length > MAX_LEAD)) continue;
     const cuts = findCuts(u.text);
     if (!cuts.length) continue;
     seen.add(u.text);
     let l;
-    if (u.lead && u.lead.length <= 240) {
+    if (u.lead && u.lead.length <= MAX_LEAD) {
       l = leads.indexOf(u.lead);
       if (l < 0) l = leads.push(u.lead) - 1;
     }

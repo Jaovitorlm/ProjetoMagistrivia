@@ -5,8 +5,8 @@
     "short": "CF/88",
     "category": "constitucional",
     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
-    "count": 221,
-    "checkedAt": "2026-09-28"
+    "count": 216,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "cc",
@@ -14,8 +14,8 @@
     "short": "CC",
     "category": "civil",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
-    "count": 1295,
-    "checkedAt": "2026-09-28"
+    "count": 1292,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "cpc",
@@ -23,8 +23,8 @@
     "short": "CPC",
     "category": "civil",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
-    "count": 1193,
-    "checkedAt": "2026-09-28"
+    "count": 1190,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "falencia",
@@ -32,8 +32,8 @@
     "short": "Lei 11.101/05",
     "category": "civil",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
-    "count": 356,
-    "checkedAt": "2026-09-28"
+    "count": 346,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "cp",
@@ -41,8 +41,8 @@
     "short": "CP",
     "category": "penal",
     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
-    "count": 155,
-    "checkedAt": "2026-09-28"
+    "count": 148,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "abuso",
@@ -51,7 +51,7 @@
     "category": "penal",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
     "count": 14,
-    "checkedAt": "2026-09-28"
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "licitacoes",
@@ -59,8 +59,8 @@
     "short": "Lei 14.133/21",
     "category": "administrativo",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
-    "count": 377,
-    "checkedAt": "2026-09-28"
+    "count": 357,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "lia",
@@ -68,8 +68,8 @@
     "short": "Lei 8.429/92",
     "category": "administrativo",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
-    "count": 70,
-    "checkedAt": "2026-09-28"
+    "count": 65,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "processo-adm",
@@ -77,8 +77,8 @@
     "short": "Lei 9.784/99",
     "category": "administrativo",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
-    "count": 77,
-    "checkedAt": "2026-09-28"
+    "count": 76,
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "lindb",
@@ -87,7 +87,7 @@
     "category": "administrativo",
     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
     "count": 26,
-    "checkedAt": "2026-09-28"
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "etica",
@@ -96,7 +96,7 @@
     "category": "diversos",
     "url": "https://atos.cnj.jus.br/atos/detalhar/127",
     "count": 12,
-    "checkedAt": "2026-09-28"
+    "checkedAt": "2026-10-30"
   },
   {
     "id": "loman",
@@ -104,7 +104,7 @@
     "short": "LOMAN",
     "category": "diversos",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp35.htm",
-    "count": 124,
-    "checkedAt": "2026-09-28"
+    "count": 123,
+    "checkedAt": "2026-10-30"
   }
 ]

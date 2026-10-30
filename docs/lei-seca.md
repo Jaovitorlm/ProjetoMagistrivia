@@ -36,7 +36,7 @@ node scripts/lei-seca/build.mjs --fresh   # baixa de novo do Planalto/CNJ
 2. **`extract.mjs`**: converte o HTML compilado em dispositivos (caput, parágrafo, inciso, alínea). Ele:
    - descarta o texto riscado (redação revogada);
    - remove as notas "(Redação dada pela…)";
-   - guarda o caput como contexto dos incisos.
+   - guarda o caput como contexto dos incisos (e caput + inciso como contexto das alíneas).
 3. **`mutations.mjs`**: encontra os pontos de pegadinha:
    - prazos ("10 (dez) dias" → "15 (quinze) dias");
    - frações e quóruns;
@@ -46,6 +46,7 @@ node scripts/lei-seca/build.mjs --fresh   # baixa de novo do Planalto/CNJ
    As trocas que viram absurdo evidente ou que entregam a resposta são filtradas.
 4. **`build.mjs`**: aplica os filtros de segurança e grava `src/data/leiSeca/*.json`. Os filtros descartam:
    - texto vetado ou revogado;
+   - inciso ou alínea sem o caput que o introduz, ou com caput longo demais para a tela;
    - parênteses desbalanceados;
    - referência repetida, que indica versões concorrentes no HTML.
 

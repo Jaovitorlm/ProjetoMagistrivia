@@ -40,7 +40,11 @@ function htmlToLines(html) {
       if (e[0] === "#") return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
       return ENTITIES[e.toLowerCase()] ?? m;
     });
-  return t.split("\n").map(l => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  return t.split("\n")
+    .map(l => l.replace(/\s+/g, " ").trim())
+    // "<strong>A</strong>rt. 107" vira "A rt. 107" e o artigo se perderia.
+    .map(l => l.replace(/^A rt\./, "Art."))
+    .filter(Boolean);
 }
 
 // Notas do Planalto sobre alterações: "(Redação dada pela Lei nº ...)", "(Incluído pela ...)" etc.
@@ -67,11 +71,12 @@ export function extractUnits(diploma, html) {
   }
   const units = [];
   let art = null, artNumber = 0, inciso = null, parag = null;
-  let current = null, head = null;
-  const push = (ref, text, isHead) => {
-    current = { ref, artNumber, text, lead: isHead ? null : head };
+  let current = null, head = null, incisoUnit = null;
+  const push = (ref, text, isHead, lead = head) => {
+    current = { ref, artNumber, text, lead: isHead ? null : lead };
     units.push(current);
     if (isHead) head = current;
+    return current;
   };
   for (const line of lines) {
     let m;
@@ -88,9 +93,10 @@ export function extractUnits(diploma, html) {
       push(`art. ${art}, ${parag}`, m[2], true);
     } else if ((m = INCISO.exec(line))) {
       inciso = m[1];
-      push(`art. ${art}, ${parag ? parag + ", " : ""}${inciso}`, m[2], false);
+      incisoUnit = push(`art. ${art}, ${parag ? parag + ", " : ""}${inciso}`, m[2], false);
     } else if ((m = ALINEA.exec(line)) && inciso) {
-      push(`art. ${art}, ${parag ? parag + ", " : ""}${inciso}, "${m[1]}"`, m[2], false);
+      // A alínea depende do caput e do inciso que a introduz ("a perda de cargo...:").
+      push(`art. ${art}, ${parag ? parag + ", " : ""}${inciso}, "${m[1]}"`, m[2], false, { chain: [head, incisoUnit] });
     } else if (current && /^[a-zà-ú,;(]/.test(line) && !/[.;:]$/.test(current.text)) {
       // Continuação de um dispositivo que foi quebrado em duas linhas.
       current.text += " " + line;
@@ -98,7 +104,13 @@ export function extractUnits(diploma, html) {
   }
   // Dispositivos que abrem uma lista (caput ou parágrafo terminado em ":") servem de
   // contexto para os incisos; os demais não precisam de contexto.
+  const opens = u => u && /:$/.test(clean(u.text)) ? clean(u.text) : null;
+  const leadOf = lead => {
+    if (!lead?.chain) return opens(lead);
+    const parts = lead.chain.map(opens);
+    return parts.every(Boolean) ? parts.join(" ") : null;
+  };
   return units
-    .map(u => ({ ref: u.ref, artNumber: u.artNumber, text: clean(u.text), lead: u.lead && /:$/.test(clean(u.lead.text)) ? clean(u.lead.text) : null }))
+    .map(u => ({ ref: u.ref, artNumber: u.artNumber, text: clean(u.text), lead: leadOf(u.lead) }))
     .filter(u => u.text.length > 0);
 }
